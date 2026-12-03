@@ -93,3 +93,49 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:.92rem;border-top:1px so
 .quotes{display:grid;gap:16px;margin:0;padding:0;list-style:none}@media(min-width:760px){.quotes{grid-template-columns:repeat(3,1fr)}}
 .quotes li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px}.quotes blockquote{margin:0 0 12px;color:var(--ink)}.quotes cite{font-style:normal;color:var(--muted);font-size:.92rem}.stars{color:var(--accent);letter-spacing:2px;font-size:.95rem;margin-bottom:8px}
 .page details{border-bottom:1px solid var(--line)}.page details p{color:var(--muted)}
+
+/* ===== Tema v2 ===== */
+:root{--deep:#0c3b45;--deep2:#082a32;--gold:#e9b949}
+body{font-size:1.05rem}
+header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+.brand{position:relative;padding-left:52px}
+.brand::before{content:"BK";position:absolute;left:0;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;display:grid;place-items:center;font:600 .95rem/1 var(--serif);letter-spacing:.02em}
+nav a{position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--teal);transform:scaleX(0);transition:transform .2s}
+nav a:hover::after{transform:scaleX(1)}
+.hero{position:relative;color:#eef6f7;background:radial-gradient(1200px 500px at 85% -10%,#1a6b75 0,transparent 60%),linear-gradient(160deg,var(--deep) 0,var(--deep2) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,#000 30%,transparent);-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent);pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{color:#fff}
+.hero p.lead{color:#c5dcdf}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.hero .proof,.hero .proof a{color:#c5dcdf}
+.hero .proof a::before{content:"★★★★★ ";color:var(--gold);text-decoration:none;display:inline-block;margin-right:4px}
+.hero .ledger{box-shadow:0 24px 60px -20px rgba(0,0,0,.45);color:var(--ink)}
+.btn{transition:transform .15s,filter .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{box-shadow:0 8px 20px -10px rgba(240,180,41,.8)}
+section h2{position:relative;padding-top:18px}
+section h2::before{content:"";position:absolute;top:0;left:0;width:44px;height:3px;border-radius:2px;background:var(--gold)}
+.cards a,.quotes li{transition:transform .18s,box-shadow .18s,border-color .18s;border-left:3px solid var(--teal)}
+.cards a:hover{transform:translateY(-2px);box-shadow:0 14px 30px -18px rgba(12,59,69,.45);border-color:var(--teal)}
+.cards a strong{color:var(--ink)}
+.quotes li{border-left-color:var(--gold);box-shadow:0 10px 26px -20px rgba(12,59,69,.5)}
+.row dt a{text-decoration:none;color:var(--ink);border-bottom:2px solid color-mix(in srgb,var(--teal) 40%,transparent)}
+.row dt a:hover{border-bottom-color:var(--teal)}
+.id-card{background:var(--surface);border-radius:6px;padding:22px 24px;box-shadow:0 10px 26px -20px rgba(12,59,69,.5)}
+.page>.wrap:first-child{padding-bottom:10px}
+.page h1{position:relative;padding-bottom:16px}
+.page h1::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:3px;border-radius:2px;background:var(--gold)}
+.page .body h2::before{display:none}
+.page .body ol li::marker{color:var(--teal);font-weight:600}
+.page .body ul li::marker{color:var(--teal)}
+footer{background:var(--deep2);color:#a9c3c8;border-top:0;padding:34px 0 44px}
+footer a{color:#fff}
+@media (prefers-reduced-motion:reduce){.btn,.cards a,nav a::after{transition:none}}
+nav{gap:18px}nav a{white-space:nowrap;font-size:.97rem}
+.brand small{white-space:nowrap}
+@media (min-width:760px){nav{display:none}}
+@media (min-width:1080px){nav{display:flex}}
+nav a[href="#surec"]{display:none}
