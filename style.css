@@ -186,3 +186,15 @@ footer{background:#123f74;color:#c6d8ee}
 .brand{padding-left:56px}.brand::before{width:46px;height:46px}@media(max-width:560px){.brand{padding-left:50px}.brand::before{width:42px;height:42px}}
 
 .byline{margin:30px 0 0;padding:14px 16px;border-left:3px solid var(--teal);background:var(--band);border-radius:4px;color:var(--muted);font-size:.95rem}.byline strong{color:var(--ink)}
+
+/* ===== Açık mavi sabit (telefon karanlık modda olsa da) ===== */
+:root{color-scheme:light}
+@media (prefers-color-scheme:dark){
+ :root:not([data-theme="x"]){--bg:#f4f9fe;--surface:#ffffff;--ink:#12305a;--muted:#4b6385;--line:#d5e4f3;--band:#e8f2fc;--teal:#2a76c9;--deep:#1d5ea8;--deep2:#123f74;--accent:#2a76c9;--onaccent:#ffffff}
+ :root:not([data-theme="x"]) .hero{background:radial-gradient(900px 420px at 90% -10%,#bfe0fb 0,transparent 60%),linear-gradient(170deg,#eaf5fe 0,#d7eafb 100%)}
+ :root:not([data-theme="x"]) .hero h1{color:#12305a}
+ :root:not([data-theme="x"]) .hero p.lead,:root:not([data-theme="x"]) .hero .proof,:root:not([data-theme="x"]) .hero .proof a{color:#3e5878}
+ body{background:#f4f9fe;color:#12305a}
+}
+footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
+.mbar{background:#1d5ea8}
