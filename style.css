@@ -184,3 +184,5 @@ footer{background:#123f74;color:#c6d8ee}
 .mbar{background:#123f74}
 .mbar a:first-child{background:var(--accent);color:#fff}
 .brand{padding-left:56px}.brand::before{width:46px;height:46px}@media(max-width:560px){.brand{padding-left:50px}.brand::before{width:42px;height:42px}}
+
+.byline{margin:30px 0 0;padding:14px 16px;border-left:3px solid var(--teal);background:var(--band);border-radius:4px;color:var(--muted);font-size:.95rem}.byline strong{color:var(--ink)}
