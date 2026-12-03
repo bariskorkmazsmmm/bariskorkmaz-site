@@ -165,3 +165,22 @@ nav+.langs{margin-left:0}
 .btn.wa{background:#25d366;border-color:#25d366;color:#0b2a17}
 .btn.wa:hover{filter:brightness(1.05)}
 .mbar a[href^="https://wa.me"]{background:#25d366;color:#0b2a17}
+
+/* ===== Tema v3: açık mavi ===== */
+:root{--bg:#f4f9fe;--surface:#ffffff;--ink:#12305a;--muted:#4b6385;--line:#d5e4f3;--band:#e8f2fc;--teal:#2a76c9;--deep:#1d5ea8;--deep2:#123f74;--accent:#2a76c9;--onaccent:#ffffff;--gold:#f2b632}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a2b;--surface:#13243a;--ink:#e6f0fb;--muted:#a3b8d3;--line:#243b58;--band:#10203a;--teal:#6fb1f2;--accent:#3f8ee0;--onaccent:#fff}}
+.brand::before{content:"";background:#fff url(/logo-192.png) center/cover no-repeat;box-shadow:0 0 0 1px var(--line)}
+.hero{color:var(--ink);background:radial-gradient(900px 420px at 90% -10%,#bfe0fb 0,transparent 60%),linear-gradient(170deg,#eaf5fe 0,#d7eafb 100%)}
+.hero::before{background-image:linear-gradient(rgba(42,118,201,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(42,118,201,.07) 1px,transparent 1px)}
+.hero h1{color:#12305a}
+.hero p.lead{color:#3e5878}
+.hero .proof,.hero .proof a{color:#3e5878}
+.hero .quick{box-shadow:0 24px 50px -24px rgba(29,94,168,.45)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:linear-gradient(170deg,#12305a,#0d1a2b)}:root:not([data-theme="light"]) .hero h1{color:#fff}:root:not([data-theme="light"]) .hero p.lead,:root:not([data-theme="light"]) .hero .proof a{color:#c4d6ec}}
+.btn.primary{box-shadow:0 8px 20px -10px rgba(42,118,201,.7)}
+header .btn.primary{background:var(--accent)}
+section h2::before{background:var(--gold)}
+footer{background:#123f74;color:#c6d8ee}
+.mbar{background:#123f74}
+.mbar a:first-child{background:var(--accent);color:#fff}
+.brand{padding-left:56px}.brand::before{width:46px;height:46px}@media(max-width:560px){.brand{padding-left:50px}.brand::before{width:42px;height:42px}}
