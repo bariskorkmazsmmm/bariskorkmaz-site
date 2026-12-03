@@ -186,3 +186,14 @@ footer{background:#123f74;color:#c6d8ee}
 .brand{padding-left:56px}.brand::before{width:46px;height:46px}@media(max-width:560px){.brand{padding-left:50px}.brand::before{width:42px;height:42px}}
 
 .byline{margin:30px 0 0;padding:14px 16px;border-left:3px solid var(--teal);background:var(--band);border-radius:4px;color:var(--muted);font-size:.95rem}.byline strong{color:var(--ink)}
+
+/* ===== Tema v5: koyu mavi ===== */
+:root{--bg:#f3f6fb;--surface:#ffffff;--ink:#0f2142;--muted:#4a5a78;--line:#d8e0ee;--band:#e9eef7;--teal:#1f4fa0;--deep:#14366f;--deep2:#0b1f45;--accent:#1f4fa0;--onaccent:#fff;--gold:#f2b632}
+.hero{color:#eef3fb;background:radial-gradient(900px 420px at 90% -10%,#2b5bb0 0,transparent 60%),linear-gradient(165deg,#14366f 0,#0b1f45 100%)}
+.hero::before{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)}
+.hero h1{color:#fff}.hero p.lead,.hero .proof,.hero .proof a{color:#c9d6ee}
+.hero .quick{box-shadow:0 24px 60px -20px rgba(0,0,0,.5)}
+.hero .btn.primary{background:#f2b632;border-color:#f2b632;color:#0b1f45}
+header .btn.primary,.btn.primary{box-shadow:0 8px 20px -10px rgba(20,54,111,.6)}
+footer{background:#0b1f45;color:#c9d6ee}
+.mbar{background:#0b1f45}
