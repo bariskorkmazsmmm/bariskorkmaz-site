@@ -89,3 +89,7 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:.92rem;border-top:1px so
 .cards a{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:6px;background:var(--surface);text-decoration:none}.cards a strong{display:block;font:600 1.2rem/1.3 var(--serif)}.cards a span{color:var(--muted);font-size:.95rem}
 .more{display:inline-block;margin-top:8px;color:var(--teal);font-weight:600}
 .note{font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:28px}
+
+.quotes{display:grid;gap:16px;margin:0;padding:0;list-style:none}@media(min-width:760px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.quotes li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px}.quotes blockquote{margin:0 0 12px;color:var(--ink)}.quotes cite{font-style:normal;color:var(--muted);font-size:.92rem}.stars{color:var(--accent);letter-spacing:2px;font-size:.95rem;margin-bottom:8px}
+.page details{border-bottom:1px solid var(--line)}.page details p{color:var(--muted)}
