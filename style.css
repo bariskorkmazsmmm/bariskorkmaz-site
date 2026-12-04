@@ -223,3 +223,5 @@ footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
 .mbar a.rdv{background:#fff;color:#1d5ea8}
 .mbar{grid-template-columns:repeat(4,1fr)!important}
 .mbar a{font-size:.92rem}
+.btn.rdv{background:#123f74!important;color:#fff!important;border:2px solid #123f74!important}
+.mbar a.rdv{background:#fff;color:#123f74;font-weight:700}
