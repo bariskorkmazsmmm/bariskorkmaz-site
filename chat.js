@@ -23,7 +23,7 @@
 .bkc-chips button,.bkc-chips a{border:1px solid #2a76c9;background:#fff;color:#1d5ea8;border-radius:999px;padding:9px 12px;font-family:inherit;font-size:.88rem;font-weight:600;line-height:1.2;cursor:pointer;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}\
 .bkc-chips a.wa{background:#25d366;border-color:#25d366;color:#0b2a17}\
 @media(max-width:760px){.bkc-btn{bottom:84px}.bkc-tip{bottom:96px}.bkc-panel{bottom:156px}}\
-@media(prefers-reduced-motion:no-preference){.bkc-panel{animation:bkcIn .2s ease-out}@keyframes bkcIn{from{opacity:0;transform:translateY(10px)}}}';
+@media(prefers-reduced-motion:no-preference){.bkc-panel{animation:bkcIn .2s ease-out}.bkc-panel[hidden],.bkc-tip[hidden]{display:none!important}@keyframes bkcIn{from{opacity:0;transform:translateY(10px)}}}';
   document.head.appendChild(css);
   var icon='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.4 1.1 4.6 3 6.2L4.2 21l3.6-1.6c1.3.5 2.7.7 4.2.7 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg>';
   var btn=document.createElement("button");btn.className="bkc-btn";btn.setAttribute("aria-label","Sohbeti aç: Size nasıl yardımcı olabilirim?");btn.innerHTML=icon;
