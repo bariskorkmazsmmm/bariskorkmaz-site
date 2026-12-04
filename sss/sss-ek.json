@@ -278,5 +278,75 @@
   "c": "Genel",
   "src": "/yazilar/limited-ve-anonim-sirket-asgari-sermaye/",
   "srct": "Limited ve anonim şirket asgari sermaye: 50.000 ve 250.000 TL"
+ },
+ {
+  "q": "Basit usulde Defter-Beyan Sistemi’ne kayıtlar ne zamana kadar girilir?",
+  "a": "GİB rehberine göre basit usul mükelleflerinin üç aylık dönemlere ait kayıtları, izleyen ayın sonuna kadar meslek odası veya meslek mensubu aracılığıyla Defter-Beyan Sistemi’ne girilir.",
+  "c": "Genel",
+  "src": "/yazilar/basit-usul-sartlari-ve-kazanc-istisnasi/",
+  "srct": "Basit usul şartları ve kazanç istisnası: esnaf rehberi"
+ },
+ {
+  "q": "Basit usul esnafı personel çalıştırırsa hangi beyannameyi verir?",
+  "a": "Basit usul mükellefleri KDV ve geçici vergi beyannamesi vermez; ancak sigortalı çalıştıranlar muhtasar ve prim hizmet beyannamesi verir.",
+  "c": "Genel",
+  "src": "/yazilar/basit-usul-sartlari-ve-kazanc-istisnasi/",
+  "srct": "Basit usul şartları ve kazanç istisnası: esnaf rehberi"
+ },
+ {
+  "q": "Başka bir yerde maaşlı çalışan kişi basit usulden yararlanabilir mi?",
+  "a": "GİB rehberine göre başka bir işyerinde ücretli çalışanlar basit usulden yararlanamaz; kısmi süreli ve mevsimlik çalışma bu kuralın dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/basit-usul-sartlari-ve-kazanc-istisnasi/",
+  "srct": "Basit usul şartları ve kazanç istisnası: esnaf rehberi"
+ },
+ {
+  "q": "Antalya’da lokanta işleten esnaf basit usulde kalabilir mi?",
+  "a": "10679 sayılı Cumhurbaşkanı Kararı ile büyükşehirlerde lokanta ve benzeri işletmeler 1 Ocak 2026’dan itibaren gerçek usulde vergilendirilir. Nüfusu 30.000’i geçmeyen ilçeler ve bazı küçük belde ve köyler kapsam dışındadır; işyerinin bulunduğu yere göre değerlendirme yapılmalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/basit-usulden-gercek-usule-gecis-buyuksehir/",
+  "srct": "Büyükşehirde basit usulden gerçek usule geçiş (2026)"
+ },
+ {
+  "q": "Basit usul için ilçe nüfusu ne zaman tespit edilir?",
+  "a": "Gelir İdaresi’ne göre vergi daireleri bu tespiti her yıl ocak ayında, bir önceki yıl sonu itibarıyla TÜİK’in yayımladığı son verilere göre yapar.",
+  "c": "Genel",
+  "src": "/yazilar/basit-usulden-gercek-usule-gecis-buyuksehir/",
+  "srct": "Büyükşehirde basit usulden gerçek usule geçiş (2026)"
+ },
+ {
+  "q": "Mahalleye dönüşen köylerde basit usul devam ediyor mu?",
+  "a": "Tüzel kişiliği kaldırılarak mahalleye dönüşen ve nüfusu 2.000’i geçmeyen belde ve köylerde imalat, alım-satım, inşaat, taşıt bakım-onarımı ve lokanta faaliyetleri bakımından düzenleme uygulanmaz; şehir içi yolcu taşımacılığı bu istisnanın dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/basit-usulden-gercek-usule-gecis-buyuksehir/",
+  "srct": "Büyükşehirde basit usulden gerçek usule geçiş (2026)"
+ },
+ {
+  "q": "İhale kararlarında damga vergisi oranı nedir?",
+  "a": "TÜRMOB’un 2026 duyurusuna göre ihale kararlarında damga vergisi oranı binde 5,69’dur.",
+  "c": "Genel",
+  "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
+  "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
+ },
+ {
+  "q": "Pişmanlık zammı nasıl hesaplanır?",
+  "a": "GİB rehberine göre pişmanlık zammı, verginin normal vade tarihi ile pişmanlık talebinin kabulü üzerine verilen 15 günlük ödeme süresinin son günü arasında geçen her ay ve ay kesri için uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Asgari ücret desteği nasıl hesaplanır?",
+  "a": "Destek, destekten yararlanılacak prim ödeme gün sayısı ile 42,33 TL’nin çarpımıdır. SGK genelgesindeki örneğe göre 450 gün için destek 19.048,50 TL’dir.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-ucret-destegi-2026/",
+  "srct": "Asgari ücret desteği 2026: günlük 42,33 TL, şartlar"
+ },
+ {
+  "q": "Tarhiyat öncesi uzlaşmaya vekil ile katılabilir miyim?",
+  "a": "Evet. GİB’e göre mükellefi noter onaylı vekâletnameyle temsil eden kişi de başvurabilir ve görüşmeye katılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/tarhiyat-oncesi-uzlasma-rehberi/",
+  "srct": "Tarhiyat öncesi uzlaşma rehberi (2026)"
  }
 ]
