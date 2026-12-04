@@ -68,5 +68,75 @@
   "c": "Vergi cezaları ve uyuşmazlık",
   "src": "/yazilar/vergi-cezalari-2026/",
   "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
+ },
+ {
+  "q": "Kesintiye tabi olmayan kira gelirlerinde 2026 beyan sınırı ne kadar?",
+  "a": "Konut kira istisnası dışında kalan ve stopaja tabi olmayan kira gelirleri için 2026 yılı beyanname verme sınırı 22.000 TL’dir. Bu bir istisna değildir; tutar aşılırsa gelirin tamamı beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/kira-geliri-beyannamesi-rehberi/",
+  "srct": "Kira geliri beyannamesi: ev sahipleri yıl sonunda neleri bilmeli?"
+ },
+ {
+  "q": "Kira gelirinin vergisi kaç taksitte ödenir?",
+  "a": "Kira gelirine ilişkin gelir vergisi iki eşit taksitte ödenir: ilk taksit beyan ayı olan mart ayında, ikinci taksit temmuz ayında.",
+  "c": "Genel",
+  "src": "/yazilar/kira-geliri-beyannamesi-rehberi/",
+  "srct": "Kira geliri beyannamesi: ev sahipleri yıl sonunda neleri bilmeli?"
+ },
+ {
+  "q": "İş kazası SGK’ya kaç gün içinde bildirilir?",
+  "a": "SGK’nın açıklamasına göre iş kazası, kazadan sonraki 3 iş günü içinde SGK’ya bildirilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/rapor-parasi-gecici-is-goremezlik-odenegi/",
+  "srct": "Rapor parası (geçici iş göremezlik ödeneği): şartlar ve hesaplama"
+ },
+ {
+  "q": "Ücret alacağında zamanaşımı süresi kaç yıl?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı’nın açıklamasına göre ücret alacaklarında zamanaşımı 5 yıldır.",
+  "c": "Genel",
+  "src": "/yazilar/ucretin-odenmesi-ve-ucret-kesme-cezasi/",
+  "srct": "Ücretin ödenmesi ve ücret kesme cezası: işverenin bilmesi gerekenler"
+ },
+ {
+  "q": "Yıllık izin kaç gündür?",
+  "a": "Hizmet süresi 1 yıldan 5 yıla kadar olanlar için en az 14 gün, 5 yıldan fazla 15 yıldan az olanlar için en az 20 gün, 15 yıl ve fazlası için en az 26 gündür. 18 yaş ve altı ile 50 yaş ve üstü işçilere en az 20 gün verilir.",
+  "c": "Genel",
+  "src": "/yazilar/yillik-ucretli-izin-rehberi/",
+  "srct": "Yıllık ücretli izin: kaç gün, kimler hak kazanır?"
+ },
+ {
+  "q": "Fazla mesai yaptırmak için işçinin onayı gerekir mi?",
+  "a": "Evet. Bakanlığın açıklamasına göre fazla çalışma ve fazla sürelerle çalışma için işçinin onayının alınması gerekir; uygulamada bu onay yazılı alınır.",
+  "c": "Genel",
+  "src": "/yazilar/fazla-mesai-hesaplama-rehberi/",
+  "srct": "Fazla mesai nasıl hesaplanır? Sınırlar ve kurallar"
+ },
+ {
+  "q": "Limited ve anonim şirketler geçici vergi öder mi?",
+  "a": "Evet. Kurumlar vergisi mükellefi olan limited ve anonim şirketler, Kurumlar Vergisi Kanunu’nun 32. maddesi kapsamında üçer aylık dönemlerle geçici vergi öder.",
+  "c": "Genel",
+  "src": "/yazilar/gecici-vergi-beyannamesi/",
+  "srct": "Geçici vergi beyannamesi: dönemler ve 4. dönemin geri gelmesi"
+ },
+ {
+  "q": "Çalışanlara toplu taşıma için yapılan ödeme 2026’da ne kadar istisna?",
+  "a": "332 Seri No.lu Gelir Vergisi Genel Tebliğine göre çalışanların toplu taşıma ile işyerine gelip gitmeleri için yapılan ödemelerde 2026 yılı günlük istisna tutarı 158 TL’dir.",
+  "c": "Genel",
+  "src": "/yazilar/2026-gelir-vergisi-dilimleri/",
+  "srct": "2026 gelir vergisi dilimleri ve istisna tutarları"
+ },
+ {
+  "q": "Tarhiyat öncesi uzlaşma yaptıysam tarhiyat sonrası uzlaşma isteyebilir miyim?",
+  "a": "Hayır. GİB’e göre mükellef tarhiyat öncesi veya tarhiyat sonrası uzlaşma haklarından yalnızca birini kullanabilir.",
+  "c": "Genel",
+  "src": "/yazilar/tarhiyat-sonrasi-uzlasma-rehberi/",
+  "srct": "Tarhiyat sonrası uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "Doğum sonrası ücretsiz izin ne kadar kullanılabilir?",
+  "a": "Bakanlığın açıklamasına göre kadın işçiye, isteği halinde 16 haftalık (çoğul gebelikte 18 haftalık) analık izninin bitiminden sonra 6 aya kadar ücretsiz izin verilir.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
  }
 ]
