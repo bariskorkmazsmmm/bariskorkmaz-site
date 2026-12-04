@@ -208,5 +208,75 @@
   "c": "Genel",
   "src": "/yazilar/vergi-cezalari-2026/",
   "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
+ },
+ {
+  "q": "Pişmanlıkla beyanda vergiyi parça parça ödeyebilir miyim?",
+  "a": "Hayır. GİB rehberine göre kısmi ödeme kabul edilmez; vergi aslı ve pişmanlık zammının tamamı 15 gün içinde ödenmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Emlak vergisinde pişmanlıkla beyan uygulanır mı?",
+  "a": "Hayır. GİB rehberine göre emlak vergisi ve beyana dayanmayan vergiler pişmanlıkla beyan kapsamı dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Zarar beyanı için pişmanlık dilekçesi verilebilir mi?",
+  "a": "GİB rehberine göre ödenecek vergi çıkmayan beyannamelerde (zarar beyanı, mahsup gibi) pişmanlık talebi kabul edilmez.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Pişmanlık şartlarına uymazsam ne olur?",
+  "a": "Pişmanlık bozulur; pişmanlık zammı yerine gecikme faizi uygulanır ve elektronik verilen beyannamelerde ziyaa uğratılan verginin %50’si tutarında vergi ziyaı cezası kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Pişmanlıkla beyan internetten yapılabilir mi?",
+  "a": "Dijital Vergi Dairesi üzerinden elektronik pişmanlık beyanı, kira, ücret, menkul sermaye iradı ve diğer kazanç ve iratlardan oluşan gelirleri olanlar için mümkündür.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Elektronik beyanname 30 gün geç verilirse ceza ne kadar olur?",
+  "a": "GİB rehberine göre elektronik ortamda verilmesi zorunlu beyannameler kanuni süre sonundan itibaren 30 gün içinde verilirse usulsüzlük cezasının 1/10’u, sonraki 30 gün içinde verilirse 1/5’i kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/pismanlikla-beyan-rehberi/",
+  "srct": "Pişmanlıkla beyan: vergi ziyaı cezasından kurtulmanın yolu"
+ },
+ {
+  "q": "Tarhiyat öncesi uzlaşma görüşmesine katılmazsam ne olur?",
+  "a": "GİB’e göre davete uyulmazsa uzlaşma temin edilememiş sayılır ve tarhiyat sonrası uzlaşma hakkı ortadan kalkar; ihbarnameye karşı diğer yasal haklar kullanılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/tarhiyat-oncesi-uzlasma-rehberi/",
+  "srct": "Tarhiyat öncesi uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "Asgari ücret desteği işsizlik sigortası primini kapsar mı?",
+  "a": "Hayır. SGK’nın 2026/8 sayılı Genelgesine göre işsizlik sigortası primleri destek kapsamı dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-ucret-destegi-2026/",
+  "srct": "Asgari ücret desteği 2026: günlük 42,33 TL, şartlar"
+ },
+ {
+  "q": "Kamu işyerleri asgari ücret desteğinden yararlanabilir mi?",
+  "a": "Hayır. Destek özel sektör işverenlerine yöneliktir; kamu kurum ve kuruluşları ile resmi nitelikteki işyerleri yararlanamaz.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-ucret-destegi-2026/",
+  "srct": "Asgari ücret desteği 2026: günlük 42,33 TL, şartlar"
+ },
+ {
+  "q": "Anonim şirket kuruluşunda sermaye nereye yatırılır?",
+  "a": "Ticaret Bakanlığı’na göre nakdi sermayenin en az %25’i şirket adına açılan özel hesaba yatırılır ve bankadan alınan mektup kuruluş belgeleri arasında sunulur.",
+  "c": "Genel",
+  "src": "/yazilar/limited-ve-anonim-sirket-asgari-sermaye/",
+  "srct": "Limited ve anonim şirket asgari sermaye: 50.000 ve 250.000 TL"
  }
 ]
