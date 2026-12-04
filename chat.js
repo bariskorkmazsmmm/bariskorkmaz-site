@@ -33,7 +33,7 @@
   function msg(body,html,me){var d=document.createElement("div");d.className="bkc-m"+(me?" me":"");if(html)d.innerHTML=html;else d.textContent=html===false?"":body;if(!html)d.textContent=body;body&&html&&0;return d}
   function add(el){var b=panel.querySelector(".bkc-body");b.appendChild(el);b.scrollTop=b.scrollHeight}
   function chips(){var c=document.createElement("div");c.className="bkc-chips";topics.forEach(function(t){var x=document.createElement("button");x.type="button";x.textContent=t.t;x.onclick=function(){choose(t)};c.appendChild(x)});var o=document.createElement("a");o.className="wa";o.href=wa("mali müşavirlik");o.target="_blank";o.rel="noopener";o.textContent="Başka bir konu (WhatsApp)";c.appendChild(o);return c}
-  function choose(t){add(msg(t.t,null,true));setTimeout(function(){add(msg(t.r));var c=document.createElement("div");c.className="bkc-chips";c.innerHTML='<a class="wa" target="_blank" rel="noopener" href="'+wa(t.t.toLowerCase())+'">WhatsApp’tan yaz</a><a href="tel:+905316738389">Hemen ara</a><a href="'+t.u+'">Ayrıntılı bilgi</a>';add(c)},350)}
+  function choose(t){add(msg(t.t,null,true));setTimeout(function(){add(msg(t.r));var c=document.createElement("div");c.className="bkc-chips";c.innerHTML='<a class="wa" target="_blank" rel="noopener" href="'+wa(t.t.toLowerCase())+'">WhatsApp’tan yaz</a><a href="tel:+905316738389">Hemen ara</a><a href="/randevu/">Randevu al</a><a href="'+t.u+'">Ayrıntılı bilgi</a>';add(c)},350)}
   function open(){tip.hidden=true;try{sessionStorage.setItem("bkcSeen","1")}catch(e){}
     if(panel){panel.hidden=false;return}
     panel=document.createElement("div");panel.className="bkc-panel";panel.setAttribute("role","dialog");panel.setAttribute("aria-label","Barış Korkmaz ile sohbet");

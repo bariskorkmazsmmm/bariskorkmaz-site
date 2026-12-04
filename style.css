@@ -210,3 +210,12 @@ footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
 .pillars + p{margin-top:1.2rem}
 .pillars + h3.sub{margin-top:2rem}
 #hakkimda p + h3.sub{margin-top:2rem}
+
+.bk-form{display:grid;gap:14px;max-width:560px;margin:20px 0}
+.bk-form label{display:grid;gap:6px;font-weight:600;color:var(--ink,#12305a)}
+.bk-form input,.bk-form select,.bk-form textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #b9cfe8;border-radius:10px;background:#fff;color:#12305a;width:100%;box-sizing:border-box}
+.bk-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bk-err{color:#b3261e;font-weight:600;margin:0}
+.bk-small{font-size:.9rem;opacity:.85;margin:0}
+.bk-form .btn{justify-self:start}
+.cta-box{background:#e6f1fc;border-left:4px solid #2a76c9;padding:14px 16px;border-radius:10px;margin:28px 0}
