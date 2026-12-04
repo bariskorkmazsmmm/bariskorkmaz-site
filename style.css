@@ -208,3 +208,4 @@ footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
 .page .body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}.page .body th,.page .body td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}.page .body th{background:var(--band);color:var(--ink)}.page .body{overflow-wrap:anywhere}
 
 .pillars + p{margin-top:1.2rem}
+.pillars + h3.sub{margin-top:2rem}
