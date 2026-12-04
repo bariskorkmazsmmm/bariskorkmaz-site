@@ -1,0 +1,72 @@
+[
+ {
+  "q": "Vergi ziyaı cezası ile usulsüzlük cezası arasındaki fark nedir?",
+  "a": "Vergi ziyaı cezası, verginin zamanında veya eksik tahakkuk ettirilmesi sonucu kesilir. Usulsüzlük cezası ise vergi kanunlarının şekil ve usule ilişkin hükümlerine uyulmaması halinde, vergi kaybı olup olmadığına bakılmaksızın kesilir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/vergi-cezalari-2026/",
+  "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
+ },
+ {
+  "q": "Uzlaşma başvurusu nereye yapılır?",
+  "a": "Yetkili uzlaşma komisyonuna veya bağlı olunan vergi dairesine dilekçeyle yapılır. GİB’e göre dilekçe Dijital Vergi Dairesi üzerinden ya da taahhütlü posta ile de gönderilebilir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/tarhiyat-sonrasi-uzlasma-rehberi/",
+  "srct": "Tarhiyat sonrası uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "Uzlaşma görüşmesine kim katılabilir?",
+  "a": "Mükellefin kendisi, vekili veya kanuni temsilcisi katılabilir. Görüşmeye mali müşavirinizle birlikte hazırlanmanızı öneririz.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/tarhiyat-sonrasi-uzlasma-rehberi/",
+  "srct": "Tarhiyat sonrası uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "Uzlaşma görüşme tarihi ne zaman bildirilir?",
+  "a": "GİB broşürüne göre görüşme davetiyesi, görüşme tarihinden en az 15 gün önce tebliğ edilir; mükellef isterse daha erken bir tarih belirlenebilir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/tarhiyat-sonrasi-uzlasma-rehberi/",
+  "srct": "Tarhiyat sonrası uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "Kaçakçılık cezaları uzlaşmaya konu olur mu?",
+  "a": "Hayır. Kaçakçılık fiillerinden doğan cezalar uzlaşma kapsamı dışındadır.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/tarhiyat-sonrasi-uzlasma-rehberi/",
+  "srct": "Tarhiyat sonrası uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "Cezada indirim aldıktan sonra ödemeyi geciktirirsem ne olur?",
+  "a": "Vergi aslı ve indirimden sonra kalan ceza vadesinde ödenmezse indirim bozulur ve indirilen tutar yeniden tahakkuk ettirilir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/vergi-cezalari-2026/",
+  "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
+ },
+ {
+  "q": "Dava açtıktan sonra ceza indiriminden yararlanabilir miyim?",
+  "a": "GİB broşürüne göre 30 günlük başvuru süresi dolmadan ve mahkeme karar vermeden önce davadan vazgeçilirse indirimden yararlanılabilir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/vergi-uyusmazliklarinda-cozum-yollari/",
+  "srct": "Vergi uyuşmazlıklarında çözüm yolları: uzlaşma, indirim, dava"
+ },
+ {
+  "q": "Uzlaşma ile ceza indirimi arasında nasıl seçim yapılır?",
+  "a": "Tespit edilen eksiklik gerçekten varsa ve tutar küçükse indirim genellikle daha hızlı ve az maliyetlidir. Tutar yüksekse ya da ceza tartışmaya açıksa uzlaşma değerlendirilir. Seçim 30 günlük süre içinde yapılmalıdır.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/vergi-uyusmazliklarinda-cozum-yollari/",
+  "srct": "Vergi uyuşmazlıklarında çözüm yolları: uzlaşma, indirim, dava"
+ },
+ {
+  "q": "Sermaye şirketi için 2026 ikinci derece usulsüzlük cezası ne kadar?",
+  "a": "588 Sıra No.lu VUK Genel Tebliğine göre 2026 yılında sermaye şirketleri için ikinci derece usulsüzlük cezası 17.000 TL’dir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/vergi-cezalari-2026/",
+  "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
+ },
+ {
+  "q": "Basit usul esnaf için 2026 usulsüzlük cezası ne kadar?",
+  "a": "Kazancı basit usulde tespit edilenler için 2026 yılında birinci derece usulsüzlük cezası 4.000 TL, ikinci derece 2.600 TL’dir.",
+  "c": "Vergi cezaları ve uyuşmazlık",
+  "src": "/yazilar/vergi-cezalari-2026/",
+  "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
+ }
+]
