@@ -3,7 +3,6 @@
   var topics=[
     {t:"Şirket kurmak istiyorum",u:"/hizmetler/sirket-kurulusu/",r:"Şirket türünü seçmekten tescile kadar tüm adımlarda yardımcı olabilirim. İsterseniz WhatsApp’tan yazın, ilk görüşmeyi planlayalım."},
     {t:"Muhasebecimi değiştirmek istiyorum",u:"/hizmetler/muhasebe/",r:"Devir işlemlerini sizin yerinize planlarım; beyanname takviminiz aksamaz. Ayrıntıları WhatsApp’tan konuşabiliriz."},
-    {t:"E-ticarete başlıyorum",u:"/hizmetler/e-ticaret-muhasebesi/",r:"Şahıs mı şirket mi, e-Arşiv ve pazaryeri kayıtları gibi konularda başlangıcı birlikte kurabiliriz."},
     {t:"Bordro ve SGK",u:"/hizmetler/bordro-sgk/",r:"Personel girişleri, bordro ve SGK bildirimlerini düzenli olarak yürütürüm."},
     {t:"Vergi ve beyannameler",u:"/hizmetler/vergi-danismanligi/",r:"Beyannamelerinizi sürelerinde hazırlar, vergi konularında yol gösteririm."}
   ];
