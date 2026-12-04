@@ -348,5 +348,75 @@
   "c": "Genel",
   "src": "/yazilar/tarhiyat-oncesi-uzlasma-rehberi/",
   "srct": "Tarhiyat öncesi uzlaşma rehberi (2026)"
+ },
+ {
+  "q": "%5 vergi indiriminden hangi şirketler yararlanamaz?",
+  "a": "GİB’e göre finans ve bankacılık, sigorta ve reasürans, emeklilik şirketleri ile emeklilik yatırım fonları %5 indirim kapsamı dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/vergiye-uyumlu-mukellef-yuzde-5-indirim/",
+  "srct": "Vergiye uyumlu mükellef indirimi: %5 vergi indirimi şartları"
+ },
+ {
+  "q": "Küçük bir kesinleşmiş tarhiyat %5 indirimini engeller mi?",
+  "a": "Kesinleşen tarhiyatlar yıllık indirim sınırının %1’ini aşmıyorsa şart ihlal edilmiş sayılmaz.",
+  "c": "Genel",
+  "src": "/yazilar/vergiye-uyumlu-mukellef-yuzde-5-indirim/",
+  "srct": "Vergiye uyumlu mükellef indirimi: %5 vergi indirimi şartları"
+ },
+ {
+  "q": "Kaçakçılık fiili %5 indirimini nasıl etkiler?",
+  "a": "İndirimin uygulanacağı yıl ile önceki dört yılda VUK 359. maddedeki kaçakçılık fiillerinin işlenmemiş olması gerekir; aksi halde indirimden yararlanılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/vergiye-uyumlu-mukellef-yuzde-5-indirim/",
+  "srct": "Vergiye uyumlu mükellef indirimi: %5 vergi indirimi şartları"
+ },
+ {
+  "q": "Yurt dışındaki işverenden maaş alan beyanname verir mi?",
+  "a": "GİB rehberine göre yabancı ülkedeki işverenden doğrudan alınan ve vergisi kesilmeyen ücretler yıllık beyannameyle bildirilir; bazı istisnalar saklıdır.",
+  "c": "Genel",
+  "src": "/yazilar/ucret-geliri-beyani-kimler-beyanname-verir/",
+  "srct": "Ücret geliri beyanı: maaşlılar ne zaman beyanname verir?"
+ },
+ {
+  "q": "Hazır Beyan Sistemi’ni kimler kullanabilir?",
+  "a": "Yalnızca ücret geliri olan ve vergi dairesinde mükellefiyeti bulunmayanlar dahil, kira ve ücret gibi gelirleri olanlar sistemi kullanabilir. Sistem 7 gün 24 saat açıktır.",
+  "c": "Genel",
+  "src": "/yazilar/ucret-geliri-beyani-kimler-beyanname-verir/",
+  "srct": "Ücret geliri beyanı: maaşlılar ne zaman beyanname verir?"
+ },
+ {
+  "q": "İşyeri adresi değişikliği vergi dairesine kaç günde bildirilir?",
+  "a": "GİB’e göre işi bırakma ile işyeri adresi, iş veya işletme değişiklikleri olayın tarihinden itibaren 1 ay içinde bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesi-acarken-vergi-yukumlulukleri/",
+  "srct": "Şahıs işletmesi açarken vergi yükümlülükleri: ilk adımlar"
+ },
+ {
+  "q": "Perakende satış yapan işletme yazar kasayı ne zaman kullanmaya başlamalı?",
+  "a": "Kapsamdaki birinci ve ikinci sınıf tüccarlar için yeni nesil ödeme kaydedici cihaz yükümlülüğü 30 gün içinde başlar; öncelikli yörelerde bu süre 60 gündür.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesi-acarken-vergi-yukumlulukleri/",
+  "srct": "Şahıs işletmesi açarken vergi yükümlülükleri: ilk adımlar"
+ },
+ {
+  "q": "Kâğıt defterler ne zaman tasdik ettirilir?",
+  "a": "Tasdike tabi kâğıt defterler kullanılmaya başlanmadan önce, yeni işletmelerde işe başlama tarihinden önce tasdik ettirilmelidir; e-Defter için tasdik gerekmez.",
+  "c": "Genel",
+  "src": "/yazilar/yeni-sirketin-ilk-vergi-yukumlulukleri/",
+  "srct": "Yeni şirketin ilk vergi yükümlülükleri: limited ve anonim şirket"
+ },
+ {
+  "q": "Gerçek Faydalanıcı Beyan Formu geç verilirse ceza ne olur?",
+  "a": "GİB rehberine göre formun süresinde verilmemesi veya hatalı verilmesi halinde ceza normal tutarın 3 katı uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/yeni-sirketin-ilk-vergi-yukumlulukleri/",
+  "srct": "Yeni şirketin ilk vergi yükümlülükleri: limited ve anonim şirket"
+ },
+ {
+  "q": "Şirketin vergi levhası her yıl yenilenir mi?",
+  "a": "Evet. Vergi levhası mükellefiyet tesisinden itibaren 1 ay içinde alınır, sonraki yıllarda her yıl mayıs ayının son gününe kadar yenilenir.",
+  "c": "Genel",
+  "src": "/yazilar/yeni-sirketin-ilk-vergi-yukumlulukleri/",
+  "srct": "Yeni şirketin ilk vergi yükümlülükleri: limited ve anonim şirket"
  }
 ]
