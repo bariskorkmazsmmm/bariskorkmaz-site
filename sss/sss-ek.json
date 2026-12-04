@@ -138,5 +138,75 @@
   "c": "Genel",
   "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
   "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Asgari ücret desteği hangi borçlara mahsup edilir?",
+  "a": "SGK’nın 2026/8 sayılı Genelgesine göre destek tutarı, takip eden ay veya aylardan doğan sigorta prim borçlarına mahsup edilir; prim borcu yoksa diğer Kurum borçlarına mahsup edilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-ucret-destegi-2026/",
+  "srct": "Asgari ücret desteği 2026: günlük 42,33 TL, şartlar"
+ },
+ {
+  "q": "Çalışan sayısı azalırsa asgari ücret desteği kaybedilir mi?",
+  "a": "Evet, kaybedilebilir. Cari ayda bildirilen sigortalı sayısı, 2025 yılında en az bildirim yapılan ayın sayısının altına düşmemelidir.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-ucret-destegi-2026/",
+  "srct": "Asgari ücret desteği 2026: günlük 42,33 TL, şartlar"
+ },
+ {
+  "q": "Limited şirket kurarken sermayeyi hemen bankaya yatırmak zorunda mıyım?",
+  "a": "Hayır. Ticaret Bakanlığı’na göre limited şirkette sermayenin tamamı tescili takip eden 24 ay içinde ödenebilir.",
+  "c": "Genel",
+  "src": "/yazilar/limited-ve-anonim-sirket-asgari-sermaye/",
+  "srct": "Limited ve anonim şirket asgari sermaye: 50.000 ve 250.000 TL"
+ },
+ {
+  "q": "Şirket sözleşmesi imzalandıktan sonra tescil için ne kadar süre var?",
+  "a": "Ticaret Bakanlığı’na göre tescil başvurusu, şirket sözleşmesinin imzalanmasını izleyen 30 gün içinde yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/limited-ve-anonim-sirket-asgari-sermaye/",
+  "srct": "Limited ve anonim şirket asgari sermaye: 50.000 ve 250.000 TL"
+ },
+ {
+  "q": "Galeriye araç satarken noter harcı alınır mı?",
+  "a": "7566 sayılı Kanuna göre ikinci el motorlu kara taşıtı ticareti yetki belgesi sahiplerine yapılan satış ve devirlerde binde 2’lik noter harcı alınmaz.",
+  "c": "Genel",
+  "src": "/yazilar/binek-otomobil-gider-sinirlari-2026/",
+  "srct": "Şirket aracı 2026: binek otomobil gider ve amortisman sınırları"
+ },
+ {
+  "q": "Binek araç kirasının 46.000 TL’yi aşan kısmı ne olur?",
+  "a": "2026 yılında aylık kira bedelinin 46.000 TL’yi aşan kısmı gider yazılamaz; kanunen kabul edilmeyen gider olarak dikkate alınır.",
+  "c": "Genel",
+  "src": "/yazilar/binek-otomobil-gider-sinirlari-2026/",
+  "srct": "Şirket aracı 2026: binek otomobil gider ve amortisman sınırları"
+ },
+ {
+  "q": "Emlak vergisinde 2027-2029 yıllarında hangi kural uygulanacak?",
+  "a": "7566 sayılı Kanuna göre 2027, 2028 ve 2029 yıllarında da vergi matrahları ve asgari birim değerler 2026 için öngörülen kurallara göre hesaplanacaktır.",
+  "c": "Genel",
+  "src": "/yazilar/emlak-vergisi-2026-degisiklikleri/",
+  "srct": "Emlak vergisi 2026: 7566 sayılı Kanunla gelen değişiklikler"
+ },
+ {
+  "q": "Konaklama vergisi 2027’de yüzde kaç olacak?",
+  "a": "Yüzde 1’lik indirimli oran 31 Aralık 2026’ya kadar geçerlidir. 2027 için uygulanacak oran yeni bir Cumhurbaşkanı Kararı çıkıp çıkmamasına bağlıdır; Resmî Gazete’nin takip edilmesi gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/konaklama-vergisi-rehberi/",
+  "srct": "Konaklama vergisi 2026: oran %1’e düştü, kimler öder?"
+ },
+ {
+  "q": "Kâğıt fatura kullanan esnaf 2027’ye nasıl hazırlanmalı?",
+  "a": "1 Ocak 2027’den itibaren basit usul ve işletme hesabı mükellefleri dahil tüm faturalar e-Arşiv olarak düzenlenecek. Aralık ayında Gelir İdaresi’nin e-Belge Portalı kullanıcı bilgilerini ve fatura şablonlarını hazırlamak gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-duzenleme-siniri-ve-e-arsiv-2026/",
+  "srct": "Fatura düzenleme sınırı ve e-Arşiv fatura zorunluluğu (2026)"
+ },
+ {
+  "q": "Vergi cezasında indirim başvurusu nereye yapılır?",
+  "a": "GİB’e göre başvuru dilekçesi bağlı olunan vergi dairesine verilebilir veya Dijital Vergi Dairesi üzerinden elektronik ortamda yapılabilir; süre ihbarnamenin tebliğinden itibaren 30 gündür.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-cezalari-2026/",
+  "srct": "Vergi cezaları 2026: usulsüzlük, özel usulsüzlük ve indirim"
  }
 ]
