@@ -219,3 +219,7 @@ footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
 .bk-small{font-size:.9rem;opacity:.85;margin:0}
 .bk-form .btn{justify-self:start}
 .cta-box{background:#e6f1fc;border-left:4px solid #2a76c9;padding:14px 16px;border-radius:10px;margin:28px 0}
+.btn.rdv{background:#fff!important;color:#1d5ea8!important;border:2px solid #2a76c9!important}
+.mbar a.rdv{background:#fff;color:#1d5ea8}
+.mbar{grid-template-columns:repeat(4,1fr)!important}
+.mbar a{font-size:.92rem}
