@@ -225,3 +225,6 @@ footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
 .mbar a{font-size:.92rem}
 .btn.rdv{background:#123f74!important;color:#fff!important;border:2px solid #123f74!important}
 .mbar a.rdv{background:#fff;color:#123f74;font-weight:700}
+.sss-toc{display:flex;flex-wrap:wrap;gap:8px 14px;margin:14px 0 8px}
+#sss .btn.rdv{margin-top:16px}
+main.page h2 small{font-size:.6em;font-weight:500;opacity:.7}
