@@ -418,5 +418,75 @@
   "c": "Genel",
   "src": "/yazilar/yeni-sirketin-ilk-vergi-yukumlulukleri/",
   "srct": "Yeni şirketin ilk vergi yükümlülükleri: limited ve anonim şirket"
+ },
+ {
+  "q": "Gider pusulası kaç gün içinde düzenlenir?",
+  "a": "GİB broşürüne göre gider pusulası, teslim veya hizmet tarihinden itibaren en geç 7 gün içinde düzenlenir.",
+  "c": "Genel",
+  "src": "/yazilar/serbest-meslek-erbabi-ilk-yukumlulukler/",
+  "srct": "Serbest meslek erbabı: işe başlarken vergi yükümlülükleri"
+ },
+ {
+  "q": "Kredi kartıyla tahsilatta da e-SMM düzenlenir mi?",
+  "a": "Evet. Serbest meslek erbabı kredi kartı tahsilatı için POS cihazı bulundurmalı ve POS ile yapılan tahsilatlarda da e-SMM düzenlemelidir.",
+  "c": "Genel",
+  "src": "/yazilar/serbest-meslek-erbabi-ilk-yukumlulukler/",
+  "srct": "Serbest meslek erbabı: işe başlarken vergi yükümlülükleri"
+ },
+ {
+  "q": "Serbest meslek makbuzu kaç nüsha düzenlenir?",
+  "a": "GİB broşürüne göre her tahsilat için iki nüsha düzenlenir ve bir nüshası müşteriye verilir.",
+  "c": "Genel",
+  "src": "/yazilar/serbest-meslek-erbabi-ilk-yukumlulukler/",
+  "srct": "Serbest meslek erbabı: işe başlarken vergi yükümlülükleri"
+ },
+ {
+  "q": "Serbest meslek erbabı hangi beyannameleri verir?",
+  "a": "Yıllık gelir vergisi, geçici vergi, KDV ve muhtasar ve prim hizmet beyannamelerini hiçbir tutar sınırı olmaksızın elektronik ortamda verir.",
+  "c": "Genel",
+  "src": "/yazilar/serbest-meslek-erbabi-ilk-yukumlulukler/",
+  "srct": "Serbest meslek erbabı: işe başlarken vergi yükümlülükleri"
+ },
+ {
+  "q": "Defter-Beyan Sistemi’ndeki defterleri ayrıca kâğıtta saklamam gerekir mi?",
+  "a": "Hayır. GİB’e göre Defter-Beyan Sistemi üzerinden tutulan defterlerin ayrıca kâğıt ortamda saklanmasına gerek yoktur.",
+  "c": "Genel",
+  "src": "/yazilar/serbest-meslek-erbabi-ilk-yukumlulukler/",
+  "srct": "Serbest meslek erbabı: işe başlarken vergi yükümlülükleri"
+ },
+ {
+  "q": "Hazır Beyan’daki önceden doldurulan bilgiler nereden gelir?",
+  "a": "Sistem; tapu, banka, PTT, SGK, sigorta şirketleri, elektrik-su-doğalgaz şirketleri gibi kurumlardan gelen bilgileri kullanır. Bu bilgiler eksik veya hatalı olabileceğinden kontrol edilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/hazir-beyan-sistemi-nasil-kullanilir/",
+  "srct": "Hazır Beyan Sistemi nasıl kullanılır? Adım adım rehber"
+ },
+ {
+  "q": "Hazır Beyan’a girişte hesap bloke olursa ne yapmalıyım?",
+  "a": "GİB broşürüne göre 5 hatalı girişten sonra sistem bloke olur; yarım saat bekleyip tekrar giriş yapabilirsiniz.",
+  "c": "Genel",
+  "src": "/yazilar/hazir-beyan-sistemi-nasil-kullanilir/",
+  "srct": "Hazır Beyan Sistemi nasıl kullanılır? Adım adım rehber"
+ },
+ {
+  "q": "Yurt dışında yaşıyorum, Hazır Beyan için e-Devlet şifresini nereden alırım?",
+  "a": "GİB’e göre yurt dışında yaşayanlar e-Devlet şifresini dış temsilciliklerden alabilir.",
+  "c": "Genel",
+  "src": "/yazilar/hazir-beyan-sistemi-nasil-kullanilir/",
+  "srct": "Hazır Beyan Sistemi nasıl kullanılır? Adım adım rehber"
+ },
+ {
+  "q": "Hazır Beyan’da taslağı kaydetmeden çıkarsam ne olur?",
+  "a": "“Taslak Kaydet” yapılmadan çıkılırsa girilen bilgiler silinir; beyanname ayrıca onaylanmadan gönderilmiş sayılmaz.",
+  "c": "Genel",
+  "src": "/yazilar/hazir-beyan-sistemi-nasil-kullanilir/",
+  "srct": "Hazır Beyan Sistemi nasıl kullanılır? Adım adım rehber"
+ },
+ {
+  "q": "Süresinde verilmeyen beyanname Hazır Beyan’dan verilebilir mi?",
+  "a": "Evet. GİB broşürüne göre süresinde verilmeyen beyannameler sistemde pişmanlık talepli veya kanuni süre sonrası seçenekleriyle verilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/hazir-beyan-sistemi-nasil-kullanilir/",
+  "srct": "Hazır Beyan Sistemi nasıl kullanılır? Adım adım rehber"
  }
 ]
