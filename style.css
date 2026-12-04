@@ -209,3 +209,4 @@ footer{background:#2a76c9;color:#eaf4ff}footer a{color:#fff}
 
 .pillars + p{margin-top:1.2rem}
 .pillars + h3.sub{margin-top:2rem}
+#hakkimda p + h3.sub{margin-top:2rem}
