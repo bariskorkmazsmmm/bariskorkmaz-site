@@ -628,5 +628,75 @@
   "c": "Genel",
   "src": "/yazilar/temettu-ve-mevduat-faizi-vergisi/",
   "srct": "Temettü ve mevduat faizi vergisi: kim beyanname verir?"
+ },
+ {
+  "q": "Anne veya babamdan bağış olarak ev alırsam vergi öder miyim?",
+  "a": "Bağış (ivazsız intikal) yoluyla edinilen mallar veraset ve intikal vergisine tabidir. GİB broşürüne göre anne-baba, eş veya çocuklardan yapılan ivazsız intikallerde (evlat edinenden evlatlığa yapılanlar hariç) ivazsız intikal oranları yarı oranında uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/veraset-ve-intikal-vergisi-2026/",
+  "srct": "Veraset ve intikal vergisi 2026: süreler, istisnalar, oranlar"
+ },
+ {
+  "q": "Bağış yoluyla mal edinince beyanname ne zaman verilir?",
+  "a": "GİB broşürüne göre ivazsız intikallerde beyanname, malın hukuken edinildiği tarihten itibaren 1 ay içinde verilir. 2026’da 66.935 TL’nin altındaki ivazsız intikaller için beyanname verilmez.",
+  "c": "Genel",
+  "src": "/yazilar/veraset-ve-intikal-vergisi-2026/",
+  "srct": "Veraset ve intikal vergisi 2026: süreler, istisnalar, oranlar"
+ },
+ {
+  "q": "Veraset beyannamesine hangi belgeler eklenir?",
+  "a": "Veraset ilamı (sulh hukuk mahkemesi veya noterden alınır), varsa vasiyetname, borç belgeleri ve araç ruhsatı gibi belgeler eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/veraset-ve-intikal-vergisi-2026/",
+  "srct": "Veraset ve intikal vergisi 2026: süreler, istisnalar, oranlar"
+ },
+ {
+  "q": "Veraset beyannamesi hangi vergi dairesine verilir?",
+  "a": "Miras yoluyla intikalde beyanname, ölen kişinin ikametgâhının bulunduğu yerdeki vergi dairesine verilir. Mirasçılar ayrı ayrı ya da birlikte imzalayarak verebilir.",
+  "c": "Genel",
+  "src": "/yazilar/veraset-ve-intikal-vergisi-2026/",
+  "srct": "Veraset ve intikal vergisi 2026: süreler, istisnalar, oranlar"
+ },
+ {
+  "q": "Engelliler hangi araçta ÖTV istisnasından yararlanabilir?",
+  "a": "GİB rehberine göre 2026’da bedeli 2.873.900 TL’nin altındaki taşıtlarda, rehberdeki engellilik ve tadilat şartlarıyla ÖTV istisnası uygulanır. Araç 5 yıl dolmadan istisnadan yararlanamayan birine satılırsa ÖTV ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/engellilik-indirimi-2026/",
+  "srct": "Engellilik indirimi 2026: tutarlar, başvuru ve bordroda uygulama"
+ },
+ {
+  "q": "Engelliler emlak vergisinden muaf mı?",
+  "a": "GİB rehberine göre brüt 200 m²’yi geçmeyen tek konuta (hisseli dahil) sahip engelliler sıfır oranlı bina vergisinden yararlanır. Birden fazla konutu olanlar ve 200 m²’yi aşan konuta sahip olanlar yararlanamaz.",
+  "c": "Genel",
+  "src": "/yazilar/engellilik-indirimi-2026/",
+  "srct": "Engellilik indirimi 2026: tutarlar, başvuru ve bordroda uygulama"
+ },
+ {
+  "q": "Engellilik indirimi maaşımdan fazlaysa kalan kısım iade edilir mi?",
+  "a": "Hayır. GİB rehberine göre aylık ücret matrahını aşan indirim tutarı iade edilmez.",
+  "c": "Genel",
+  "src": "/yazilar/engellilik-indirimi-2026/",
+  "srct": "Engellilik indirimi 2026: tutarlar, başvuru ve bordroda uygulama"
+ },
+ {
+  "q": "Isı yalıtımı harcaması gider yazılabilir mi?",
+  "a": "GİB Ticari Kazanç Rehberi’ne göre işletmeye dahil gayrimenkulün değerini artıran ısı yalıtımı ve enerji tasarrufu harcamaları, yapıldığı yıl doğrudan gider yazılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesinde-gider-yazilabilen-harcamalar/",
+  "srct": "Şahıs işletmesinde hangi giderler yazılır, hangileri yazılamaz?"
+ },
+ {
+  "q": "İşletmeye koyduğum sermaye için faiz gideri yazabilir miyim?",
+  "a": "Hayır. GVK 41. maddeye göre işletme sahibinin işletmeye koyduğu sermaye için hesaplanan faizler gider olarak indirilemez.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesinde-gider-yazilabilen-harcamalar/",
+  "srct": "Şahıs işletmesinde hangi giderler yazılır, hangileri yazılamaz?"
+ },
+ {
+  "q": "Gıda bankacılığı bağışında faturaya ne yazılır?",
+  "a": "GİB rehberine göre faturada “İhtiyaç sahiplerine yardım şartıyla bağışlandığından KDV hesaplanmamıştır.” ibaresinin yer alması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
+  "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
  }
 ]
