@@ -908,5 +908,75 @@
   "c": "Genel",
   "src": "/yazilar/egitim-ve-saglik-harcamalari-indirimi/",
   "srct": "Eğitim ve sağlık harcamaları vergiden nasıl düşülür?"
+ },
+ {
+  "q": "Eser sahibinin mirasçıları telif istisnasından yararlanabilir mi?",
+  "a": "Evet. GVK 18. madde istisnası müellif, mütercim, ressam, bestekâr, bilgisayar programcısı, mucit gibi eser sahiplerinin yanında kanuni mirasçılarını da kapsar.",
+  "c": "Genel",
+  "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
+  "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
+ },
+ {
+  "q": "Fotoğraf ve senaryo satışı telif istisnasına girer mi?",
+  "a": "GİB rehberine göre fotoğraf, film ve senaryo da istisna kapsamındaki eserler arasında sayılmaktadır; şartların ve yıllık sınırın sağlanması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
+  "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
+ },
+ {
+  "q": "Telif istisnası için eserin tescil edilmesi gerekir mi?",
+  "a": "Kayıt-tescili zorunlu olan eserlerde, Fikir ve Sanat Eserleri Kanunu’na göre kayıt-tescil yapılmış olması istisnanın şartlarındandır.",
+  "c": "Genel",
+  "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
+  "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
+ },
+ {
+  "q": "Serbest meslek ödemelerinde genel stopaj oranı kaç?",
+  "a": "GİB rehberine göre GVK 18 kapsamı dışındaki serbest meslek ödemelerinde tevkifat oranı %20’dir; GVK 18 kapsamındaki telif ödemelerinde %17 uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
+  "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
+ },
+ {
+  "q": "İki ortaklı yüzde elli-yüzde elli şirkette gerçek faydalanıcı kimdir?",
+  "a": "Sermayenin %25’ini aşan hisseye sahip gerçek kişi ortakların tamamı gerçek faydalanıcıdır; bu örnekte her iki ortak da bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/gercek-faydalanici-bildirimi/",
+  "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
+ },
+ {
+  "q": "Adi ortaklıkta gerçek faydalanıcı bildirimini kim yapar?",
+  "a": "529 Sıra No.lu VUK Genel Tebliğine göre adi ortaklıkta en yüksek paya sahip ortak bildirimle yükümlüdür.",
+  "c": "Genel",
+  "src": "/yazilar/gercek-faydalanici-bildirimi/",
+  "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
+ },
+ {
+  "q": "Gerçek faydalanıcı bildirimi kâğıtla yapılabilir mi?",
+  "a": "Hayır. Bildirim yalnızca elektronik ortamda yapılır; kâğıt ortamında yapılan bildirimler verilmemiş sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/gercek-faydalanici-bildirimi/",
+  "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
+ },
+ {
+  "q": "Gerçek faydalanıcı bildirimini mali müşavir gönderebilir mi?",
+  "a": "Evet. Tebliğe göre bildirim serbest muhasebeci mali müşavir veya yeminli mali müşavir aracılığıyla da gönderilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/gercek-faydalanici-bildirimi/",
+  "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
+ },
+ {
+  "q": "Şirkette %25’i aşan ortak yoksa kim bildirilir?",
+  "a": "Önce şirketi nihai olarak kontrol eden gerçek kişi bildirilir; o da belirlenemezse en üst düzey icra yetkisine sahip kişi (ör. müdür veya yönetim kurulu başkanı) bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/gercek-faydalanici-bildirimi/",
+  "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
+ },
+ {
+  "q": "Tasfiye hâlindeki şirket gerçek faydalanıcı bildirimi yapar mı?",
+  "a": "Evet. Tebliğe göre bildirim yükümlülüğü tasfiye hâlindekiler dahil faal kurumlar vergisi mükelleflerini kapsar.",
+  "c": "Genel",
+  "src": "/yazilar/gercek-faydalanici-bildirimi/",
+  "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
  }
 ]
