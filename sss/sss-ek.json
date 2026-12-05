@@ -931,13 +931,6 @@
   "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
  },
  {
-  "q": "Serbest meslek ödemelerinde genel stopaj oranı kaç?",
-  "a": "GİB rehberine göre GVK 18 kapsamı dışındaki serbest meslek ödemelerinde tevkifat oranı %20’dir; GVK 18 kapsamındaki telif ödemelerinde %17 uygulanır.",
-  "c": "Genel",
-  "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
-  "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
- },
- {
   "q": "İki ortaklı yüzde elli-yüzde elli şirkette gerçek faydalanıcı kimdir?",
   "a": "Sermayenin %25’ini aşan hisseye sahip gerçek kişi ortakların tamamı gerçek faydalanıcıdır; bu örnekte her iki ortak da bildirilir.",
   "c": "Genel",
@@ -978,5 +971,12 @@
   "c": "Genel",
   "src": "/yazilar/gercek-faydalanici-bildirimi/",
   "srct": "Gerçek faydalanıcı bildirimi: kim bildirilir, ne zaman?"
+ },
+ {
+  "q": "Telif istisnası olan eser sahibi beyanname verir mi?",
+  "a": "İstisna kapsamındaki kazançların yıllık toplamı gelir vergisi tarifesinin dördüncü dilim tutarını aşmadıkça bu kazançlar için beyanname verilmez; ödeme yapan işletme %17 oranında vergi keser.",
+  "c": "Genel",
+  "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
+  "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
  }
 ]
