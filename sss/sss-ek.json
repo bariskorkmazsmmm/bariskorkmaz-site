@@ -698,5 +698,75 @@
   "c": "Genel",
   "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
   "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
+ },
+ {
+  "q": "İşe devam eden mirasçılar ölen kişinin defterlerini kullanabilir mi?",
+  "a": "GİB rehberine göre ölen kişinin defter ve belgeleri, ölüm tarihini içeren hesap dönemi sonuna kadar kullanılabilir. Yeni hesap dönemi için mirasçılar kendi adlarına defter tasdik ettirir.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "Mirasçılar işletmeyi devam ettirmezse KDV çıkar mı?",
+  "a": "Evet. GİB rehberine göre işe devam edilmezse işletmedeki ticari mal, demirbaş ve taşınmazlar üzerinden KDV hesaplanır ve ölen kişi adına verilecek son beyannamede beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "İşletme sahibi vefat edince KDV beyannamesi süresi uzar mı?",
+  "a": "Evet. GİB rehberine göre mükellefin ölümü hâlinde KDV beyannamesi verme süresine 3 ay eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "Vefat yılında geçici vergi beyannamesi verilir mi?",
+  "a": "GİB rehberine göre ölüm dönemi için geçici vergi beyannamesi istenmez; ölüm tarihine kadar olan kazanç yıllık beyannameyle beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "Miras ne kadar süre içinde reddedilebilir?",
+  "a": "GİB rehberinde belirtildiği üzere miras 3 ay içinde reddedilebilir; bu süre içinde mirasın kabul edildiğine dair bilgi yoksa mirasçılar hakkında vergi borcu için takip yapılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "Ölen kişinin peşin tahsil ettiği kiralar nasıl beyan edilir?",
+  "a": "GİB rehberine göre gelecek yıllara ait peşin tahsil edilmiş kiralar, mirasçılar tarafından içinde bulunulan yılın geliri olarak beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "Ölüm nedeniyle ödenen tazminatlar vergiye tabi mi?",
+  "a": "GİB rehberine göre ölüm dolayısıyla verilen tazminat ve yardımlar ile sosyal sigorta kuruluşlarının dul ve yetimlere verdiği tazminat ve yardımlar gelir vergisinden istisnadır.",
+  "c": "Genel",
+  "src": "/yazilar/mirascilarin-vergi-yukumlulukleri/",
+  "srct": "Vefat eden işletme sahibinin vergi işleri: mirasçılar ne yapmalı?"
+ },
+ {
+  "q": "Ölüm yurt dışında olursa veraset beyannamesi süresi nedir?",
+  "a": "GİB broşürüne göre mirasçı Türkiye’deyse 6 ay, ölenin bulunduğu ülkedeyse 4 ay, başka bir yabancı ülkedeyse 8 ay içinde beyanname verilir.",
+  "c": "Genel",
+  "src": "/yazilar/veraset-ve-intikal-vergisi-2026/",
+  "srct": "Veraset ve intikal vergisi 2026: süreler, istisnalar, oranlar"
+ },
+ {
+  "q": "Çekiliş ikramiyesi vergiye tabi mi?",
+  "a": "GİB broşürüne göre piyango ve çekilişlerde kazanılan ikramiyeler veraset ve intikal vergisine tabidir; 2026 istisnası 66.935 TL, oran %20’dir.",
+  "c": "Genel",
+  "src": "/yazilar/veraset-ve-intikal-vergisi-2026/",
+  "srct": "Veraset ve intikal vergisi 2026: süreler, istisnalar, oranlar"
+ },
+ {
+  "q": "Erkek çalışana verilen kreş yardımı vergiden istisna mı?",
+  "a": "GİB Ücret Geliri Rehberi’ne göre kreş ve gündüz bakımevi istisnası kadın çalışanlar için düzenlenmiştir; erkek çalışana yapılan ödeme ücret olarak vergilendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/ucret-istisnalari-yemek-yol-kres-2026/",
+  "srct": "Ücretlerde vergi istisnaları 2026: yemek, yol, kreş, harcırah"
  }
 ]
