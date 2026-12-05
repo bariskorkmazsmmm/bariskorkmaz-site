@@ -558,5 +558,75 @@
   "c": "Genel",
   "src": "/yazilar/e-fatura-e-arsiv-farki/",
   "srct": "e-Fatura ve e-Arşiv fatura arasındaki fark"
+ },
+ {
+  "q": "Asgari kurumlar vergisi geçici vergi dönemlerinde de hesaplanır mı?",
+  "a": "Evet. GİB rehberine göre asgari kurumlar vergisi her geçici vergi döneminde de hesaplanır. Ödenen geçici vergiler ve tevkifat yoluyla ödenen kurumlar vergisi hesaplanan asgari vergiden mahsup edilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-kurumlar-vergisi-rehberi/",
+  "srct": "Asgari kurumlar vergisi nedir, şirketler nasıl hesaplar?"
+ },
+ {
+  "q": "Bağış ve sponsorluk harcamaları asgari kurumlar vergisi matrahından düşülür mü?",
+  "a": "Hayır. GİB rehberine göre sponsorluk, bağış ve yardımlar ile yatırım indirimi gibi kalemler asgari kurumlar vergisi matrahından düşülemez.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-kurumlar-vergisi-rehberi/",
+  "srct": "Asgari kurumlar vergisi nedir, şirketler nasıl hesaplar?"
+ },
+ {
+  "q": "Ar-Ge indirimi asgari kurumlar vergisi hesabında dikkate alınır mı?",
+  "a": "Evet. GİB rehberinde Ar-Ge ve tasarım indirimi, asgari kurumlar vergisi matrahından düşülebilecek indirimler arasında sayılmaktadır.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-kurumlar-vergisi-rehberi/",
+  "srct": "Asgari kurumlar vergisi nedir, şirketler nasıl hesaplar?"
+ },
+ {
+  "q": "Asgari kurumlar vergisi ne zamandan beri uygulanıyor?",
+  "a": "7524 sayılı Kanunla Kurumlar Vergisi Kanunu’na eklenen 32/C maddesiyle getirildi. GİB rehberine göre 2025 yılı kazançlarından, 2025 yılı I. geçici vergi döneminden itibaren uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-kurumlar-vergisi-rehberi/",
+  "srct": "Asgari kurumlar vergisi nedir, şirketler nasıl hesaplar?"
+ },
+ {
+  "q": "Kur farkı ve kıdem tazminatı karşılığı iptali asgari vergi matrahına dahil mi?",
+  "a": "GİB rehberine göre beyannamede “Diğer indirimler” satırında yer alan kur farkı, değerleme farkı ve kıdem tazminatı karşılığı iptali gibi tutarlar asgari kurumlar vergisi matrahına dahil edilmez.",
+  "c": "Genel",
+  "src": "/yazilar/asgari-kurumlar-vergisi-rehberi/",
+  "srct": "Asgari kurumlar vergisi nedir, şirketler nasıl hesaplar?"
+ },
+ {
+  "q": "Üretim yapan şirkete 2026’da kurumlar vergisi indirimi var mı?",
+  "a": "GİB’in Mart 2026 rehberine göre sanayi sicil belgesine sahip ve fiilen üretim yapan kurumların münhasıran üretim faaliyetinden elde ettikleri kazançlara 1 puan indirim uygulanır. 7582 sayılı Kanunla getirilen %12,5 oranı ise 2027 ve sonrası kazançlar içindir.",
+  "c": "Genel",
+  "src": "/yazilar/kurumlar-vergisi-oranlari-2026/",
+  "srct": "Kurumlar vergisi oranları 2026: %25, %30, indirimler ve 2027’de %12,5"
+ },
+ {
+  "q": "Halka arz edilen şirketlere kurumlar vergisi indirimi var mı?",
+  "a": "Payları Borsa İstanbul’da ilk kez işlem görmek üzere en az %20 oranında halka arz edilen kurumlara, halka arz dönemi dahil beş hesap dönemi boyunca 2 puan indirim uygulanır. Bankalar, sigorta şirketleri gibi sayılan finans kurumları bu indirimden yararlanamaz.",
+  "c": "Genel",
+  "src": "/yazilar/kurumlar-vergisi-oranlari-2026/",
+  "srct": "Kurumlar vergisi oranları 2026: %25, %30, indirimler ve 2027’de %12,5"
+ },
+ {
+  "q": "Ev satışında endeksleme hangi ayların endeksiyle yapılır?",
+  "a": "GİB rehberine göre alış bedeli, edinme ayından önceki ay ile satış ayından önceki ayın Yİ-ÜFE endeksleri karşılaştırılarak artırılır. Bunun için artışın %10 veya daha fazla olması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/ev-satisinda-deger-artisi-kazanci-2026/",
+  "srct": "Ev satarken vergi: değer artışı kazancı ve 5 yıl kuralı"
+ },
+ {
+  "q": "Ev satışında ödenen harçlar kazançtan düşülür mü?",
+  "a": "Evet. Safi değer artışı, satış bedelinden endekslenmiş maliyet ile satışla ilgili giderler ve ödenen vergi ve harçlar düşülerek bulunur; bu giderlerin belgelerini saklamak gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/ev-satisinda-deger-artisi-kazanci-2026/",
+  "srct": "Ev satarken vergi: değer artışı kazancı ve 5 yıl kuralı"
+ },
+ {
+  "q": "Katılım bankası kâr payı beyan edilir mi?",
+  "a": "GİB rehberine göre katılım bankalarının katılma hesabı kâr payları, tutarı ne olursa olsun yıllık beyannameyle beyan edilmez; yapılan kesinti nihai vergidir.",
+  "c": "Genel",
+  "src": "/yazilar/temettu-ve-mevduat-faizi-vergisi/",
+  "srct": "Temettü ve mevduat faizi vergisi: kim beyanname verir?"
  }
 ]
