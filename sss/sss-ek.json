@@ -768,5 +768,75 @@
   "c": "Genel",
   "src": "/yazilar/ucret-istisnalari-yemek-yol-kres-2026/",
   "srct": "Ücretlerde vergi istisnaları 2026: yemek, yol, kreş, harcırah"
+ },
+ {
+  "q": "İzahat zammı nedir?",
+  "a": "İzaha davet uygulamasında, mükellefin süresinde açıklama yapması ve vergiyi ödemesi hâlinde uygulanan zamdır. Gecikme zammı oranına bağlıdır ve 27 Kasım 2026’dan itibaren aylık %3,2’dir.",
+  "c": "Genel",
+  "src": "/yazilar/gecikme-zammi-ve-gecikme-faizi-2026/",
+  "srct": "Gecikme zammı ve gecikme faizi: yeni oran aylık %3,2"
+ },
+ {
+  "q": "Vergi borcumu tek seferde ödeyemezsem ne yapabilirim?",
+  "a": "Vergi dairesinden tecil ve taksitlendirme talep edilebilir; bu durumda gecikme zammı yerine tecil faizi uygulanır. Tecil faizi oranı ayrı tebliğlerle belirlenir, başvuru öncesinde güncel oran kontrol edilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/gecikme-zammi-ve-gecikme-faizi-2026/",
+  "srct": "Gecikme zammı ve gecikme faizi: yeni oran aylık %3,2"
+ },
+ {
+  "q": "Paylı mülkiyetteki evde değerli konut vergisini kim öder?",
+  "a": "GİB rehberine göre paylı mülkiyette her malik hissesi oranında sorumludur; elbirliği mülkiyette ise malikler müteselsilen sorumludur.",
+  "c": "Genel",
+  "src": "/yazilar/degerli-konut-vergisi-2026/",
+  "srct": "Değerli konut vergisi 2026: sınır, oranlar ve tek konut istisnası"
+ },
+ {
+  "q": "Değerli konut vergisi emlak vergisinin yerine geçer mi?",
+  "a": "Hayır. Değerli konut vergisi emlak vergisinden ayrı bir vergidir; kapsamdaki konutlar için ikisi ayrı ayrı ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/degerli-konut-vergisi-2026/",
+  "srct": "Değerli konut vergisi 2026: sınır, oranlar ve tek konut istisnası"
+ },
+ {
+  "q": "Değerli konut vergisi mükellefiyeti ne zaman başlar?",
+  "a": "GİB rehberine göre bina vergi değerinin sınırı aşması gibi durumlarda mükellefiyet izleyen yıldan itibaren başlar.",
+  "c": "Genel",
+  "src": "/yazilar/degerli-konut-vergisi-2026/",
+  "srct": "Değerli konut vergisi 2026: sınır, oranlar ve tek konut istisnası"
+ },
+ {
+  "q": "Şirketler genç girişimci istisnasından yararlanabilir mi?",
+  "a": "Hayır. İstisna, ilk kez gelir vergisi mükellefi olan 29 yaşını doldurmamış tam mükellef gerçek kişilere uygulanır; anonim ve limited şirketler kapsam dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/genc-girisimci-istisnasi-2026/",
+  "srct": "Genç girişimci istisnası 2026: 400.000 TL, şartlar ve süre"
+ },
+ {
+  "q": "Var olan bir işletmeye ortak olursam genç girişimci istisnası alır mıyım?",
+  "a": "Hayır. GİB rehberine göre mevcut bir işletmeye sonradan ortak olanlar istisnadan yararlanamaz; adi ortaklıkta ise tüm ortakların şartları taşıması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/genc-girisimci-istisnasi-2026/",
+  "srct": "Genç girişimci istisnası 2026: 400.000 TL, şartlar ve süre"
+ },
+ {
+  "q": "Serbest meslek erbabı genç girişimci istisnasından yararlanabilir mi?",
+  "a": "Evet. İstisna ticari ve zirai faaliyetin yanında mesleki (serbest meslek) faaliyet nedeniyle ilk kez mükellef olan gençleri de kapsar.",
+  "c": "Genel",
+  "src": "/yazilar/genc-girisimci-istisnasi-2026/",
+  "srct": "Genç girişimci istisnası 2026: 400.000 TL, şartlar ve süre"
+ },
+ {
+  "q": "Genç girişimci işe başlama bildirimini geç yaparsa ne olur?",
+  "a": "İşe başlama bildiriminin kanuni süresinde yapılması istisnanın şartlarından biridir; süresinde yapılmazsa istisnadan yararlanılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/genc-girisimci-istisnasi-2026/",
+  "srct": "Genç girişimci istisnası 2026: 400.000 TL, şartlar ve süre"
+ },
+ {
+  "q": "Kamuya yararlı olmayan bir derneğe yapılan bağış vergiden düşülür mü?",
+  "a": "Hayır. GİB rehberine göre kamuya yararlı sayılmayan dernekler ile vergi muafiyeti tanınmamış vakıflara yapılan bağışlar indirilemez.",
+  "c": "Genel",
+  "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
+  "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
  }
 ]
