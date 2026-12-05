@@ -488,5 +488,75 @@
   "c": "Genel",
   "src": "/yazilar/hazir-beyan-sistemi-nasil-kullanilir/",
   "srct": "Hazır Beyan Sistemi nasıl kullanılır? Adım adım rehber"
+ },
+ {
+  "q": "Ev satışında 5 yıllık süre hangi tarihten başlar?",
+  "a": "GİB rehberine göre esas olan tapu tescil tarihidir. Konutun fiilen kullanıma hazır teslim edildiği su, elektrik aboneliği veya tahsis belgesi gibi belgelerle kanıtlanırsa fiili teslim tarihi esas alınabilir.",
+  "c": "Genel",
+  "src": "/yazilar/ev-satisinda-deger-artisi-kazanci-2026/",
+  "srct": "Ev satarken vergi: değer artışı kazancı ve 5 yıl kuralı"
+ },
+ {
+  "q": "Aynı yıl iki ev satarsam istisna her satışa ayrı uygulanır mı?",
+  "a": "Hayır. Değer artışı kazancı istisnası o yılın toplam kazancına bir kez uygulanır; aynı yıl yapılan satışların kazançları birlikte değerlendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/ev-satisinda-deger-artisi-kazanci-2026/",
+  "srct": "Ev satarken vergi: değer artışı kazancı ve 5 yıl kuralı"
+ },
+ {
+  "q": "Ev satışından doğan vergi ne zaman ödenir?",
+  "a": "İstisnayı aşan kazanç, satış yılını izleyen yılın mart ayında yıllık gelir vergisi beyannamesiyle beyan edilir. Vergi mart ve temmuz aylarında iki eşit taksitte ödenir; örneğin 2026’daki satış 2027 mart ayında beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/ev-satisinda-deger-artisi-kazanci-2026/",
+  "srct": "Ev satarken vergi: değer artışı kazancı ve 5 yıl kuralı"
+ },
+ {
+  "q": "Sürekli ev alıp satan kişinin kazancı değer artışı mı sayılır?",
+  "a": "Hayır. Gayrimenkul alım-satımını ticari faaliyet olarak yapanların kazancı değer artışı kazancı değil, ticari kazanç olarak vergilendirilir. Bu durumda defter tutma ve dönemsel beyan yükümlülükleri de gündeme gelir.",
+  "c": "Genel",
+  "src": "/yazilar/ev-satisinda-deger-artisi-kazanci-2026/",
+  "srct": "Ev satarken vergi: değer artışı kazancı ve 5 yıl kuralı"
+ },
+ {
+  "q": "Temettüden kesilen stopaj beyannamede düşülür mü?",
+  "a": "Evet. GİB rehberine göre kâr payı beyan edildiğinde, şirketin yaptığı kesintinin tamamı (istisna kısmına isabet eden dahil) hesaplanan vergiden mahsup edilir; mahsup edilemeyen kısım iade edilir.",
+  "c": "Genel",
+  "src": "/yazilar/temettu-ve-mevduat-faizi-vergisi/",
+  "srct": "Temettü ve mevduat faizi vergisi: kim beyanname verir?"
+ },
+ {
+  "q": "Eurobond faizi beyan edilir mi?",
+  "a": "GİB rehberine göre yurt dışında ihraç edilen devlet tahvillerinin faizleri, toplamı 2025 gelirleri için 330.000 TL’yi aşarsa yıllık beyannameyle beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/temettu-ve-mevduat-faizi-vergisi/",
+  "srct": "Temettü ve mevduat faizi vergisi: kim beyanname verir?"
+ },
+ {
+  "q": "Kıdem tazminatı için en az ne kadar çalışmak gerekir?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı rehberine göre aynı işverene bağlı olarak en az bir yıl çalışmış olmak gerekir. Her tam yıl için 30 günlük ücret tutarında ödenir; bir yıldan artan süreler için oransal ödeme yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı: kimler alır, nasıl hesaplanır?"
+ },
+ {
+  "q": "Kıdem tazminatından hangi kesinti yapılır?",
+  "a": "Kıdem tazminatından yalnızca damga vergisi kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı: kimler alır, nasıl hesaplanır?"
+ },
+ {
+  "q": "Yıl sonunda hangi kontrolleri yapmalıyım?",
+  "a": "Stok sayımı, kasa ve banka bakiyelerinin kontrolü, müşteri ve tedarikçilerle cari hesap mutabakatı, eksik fatura kontrolü, amortisman kayıtları ve dövizli hesapların değerlemesi başlıca kontrollerdir. Kontroller defter türüne ve faaliyete göre değişebilir.",
+  "c": "Genel",
+  "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
+  "srct": "Yıl sonu kapanış kontrol listesi"
+ },
+ {
+  "q": "e-Fatura ile e-Arşiv fatura arasındaki fark nedir?",
+  "a": "Fark, faturayı alan tarafa göre belirlenir. Alıcı da e-Fatura sistemine kayıtlıysa e-Fatura düzenlenir; alıcı kayıtlı değilse, örneğin bireysel bir müşteriyse e-Arşiv fatura düzenlenir ve e-posta ya da çıktı olarak verilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/e-fatura-e-arsiv-farki/",
+  "srct": "e-Fatura ve e-Arşiv fatura arasındaki fark"
  }
 ]
