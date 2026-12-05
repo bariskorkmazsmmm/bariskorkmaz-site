@@ -1048,5 +1048,75 @@
   "c": "Genel",
   "src": "/yazilar/sgk-tesvikleri-2026-isverenler/",
   "srct": "SGK teşvikleri 2026: işverenler hangi desteklerden yararlanır?"
+ },
+ {
+  "q": "Kısa vadeli sigorta kolları primini kim öder?",
+  "a": "SGK İşveren Prim Oranları sayfasına göre 4/a sigortalılar için kısa vadeli sigorta kolları primi %2,25’tir ve tamamı işveren tarafından ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-prim-oranlari-2026/",
+  "srct": "SGK prim oranları 2026: işçi ve işveren payları, tavan ve taban"
+ },
+ {
+  "q": "İşsizlik sigortası primi işçi ve işveren için kaç?",
+  "a": "SGK sayfasına göre işsizlik sigortası primi işçi payı %1, işveren payı %2’dir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-prim-oranlari-2026/",
+  "srct": "SGK prim oranları 2026: işçi ve işveren payları, tavan ve taban"
+ },
+ {
+  "q": "Genel sağlık sigortası primi maaştan ne kadar kesilir?",
+  "a": "4/a sigortalılarda genel sağlık sigortası primi çalışan için %5, işveren için %7,5’tir; toplam %12,5.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-prim-oranlari-2026/",
+  "srct": "SGK prim oranları 2026: işçi ve işveren payları, tavan ve taban"
+ },
+ {
+  "q": "SGK primi brüt asgari ücretin altında gösterilebilir mi?",
+  "a": "Hayır. 2026 prime esas kazanç alt sınırı aylık 33.030 TL olup brüt asgari ücrete eşittir; prim en az bu tutar üzerinden hesaplanır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-prim-oranlari-2026/",
+  "srct": "SGK prim oranları 2026: işçi ve işveren payları, tavan ve taban"
+ },
+ {
+  "q": "Prime esas kazanç üst sınırını aşan maaşa prim ödenir mi?",
+  "a": "Hayır. Üst sınırı (2026’da aylık 297.270 TL) aşan kısım için SGK primi hesaplanmaz.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-prim-oranlari-2026/",
+  "srct": "SGK prim oranları 2026: işçi ve işveren payları, tavan ve taban"
+ },
+ {
+  "q": "Gelir testi yaptırmazsam GSS primi öder miyim?",
+  "a": "Evet. SGK’ya göre gelir testi yaptırmak istemeyenler de genel sağlık sigortası primi ödemek zorundadır.",
+  "c": "Genel",
+  "src": "/yazilar/gss-primi-2026-gelir-testi/",
+  "srct": "GSS primi 2026: kim öder, ne kadar, gelir testi nasıl yapılır?"
+ },
+ {
+  "q": "Gelir testinde aileye kimler dahil edilir?",
+  "a": "SGK’ya göre aynı hanede yaşayan eş, evli olmayan çocuklar ve başvuranın anne-babası; öğrenim nedeniyle başka hanede yaşayan, evli olmayan ve 25 yaşını doldurmamış çocuklar da aileye dahildir.",
+  "c": "Genel",
+  "src": "/yazilar/gss-primi-2026-gelir-testi/",
+  "srct": "GSS primi 2026: kim öder, ne kadar, gelir testi nasıl yapılır?"
+ },
+ {
+  "q": "Üniversitedeki çocuğum benim üzerimden sağlık hizmeti alabilir mi?",
+  "a": "SGK’ya göre yükseköğrenimdeki çocuklar 25 yaşını, lise öğrencileri 20 yaşını, diğer çocuklar 18 yaşını doldurana kadar bakmakla yükümlü olunan kişi sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/gss-primi-2026-gelir-testi/",
+  "srct": "GSS primi 2026: kim öder, ne kadar, gelir testi nasıl yapılır?"
+ },
+ {
+  "q": "Anne ve babam benim üzerimden sağlık hizmeti alabilir mi?",
+  "a": "SGK’ya göre geçimi Kurumun belirlediği kriterlere göre sigortalı tarafından sağlanan anne ve baba bakmakla yükümlü olunan kişi sayılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/gss-primi-2026-gelir-testi/",
+  "srct": "GSS primi 2026: kim öder, ne kadar, gelir testi nasıl yapılır?"
+ },
+ {
+  "q": "İşletmemi kapatırsam sağlık güvencem ne olur?",
+  "a": "Başka bir kapsamda sigortalı veya bakmakla yükümlü olunan kişi değilseniz genel sağlık sigortalısı sayılırsınız ve gelir testi sonucuna göre GSS primi ödersiniz; emeklilik için gün biriktirmek isterseniz isteğe bağlı sigorta da bir seçenektir.",
+  "c": "Genel",
+  "src": "/yazilar/gss-primi-2026-gelir-testi/",
+  "srct": "GSS primi 2026: kim öder, ne kadar, gelir testi nasıl yapılır?"
  }
 ]
