@@ -978,5 +978,75 @@
   "c": "Genel",
   "src": "/yazilar/telif-kazanci-istisnasi-gvk-18/",
   "srct": "Yazar, çevirmen, yazılımcı: telif kazancı istisnası (GVK 18)"
+ },
+ {
+  "q": "İsteğe bağlı sigortalılık ne zaman başlar?",
+  "a": "SGK’ya göre isteğe bağlı sigortalılık, başvurunun Kurum kayıtlarına girdiği tarihi izleyen günden itibaren başlar.",
+  "c": "Genel",
+  "src": "/yazilar/istege-bagli-sigorta-2026/",
+  "srct": "İsteğe bağlı sigorta 2026: şartlar, %33 prim ve 12 ay kuralı"
+ },
+ {
+  "q": "Emekli olan kişi isteğe bağlı sigortalı olabilir mi?",
+  "a": "Hayır. SGK’ya göre kendi sigortalılığı nedeniyle Türkiye’de malullük veya yaşlılık aylığı alanlar isteğe bağlı sigortalı olamaz.",
+  "c": "Genel",
+  "src": "/yazilar/istege-bagli-sigorta-2026/",
+  "srct": "İsteğe bağlı sigorta 2026: şartlar, %33 prim ve 12 ay kuralı"
+ },
+ {
+  "q": "Yarı zamanlı çalışan eksik günlerini isteğe bağlı sigortayla tamamlayabilir mi?",
+  "a": "Evet. SGK’ya göre ay içinde 30 günden az veya tam gün çalışmayanlar isteğe bağlı sigortalı olabilir.",
+  "c": "Genel",
+  "src": "/yazilar/istege-bagli-sigorta-2026/",
+  "srct": "İsteğe bağlı sigorta 2026: şartlar, %33 prim ve 12 ay kuralı"
+ },
+ {
+  "q": "İsteğe bağlı sigorta Bağ-Kur sayılır mı?",
+  "a": "SGK’ya göre 1 Ekim 2008’den itibaren ilk defa isteğe bağlı sigortalı olanların prim ödenen süreleri 4/1-(b) kapsamında sigortalılık süresi sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/istege-bagli-sigorta-2026/",
+  "srct": "İsteğe bağlı sigorta 2026: şartlar, %33 prim ve 12 ay kuralı"
+ },
+ {
+  "q": "Doğumdan sonra çalıştığım süreler borçlanmaya dahil edilir mi?",
+  "a": "Hayır. SGK’ya göre doğumdan sonra adına prim ödenmiş süreler 2 yıllık süreden düşülür, kalan kısım borçlanılır.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-borclanmasi/",
+  "srct": "Doğum borçlanması: şartlar, %32 prim ve başvuru"
+ },
+ {
+  "q": "Çocuk vefat ederse doğum borçlanması yapılabilir mi?",
+  "a": "Borçlanılacak süre içinde çocuğun yaşaması gerekir; çocuk bu süre içinde vefat ederse borçlanma vefat tarihine kadar olan süreyle sınırlıdır.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-borclanmasi/",
+  "srct": "Doğum borçlanması: şartlar, %32 prim ve başvuru"
+ },
+ {
+  "q": "Doktora veya tıpta uzmanlık süresi borçlanılabilir mi?",
+  "a": "Evet. SGK’ya göre sigortasız yapılan normal doktora veya tıpta uzmanlık öğrenim süreleri borçlanılabilir; oran %45’tir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Kısmi süreli çalışmada eksik kalan günler borçlanılabilir mi?",
+  "a": "Evet. 25 Şubat 2011 sonrası kısmi süreli çalışmada eksik kalan süreler borçlanılabilir; genel sağlık sigortası primi ödenmiş eksik sürelerde oran %39’dur.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Ar-Ge personeli için SGK teşviki var mı?",
+  "a": "SGK sayfasına göre Ar-Ge, tasarım ve destek personeli için işveren hissesinin yarısı 31.12.2028’e kadar karşılanır (5746/3).",
+  "c": "Genel",
+  "src": "/yazilar/sgk-tesvikleri-2026-isverenler/",
+  "srct": "SGK teşvikleri 2026: işverenler hangi desteklerden yararlanır?"
+ },
+ {
+  "q": "Sosyal yardım alan birini işe alırsam teşvik var mı?",
+  "a": "SGK sayfasına göre nakdi düzenli sosyal yardım alan hanelerden işe alınan belirli sigortalılar için işveren hissesinin tamamı 1 yıl süreyle Aile ve Sosyal Hizmetler Bakanlığınca karşılanır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-tesvikleri-2026-isverenler/",
+  "srct": "SGK teşvikleri 2026: işverenler hangi desteklerden yararlanır?"
  }
 ]
