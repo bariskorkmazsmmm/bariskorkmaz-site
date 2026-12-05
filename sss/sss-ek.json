@@ -838,5 +838,75 @@
   "c": "Genel",
   "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
   "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
+ },
+ {
+  "q": "Traktör sayısı çiftçinin vergilendirmesini etkiler mi?",
+  "a": "Evet. GİB rehberine göre biçerdöver gibi bir aracı olan veya 10 yaşından küçük ikiden fazla traktörü bulunan çiftçiler gerçek usulde vergilendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/zirai-kazanc-ciftci-vergilendirme-2026/",
+  "srct": "Çiftçi ve seracılar nasıl vergilendirilir? Zirai kazanç rehberi"
+ },
+ {
+  "q": "Hayvancılıkta işletme büyüklüğü sınırı nedir?",
+  "a": "GİB rehberine göre büyükbaş hayvanda 150 baş, küçükbaş hayvanda 750 baş, arıcılıkta 500 kovandır; bu ölçüleri aşanlar gerçek usulde vergilendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/zirai-kazanc-ciftci-vergilendirme-2026/",
+  "srct": "Çiftçi ve seracılar nasıl vergilendirilir? Zirai kazanç rehberi"
+ },
+ {
+  "q": "Çiftçi ürününü kendi dükkânında satarsa ne olur?",
+  "a": "GİB rehberine göre ürünün dükkân veya mağazaya getirilmesine kadar olan kısım zirai faaliyet, dükkânda satış ise ticari faaliyet sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/zirai-kazanc-ciftci-vergilendirme-2026/",
+  "srct": "Çiftçi ve seracılar nasıl vergilendirilir? Zirai kazanç rehberi"
+ },
+ {
+  "q": "Çiftçinin çalıştırdığı işçilerin ücretinden vergi kesilir mi?",
+  "a": "Gerçek usulde vergilendirilmeyen çiftçilerin işçilerine ödediği ücretler gelir vergisinden istisnadır; gerçek usuldeki çiftçiler ise ücretlerden vergi keser ve muhtasar beyanname verir.",
+  "c": "Genel",
+  "src": "/yazilar/zirai-kazanc-ciftci-vergilendirme-2026/",
+  "srct": "Çiftçi ve seracılar nasıl vergilendirilir? Zirai kazanç rehberi"
+ },
+ {
+  "q": "Gerçek usuldeki çiftçi gelir vergisini ne zaman öder?",
+  "a": "GİB rehberine göre toplam gelirinin %75’i veya daha fazlası zirai kazançtan oluşan çiftçiler vergiyi kasım ve aralık aylarında, diğerleri mart ve temmuz aylarında öder.",
+  "c": "Genel",
+  "src": "/yazilar/zirai-kazanc-ciftci-vergilendirme-2026/",
+  "srct": "Çiftçi ve seracılar nasıl vergilendirilir? Zirai kazanç rehberi"
+ },
+ {
+  "q": "Üniversitedeki çocuğumun harcamalarını indirebilir miyim?",
+  "a": "GİB broşürüne göre tahsilde olup 25 yaşını doldurmamış, mükellefle birlikte yaşayan veya ona bakılan çocuklar için yapılan eğitim ve sağlık harcamaları indirilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/egitim-ve-saglik-harcamalari-indirimi/",
+  "srct": "Eğitim ve sağlık harcamaları vergiden nasıl düşülür?"
+ },
+ {
+  "q": "Gözlük ve lens alımları vergiden düşülür mü?",
+  "a": "Evet. GİB broşürüne göre gözlük ve lens alımları indirilebilen sağlık harcamaları arasındadır; fatura ile belgelenmesi gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/egitim-ve-saglik-harcamalari-indirimi/",
+  "srct": "Eğitim ve sağlık harcamaları vergiden nasıl düşülür?"
+ },
+ {
+  "q": "Özel yurt ücreti eğitim harcaması olarak indirilebilir mi?",
+  "a": "Evet. GİB broşürüne göre özel yurt ve pansiyon ücretleri indirilebilen eğitim harcamaları arasında sayılmaktadır.",
+  "c": "Genel",
+  "src": "/yazilar/egitim-ve-saglik-harcamalari-indirimi/",
+  "srct": "Eğitim ve sağlık harcamaları vergiden nasıl düşülür?"
+ },
+ {
+  "q": "Eğitim ve sağlık faturalarını beyannameye eklemem gerekir mi?",
+  "a": "Hayır. Belgeler beyannameye eklenmez, elektronik beyannamede listelenir; ilgili yılı izleyen yıldan başlayarak 5 yıl saklanmalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/egitim-ve-saglik-harcamalari-indirimi/",
+  "srct": "Eğitim ve sağlık harcamaları vergiden nasıl düşülür?"
+ },
+ {
+  "q": "Okul aile birliğine yapılan ödeme vergiden düşülür mü?",
+  "a": "Hayır. GİB broşürüne göre okul aile birliği ve okul koruma derneklerine yapılan bağışlar ile devlet okullarına ödenen harçlar eğitim harcaması indirimine konu edilemez.",
+  "c": "Genel",
+  "src": "/yazilar/egitim-ve-saglik-harcamalari-indirimi/",
+  "srct": "Eğitim ve sağlık harcamaları vergiden nasıl düşülür?"
  }
 ]
