@@ -1118,5 +1118,75 @@
   "c": "Genel",
   "src": "/yazilar/gss-primi-2026-gelir-testi/",
   "srct": "GSS primi 2026: kim öder, ne kadar, gelir testi nasıl yapılır?"
+ },
+ {
+  "q": "Şirket ortağı kadın doğum için analık ödeneği alabilir mi?",
+  "a": "SGK’ya göre şirket ortağı olarak tescil edilen kadın sigortalılara analık hâlinde geçici iş göremezlik ödeneği ödenmez.",
+  "c": "Genel",
+  "src": "/yazilar/analik-ve-emzirme-odenegi-2026/",
+  "srct": "Doğum ödenekleri 2026: analık ödeneği ve 1.621 TL emzirme ödeneği"
+ },
+ {
+  "q": "Doğuma kadar çalışmaya devam edebilir miyim?",
+  "a": "Hekim onayıyla doğuma 3 hafta kalana kadar çalışılabilir; kullanılamayan doğum öncesi süreler doğum sonrasına eklenerek ödenek ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/analik-ve-emzirme-odenegi-2026/",
+  "srct": "Doğum ödenekleri 2026: analık ödeneği ve 1.621 TL emzirme ödeneği"
+ },
+ {
+  "q": "Çoğul gebelikte doğum izni ödeneği daha uzun mu?",
+  "a": "Evet. SGK’ya göre çoğul gebelikte doğum öncesi 8 haftalık süreye 2 hafta eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/analik-ve-emzirme-odenegi-2026/",
+  "srct": "Doğum ödenekleri 2026: analık ödeneği ve 1.621 TL emzirme ödeneği"
+ },
+ {
+  "q": "İşten ayrıldıktan sonra doğum yapan kadın emzirme ödeneği alabilir mi?",
+  "a": "Sigortalılığı sona eren kadın, sona erişten sonraki 300 gün içinde doğum yaparsa ve doğumdan önceki 15 ayda en az 120 gün prim bildirilmişse emzirme ödeneğinden yararlanabilir.",
+  "c": "Genel",
+  "src": "/yazilar/analik-ve-emzirme-odenegi-2026/",
+  "srct": "Doğum ödenekleri 2026: analık ödeneği ve 1.621 TL emzirme ödeneği"
+ },
+ {
+  "q": "Eşi çalışmayan erkek sigortalı emzirme ödeneği alabilir mi?",
+  "a": "Evet. SGK’ya göre sigortalı olmayan eşi doğum yapan erkek sigortalı, prim şartını sağlıyorsa emzirme ödeneği alabilir.",
+  "c": "Genel",
+  "src": "/yazilar/analik-ve-emzirme-odenegi-2026/",
+  "srct": "Doğum ödenekleri 2026: analık ödeneği ve 1.621 TL emzirme ödeneği"
+ },
+ {
+  "q": "Cenazeyi akraba olmayan biri kaldırırsa ödenek kime verilir?",
+  "a": "Cenazeyi eş, çocuk, anne-baba ve kardeşler dışında bir gerçek veya tüzel kişi kaldırdıysa, belgelenen masraflar tarifeyi aşmamak üzere o kişiye ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/cenaze-odenegi-2026/",
+  "srct": "Cenaze ödeneği 2026: kimler alır, ne kadar, nasıl başvurulur?"
+ },
+ {
+  "q": "Ölüm tarihinde çalışmayan kişinin yakınlarına cenaze ödeneği verilir mi?",
+  "a": "Ölüm tarihinde en az 360 gün malullük, yaşlılık ve ölüm sigortası primi bildirilmişse sigortalı olma şartı aranmadan cenaze ödeneği verilir.",
+  "c": "Genel",
+  "src": "/yazilar/cenaze-odenegi-2026/",
+  "srct": "Cenaze ödeneği 2026: kimler alır, ne kadar, nasıl başvurulur?"
+ },
+ {
+  "q": "Emekli olan kişinin vefatında cenaze ödeneği alınır mı?",
+  "a": "Evet. Malullük veya yaşlılık (emekli) aylığı alırken ölen kişinin hak sahiplerine cenaze ödeneği ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/cenaze-odenegi-2026/",
+  "srct": "Cenaze ödeneği 2026: kimler alır, ne kadar, nasıl başvurulur?"
+ },
+ {
+  "q": "İş kazası SGK’ya nasıl bildirilir?",
+  "a": "e-Sigorta’daki İş Kazası ve Meslek Hastalığı e-Bildirim uygulamasıyla ya da SGK-032 formuyla sosyal güvenlik il müdürlüğüne veya merkezine doğrudan veya posta yoluyla bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/is-kazasi-bildirimi/",
+  "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
+ },
+ {
+  "q": "Bağ-Kur primi nereden ödenir?",
+  "a": "Anlaşmalı bankalar, PTT veya e-SGK üzerinden ödenebilir; otomatik ödeme talimatı gecikmeyi ve 5 puan indirimin kaybını önler.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-primi-2026/",
+  "srct": "Bağ-Kur primi 2026: tutarlar, 5 puan indirim ve ödeme süresi"
  }
 ]
