@@ -1608,5 +1608,75 @@
   "c": "Genel",
   "src": "/yazilar/sosyal-icerik-ureticisi-vergi-istisnasi/",
   "srct": "Sosyal içerik üreticileri ve uygulama geliştiriciler için vergi istisnası"
+ },
+ {
+  "q": "İSG eğitim sınavında başarısız olan çalışana ne olur?",
+  "a": "2026 yönetmeliğine göre başarı için 100 üzerinden en az 60 puan gerekir. İlk sınavda başarısız olan en fazla iki kez daha sınava girebilir; yine başarısız olursa temel eğitime yeniden katılır.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Uzun süre işten uzak kalan çalışana yeniden İSG eğitimi verilir mi?",
+  "a": "Evet. 6 aydan fazla işten uzak kalan çalışana işe başlatılmadan önce işe ve işyerine özgü riskleri kapsayan bilgi yenileme eğitimi verilir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Stajyer ve çıraklara İSG eğitimi kim verir?",
+  "a": "Eğitimden uygulamalı eğitimin yapıldığı işveren sorumludur. İşveren kabul ederse eğitim kurumunda tamamlanan İSG dersi temel eğitim yerine geçebilir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Alt işveren çalışanlarının İSG eğitiminden kim sorumlu?",
+  "a": "Her işveren kendi çalışanının eğitiminden sorumludur. Asıl işveren, alt işveren çalışanlarının belgelerini kontrol eder ve işe başlamadan önce işyerine özgü riskler hakkında bilgi verir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Eski yönetmeliğe göre alınan İSG eğitim belgeleri geçerli mi?",
+  "a": "Evet. 2013 yönetmeliğine göre verilen eğitimler geçerlidir ve düzenlenmiş temel eğitim belgeleri yeni yönetmelikteki tekrar süreleri boyunca geçerliliğini korur.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Başka işyerine geçen çalışan İSG eğitimini baştan mı alır?",
+  "a": "Aynı işte yeni bir işyerine geçen çalışan temel eğitimi tamamen tekrarlamaz; işyerine özgü riskleri kapsayan dördüncü konu başlığında eğitilir ve ayrıca işe başlama eğitimi alır.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Çalışanların periyodik sağlık muayenesi ne sıklıkla yapılır?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı’na göre az tehlikeli işlerde en geç 5 yılda, tehlikeli işlerde 3 yılda, çok tehlikeli işlerde yılda bir yapılır. Muayene ve tetkik masrafı işverene aittir, çalışana yansıtılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Küçük işyerinde işveren İSG hizmetlerini kendisi yürütebilir mi?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı’na göre 50’den az çalışanı olan az tehlikeli işyerlerinde işveren veya işveren vekili, yetkili kurumlarca verilen eğitimi tamamlayıp sınavı geçerse sağlık gözetimi dışındaki İSG hizmetlerini kendisi yürütebilir. Bu belge yalnızca bir işyerinde kullanılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Engelli çalıştırma zorunluluğunda kimler engelli sayılır?",
+  "a": "Tüm vücut fonksiyon kaybının en az %40 olduğunu engelli sağlık kurulu raporuyla belgeleyenler engelli sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/engelli-calistirma-zorunlulugu/",
+  "srct": "Engelli çalıştırma zorunluluğu: 50 işçi ve %3 kuralı"
+ },
+ {
+  "q": "Engelli işçiyi nereden bulabilirim?",
+  "a": "İşverenler engelli işçi taleplerini İŞKUR’a iletir; İŞKUR il müdürlükleri kontenjan açığı olan işverenleri aylık olarak izler ve iletişime geçer.",
+  "c": "Genel",
+  "src": "/yazilar/engelli-calistirma-zorunlulugu/",
+  "srct": "Engelli çalıştırma zorunluluğu: 50 işçi ve %3 kuralı"
  }
 ]
