@@ -1258,5 +1258,75 @@
   "c": "Genel",
   "src": "/yazilar/evlenme-odenegi-sgk/",
   "srct": "Evlenme ödeneği: ölüm aylığı alan kız çocuklarına 2 yıllık tutar"
+ },
+ {
+  "q": "2036’dan sonra emeklilik yaşı artacak mı?",
+  "a": "SGK’ya göre 30 Nisan 2008 sonrası sigortalılar için 2036’dan itibaren yaş kademeli olarak artar ve 2048’den itibaren kadın ve erkek için 65 olur.",
+  "c": "Genel",
+  "src": "/yazilar/ssk-emeklilik-sartlari-4a/",
+  "srct": "SSK (4/a) emeklilik şartları: giriş tarihine göre yaş ve gün"
+ },
+ {
+  "q": "SSK emekli aylıkları hangi günlerde ödenir?",
+  "a": "SGK’ya göre 4/a aylıkları tercih edilen banka üzerinden, tahsis numarasının son rakamına göre ayın 17–26’sı arasında ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/ssk-emeklilik-sartlari-4a/",
+  "srct": "SSK (4/a) emeklilik şartları: giriş tarihine göre yaş ve gün"
+ },
+ {
+  "q": "Emeklilik başvurusu nereden yapılır?",
+  "a": "Son çalışılan işyerinin bağlı olduğu sosyal güvenlik il müdürlüğüne veya merkezine ya da e-Devlet üzerinden Gelir/Aylık/Ödenek Talep Belgesi ile yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/ssk-emeklilik-sartlari-4a/",
+  "srct": "SSK (4/a) emeklilik şartları: giriş tarihine göre yaş ve gün"
+ },
+ {
+  "q": "1999-2008 arası Bağ-Kur’lu kaç yılla emekli olur?",
+  "a": "SGK’ya göre kadın 58, erkek 60 yaş ve 25 tam yıl prim; ya da kadın 60, erkek 62 yaş ve en az 15 tam yıl prim ile emekli olunabilir.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-emeklilik-sartlari/",
+  "srct": "Bağ-Kur (4/b) emeklilik şartları: 9000 gün, yaş tablosu ve borç şartı"
+ },
+ {
+  "q": "Bağ-Kur’da 5400 günle emekli olunabilir mi?",
+  "a": "30 Nisan 2008 sonrası sigortalılar, 9000 gün için öngörülen yaşa 3 yıl eklenerek (2035’e kadar kadın 61, erkek 63) 5400 gün primle emekli olabilir.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-emeklilik-sartlari/",
+  "srct": "Bağ-Kur (4/b) emeklilik şartları: 9000 gün, yaş tablosu ve borç şartı"
+ },
+ {
+  "q": "Sürekli bakıma muhtaç olanlarda malullük için süre şartı var mı?",
+  "a": "SGK’ya göre başkasının sürekli bakımına muhtaç derecede malul olanlarda 10 yıl sigortalılık şartı aranmaz; 1800 gün prim şartı ise geçerlidir.",
+  "c": "Genel",
+  "src": "/yazilar/malulluk-ayligi-sartlari/",
+  "srct": "Malullük aylığı: %60 kayıp, 10 yıl ve 1800 gün şartı"
+ },
+ {
+  "q": "Malullük başvurusunda hangi belgeler istenir?",
+  "a": "Başvuru dilekçesi, ilk işe giriş bildirgesi, sağlık kurulu raporları ve tıbbi belgeler dosyada bulunmalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/malulluk-ayligi-sartlari/",
+  "srct": "Malullük aylığı: %60 kayıp, 10 yıl ve 1800 gün şartı"
+ },
+ {
+  "q": "Malullük başvurusu reddedilirse ne olur?",
+  "a": "SGK Kurum Sağlık Kurulu talebi kabul edebilir, reddedebilir ya da ek inceleme için ara karar verebilir; ret hâlinde aylık bağlanmaz.",
+  "c": "Genel",
+  "src": "/yazilar/malulluk-ayligi-sartlari/",
+  "srct": "Malullük aylığı: %60 kayıp, 10 yıl ve 1800 gün şartı"
+ },
+ {
+  "q": "Toptan ödeme için işten ayrılmak gerekir mi?",
+  "a": "Evet. Hizmet akdiyle çalışanlar işten ayrıldıktan, bağımsız çalışanlar işyerini kapattıktan sonra başvurabilir.",
+  "c": "Genel",
+  "src": "/yazilar/yaslilik-toptan-odemesi-ve-ihya/",
+  "srct": "Yaşlılık toptan ödemesi: primleri geri almak ve ihya"
+ },
+ {
+  "q": "İhyada toptan ödeme nasıl iade edilir?",
+  "a": "Alınan tutar, ödeme tarihi ile başvuru tarihi arasındaki her yılın güncelleme katsayısıyla güncellenir ve tebliğ tarihini izleyen ayın sonuna kadar ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/yaslilik-toptan-odemesi-ve-ihya/",
+  "srct": "Yaşlılık toptan ödemesi: primleri geri almak ve ihya"
  }
 ]
