@@ -1328,5 +1328,75 @@
   "c": "Genel",
   "src": "/yazilar/yaslilik-toptan-odemesi-ve-ihya/",
   "srct": "Yaşlılık toptan ödemesi: primleri geri almak ve ihya"
+ },
+ {
+  "q": "Mevcut mükellefler e-Tebligat’a ne zamana kadar başvurmalıydı?",
+  "a": "596 Sıra No.lu VUK Genel Tebliğine göre daha önce katılmamış zorunlu mükellefler, Tebliğin yayımını izleyen ayın sonuna, yani 30 Kasım 2026’ya kadar başvurmalıydı.",
+  "c": "Genel",
+  "src": "/yazilar/e-tebligat-zorunlulugu-596-teblig/",
+  "srct": "e-Tebligat zorunluluğu: 596 Sıra No.lu Tebliğle yeni kurallar"
+ },
+ {
+  "q": "e-Tebligat bildirim SMS’i gelmezse tebligat geçersiz mi olur?",
+  "a": "Hayır. Tebliğe göre SMS veya e-posta bildirimi yapılamasa bile tebligatın geçerliliği etkilenmez; evrak sisteme ulaştığı tarihi izleyen beşinci günün sonunda tebliğ edilmiş sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/e-tebligat-zorunlulugu-596-teblig/",
+  "srct": "e-Tebligat zorunluluğu: 596 Sıra No.lu Tebliğle yeni kurallar"
+ },
+ {
+  "q": "Hangi kişiler e-Tebligat zorunluluğundan muaftır?",
+  "a": "Engellilik oranı %90 veya üzeri olan gerçek kişiler, 18 yaşını doldurmamış kişiler ve Tebliğde sayılan kamu idareleri gibi kurumlar zorunluluk dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/e-tebligat-zorunlulugu-596-teblig/",
+  "srct": "e-Tebligat zorunluluğu: 596 Sıra No.lu Tebliğle yeni kurallar"
+ },
+ {
+  "q": "Yeni araç alan kişi e-Tebligat kullanmak zorunda mı?",
+  "a": "596 Sıra No.lu Tebliğe göre ÖTV (II) sayılı listedeki kayıt ve tescile tabi araçların ilk iktisabında adına tescil yapılan kişiler zorunlu kapsamdadır; başvuru kayıt veya tescil tamamlanmadan önce yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/e-tebligat-zorunlulugu-596-teblig/",
+  "srct": "e-Tebligat zorunluluğu: 596 Sıra No.lu Tebliğle yeni kurallar"
+ },
+ {
+  "q": "456 Sıra No.lu e-Tebligat Tebliği hâlâ geçerli mi?",
+  "a": "Hayır. 456 Sıra No.lu VUK Genel Tebliği, 11 Ekim 2026’da yayımlanan 596 Sıra No.lu Tebliğ ile yürürlükten kaldırılmıştır.",
+  "c": "Genel",
+  "src": "/yazilar/e-tebligat-zorunlulugu-596-teblig/",
+  "srct": "e-Tebligat zorunluluğu: 596 Sıra No.lu Tebliğle yeni kurallar"
+ },
+ {
+  "q": "Adi komandit şirketler e-Tebligat kullanmak zorunda mı?",
+  "a": "Evet. Kollektif şirketler ve adi komandit şirketler 596 Sıra No.lu Tebliğe göre zorunlu kapsamdadır.",
+  "c": "Genel",
+  "src": "/yazilar/e-tebligat-zorunlulugu-596-teblig/",
+  "srct": "e-Tebligat zorunluluğu: 596 Sıra No.lu Tebliğle yeni kurallar"
+ },
+ {
+  "q": "Ölüm toptan ödemesi nasıl paylaştırılır?",
+  "a": "Ölüm tarihi esas alınarak hesaplanan tutar; eş, çocuklar, anne ve baba arasında kanundaki hisse oranlarına göre paylaştırılır.",
+  "c": "Genel",
+  "src": "/yazilar/olum-toptan-odemesi/",
+  "srct": "Ölüm toptan ödemesi: aylık bağlanamazsa hak sahiplerine ödeme"
+ },
+ {
+  "q": "Ölüm toptan ödemesine borçlanma tutarları dahil mi?",
+  "a": "Evet. SGK’ya göre sigortalının varsa hizmet borçlanmaları ve isteğe bağlı sigorta primleri toptan ödemeye dahil edilir.",
+  "c": "Genel",
+  "src": "/yazilar/olum-toptan-odemesi/",
+  "srct": "Ölüm toptan ödemesi: aylık bağlanamazsa hak sahiplerine ödeme"
+ },
+ {
+  "q": "Malul çocuk ölüm toptan ödemesi için hangi belgeyi verir?",
+  "a": "Gelir/Aylık/Ödenek Talep Belgesine sağlık kurulu raporu eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/olum-toptan-odemesi/",
+  "srct": "Ölüm toptan ödemesi: aylık bağlanamazsa hak sahiplerine ödeme"
+ },
+ {
+  "q": "Ölüm toptan ödemesi iade edilirse ne olur?",
+  "a": "Prim günü sonradan tamamlanmışsa, güncellenen toptan ödeme tebliği izleyen ayın sonuna kadar iade edilerek hizmetler ihya edilir ve hak sahiplerine aylık bağlanabilir.",
+  "c": "Genel",
+  "src": "/yazilar/olum-toptan-odemesi/",
+  "srct": "Ölüm toptan ödemesi: aylık bağlanamazsa hak sahiplerine ödeme"
  }
 ]
