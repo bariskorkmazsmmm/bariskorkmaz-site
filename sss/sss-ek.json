@@ -1398,5 +1398,75 @@
   "c": "Genel",
   "src": "/yazilar/olum-toptan-odemesi/",
   "srct": "Ölüm toptan ödemesi: aylık bağlanamazsa hak sahiplerine ödeme"
+ },
+ {
+  "q": "Yeniden değerleme oranı geçici vergide de kullanılır mı?",
+  "a": "599 Sıra No.lu VUK Genel Tebliğine göre 2026 yılı oranı (%27,83) 2026 yılının son geçici vergi döneminde de dikkate alınır.",
+  "c": "Genel",
+  "src": "/yazilar/yeniden-degerleme-orani-2026-yuzde-27-83/",
+  "srct": "2026 yeniden değerleme oranı %27,83: 599 No.lu Tebliğ"
+ },
+ {
+  "q": "Yeniden değerleme oranı hangi Resmî Gazete’de yayımlandı?",
+  "a": "2026 yılı oranı, 24 Kasım 2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan 599 Sıra No.lu VUK Genel Tebliği ile ilan edilmiştir.",
+  "c": "Genel",
+  "src": "/yazilar/yeniden-degerleme-orani-2026-yuzde-27-83/",
+  "srct": "2026 yeniden değerleme oranı %27,83: 599 No.lu Tebliğ"
+ },
+ {
+  "q": "Vergi borçluları listesinde sınır her vergi dairesi için ayrı mı?",
+  "a": "Evet. 597 Sıra No.lu Tebliğe göre 5.000.000 TL sınırı her bir vergi dairesi bazında ayrı ayrı uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borclulari-listesi-2026/",
+  "srct": "Vergi borçluları listesi 2026: 5 milyon TL ve üzeri borçlar açıklanıyor"
+ },
+ {
+  "q": "Tahsil edilemeyen vergi borçları listeden çıkarılır mı?",
+  "a": "Hayır. Tahsil kabiliyeti bulunmayan alacaklar listeden çıkarılmaz; açıklama sütununa “Alacağın tahsil kabiliyeti bulunmamaktadır.” ifadesi yazılır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borclulari-listesi-2026/",
+  "srct": "Vergi borçluları listesi 2026: 5 milyon TL ve üzeri borçlar açıklanıyor"
+ },
+ {
+  "q": "Yazar kasa ile e-Arşiv fatura düzenlemek zorunlu mu?",
+  "a": "Hayır. 598 Sıra No.lu Tebliğ, e-Arşiv uygulamasına dahil olmayan mükelleflere 1 Ocak 2027’den itibaren YN ÖKC üzerinden e-Arşiv Fatura düzenleme imkânı tanır; zorunluluk getirmez.",
+  "c": "Genel",
+  "src": "/yazilar/yazar-kasadan-e-belge-593-598-teblig/",
+  "srct": "Yazar kasadan e-Belge: 593 ve 598 No.lu Tebliğler, 2027 değişiklikleri"
+ },
+ {
+  "q": "Serbest meslek hekimleri POS cihazı bulundurmak zorunda mı?",
+  "a": "598 Sıra No.lu Tebliğe göre e-SMM düzenleyen YN ÖKC’yi işyerinde bulunduran diş ve veteriner hekimler dahil serbest meslek hekimleri, ayrıca POS cihazı bulundurmak zorunda değildir.",
+  "c": "Genel",
+  "src": "/yazilar/yazar-kasadan-e-belge-593-598-teblig/",
+  "srct": "Yazar kasadan e-Belge: 593 ve 598 No.lu Tebliğler, 2027 değişiklikleri"
+ },
+ {
+  "q": "598 Sıra No.lu Tebliğ ne zaman yürürlüğe giriyor?",
+  "a": "24 Kasım 2026’da yayımlanan 598 Sıra No.lu VUK Genel Tebliği 1 Ocak 2027’de yürürlüğe girer.",
+  "c": "Genel",
+  "src": "/yazilar/yazar-kasadan-e-belge-593-598-teblig/",
+  "srct": "Yazar kasadan e-Belge: 593 ve 598 No.lu Tebliğler, 2027 değişiklikleri"
+ },
+ {
+  "q": "Belirli süreli iş sözleşmesi yazılı olmak zorunda mı?",
+  "a": "Evet. Belirli süreli, takım ve çağrı üzerine çalışma sözleşmeleri ile süresi bir yıl ve daha fazla olan sözleşmeler yazılı yapılmalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/is-sozlesmesi-turleri/",
+  "srct": "İş sözleşmesi türleri: belirli süreli, part-time, çağrı üzerine, deneme"
+ },
+ {
+  "q": "Çağrı üzerine çalışmada işçi kaç gün önceden çağrılmalı?",
+  "a": "Aksi kararlaştırılmadıkça çağrı en az 4 gün önce yapılmalıdır; günlük süre belirlenmemişse her çağrıda en az 4 saat çalıştırılır.",
+  "c": "Genel",
+  "src": "/yazilar/is-sozlesmesi-turleri/",
+  "srct": "İş sözleşmesi türleri: belirli süreli, part-time, çağrı üzerine, deneme"
+ },
+ {
+  "q": "Deneme süresinde iş sözleşmesi tazminatsız feshedilebilir mi?",
+  "a": "Evet. Deneme süresi içinde taraflar bildirim süresine uymadan ve tazminatsız fesih yapabilir; deneme süresi en çok 2 aydır, toplu iş sözleşmesiyle 4 aya çıkarılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/is-sozlesmesi-turleri/",
+  "srct": "İş sözleşmesi türleri: belirli süreli, part-time, çağrı üzerine, deneme"
  }
 ]
