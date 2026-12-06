@@ -1538,5 +1538,75 @@
   "c": "Genel",
   "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
   "srct": "Limited şirket payı ve hisse senedi satışında vergi"
+ },
+ {
+  "q": "Taksitlendirmede 2026 geçici vergi borcu da yapılandırılabilir mi?",
+  "a": "Hayır. Seri: B Sıra No: 21 Tahsilat Genel Tebliğine göre 2026 yılı geçici vergisi, ÖTV ve banka ve sigorta muameleleri vergisi ile bunlara bağlı ceza ve zamlar kapsam dışıdır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Vergi borcunun sadece bir kısmı için taksit başvurusu yapılabilir mi?",
+  "a": "Hayır. Tebliğe göre kapsamdaki tüm vergi dairesi borçları için tecil talep edilmesi zorunludur; birden fazla vergi dairesine borç varsa her birine ayrı başvuru yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Taksitlendirmede teminat istenir mi?",
+  "a": "10 milyon TL ve altındaki borçlarda teminat aranmaz. Bu tutarı aşan kısmın yarısı kadar teminat istenir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Şirketin vergi borcu için ortak veya müdür taksit başvurusu yapabilir mi?",
+  "a": "Evet. Mirasçılar, kefiller, şirket ortakları ve kanuni temsilciler sorumlu oldukları tutar için düzenlemeden yazılı başvuruyla yararlanabilir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Taksitlendirilmiş MTV borcu olan araç satılabilir mi?",
+  "a": "Tebliğe göre taşıtın satışı ve devri için tecil edilen borçların tamamının ödenmiş olması gerekir. Tecilli borçla fenni muayene izni ise verilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Ödeme emrinin sadece bir kısmına itiraz edilebilir mi?",
+  "a": "Evet. Borcun bir kısmı için dava açılabilir; dilekçede itiraz edilen kısım tür ve tutarıyla açıkça belirtilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "Mal bildiriminden sonra yeni mal edinirsem bildirmem gerekir mi?",
+  "a": "GİB broşürüne göre mal bildiriminden sonra edinilen mallar ve gelir artışları edinme tarihinden itibaren 15 gün içinde bildirilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "İşsizlik ödeneği alırken işe başlarsam ne yapmalıyım?",
+  "a": "İşe başlama, adres değişikliği, yurt dışına çıkış gibi durumlar 15 gün içinde İŞKUR’a veya Alo 170’e bildirilmelidir. Bildirilmeyen durumlardan doğan fazla ödemeler yasal faiziyle geri alınır.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "Ödenek bitmeden işe girip tekrar işsiz kalırsam kalan süre kullanılır mı?",
+  "a": "İŞKUR bilgilerine göre hak sahipliği süresi dolmadan işe girip yeniden işsiz kalanlara kalan süre kadar ödenek verilmeye devam edilir.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İçerik üreticisinden kesilen %15 vergiyi kim beyan eder?",
+  "a": "Banka, hesaba aktarılan hasılat üzerinden %15 vergiyi keser, muhtasar ve prim hizmet beyannamesiyle beyan eder ve izleyen ayın 26’sına kadar öder.",
+  "c": "Genel",
+  "src": "/yazilar/sosyal-icerik-ureticisi-vergi-istisnasi/",
+  "srct": "Sosyal içerik üreticileri ve uygulama geliştiriciler için vergi istisnası"
  }
 ]
