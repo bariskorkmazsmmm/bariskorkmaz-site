@@ -1468,5 +1468,75 @@
   "c": "Genel",
   "src": "/yazilar/is-sozlesmesi-turleri/",
   "srct": "İş sözleşmesi türleri: belirli süreli, part-time, çağrı üzerine, deneme"
+ },
+ {
+  "q": "İhaleye katılmamak karşılığında alınan para arızi kazanç istisnasından yararlanır mı?",
+  "a": "Hayır. GİB’in Diğer Kazanç ve İratlar Rehberi’ne göre ihale veya artırmalara katılmamak ve henüz başlanmamış bir faaliyete girişmemek karşılığında alınan bedeller arızi kazançtır, ancak istisnadan yararlanmaz.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Ev sahibinin evi boşaltmam için ödediği tahliye tazminatı vergiye tabi mi?",
+  "a": "Gayrimenkulün tahliyesi karşılığında alınan tazminatlar arızi kazanç sayılır. Diğer arızi kazançlarla birlikte yıllık istisna tutarını (2026 için 350.000 TL) aşan kısım beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Şahıs işletmesini kapattıktan sonra eski bir alacağı tahsil ettim, ne yapmalıyım?",
+  "a": "Gerçek usulde vergilendirilenlerin terk ettikleri işlerle ilgili sonradan elde ettikleri kazançlar, şüpheli ve değersiz alacak tahsilatları dahil, arızi kazançtır. Bu kazançlara istisna uygulanmaz; yıllık gelir vergisi beyannamesiyle beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Arızi kazancın bir kısmında vergi kesilmişse beyannamede ne olur?",
+  "a": "Arızi kazanç yıllık beyannameyle beyan edildiğinde, ödeme sırasında kesilmiş vergiler hesaplanan gelir vergisinden mahsup edilir.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Arızi kazanç istisnası her bir iş için ayrı ayrı mı uygulanır?",
+  "a": "Hayır. GİB rehberine göre istisna, ilgili bentlerdeki arızi kazançların yıllık toplamına uygulanır; bir yıl içindeki tüm arızi işler birlikte değerlendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Taksi veya dolmuş plakası satışı vergiye tabi mi?",
+  "a": "GİB’in Diğer Kazanç ve İratlar Rehberi’ne göre taksi, dolmuş, minibüs ve servis gibi ticari plakaların elden çıkarılmasından doğan kazanç değer artışı kazancı olarak vergilendirilmez.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "Kooperatif ortaklık payının satışı vergiye tabi mi?",
+  "a": "Kooperatif ortaklık paylarının elden çıkarılmasından doğan kazanç, GİB rehberine göre değer artışı kazancı kapsamındadır ve şartları oluştuğunda yıllık beyannameyle beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
+  "srct": "Limited şirket payı ve hisse senedi satışında vergi"
+ },
+ {
+  "q": "Miras kalan hisse senetlerini satarsam değer artışı vergisi çıkar mı?",
+  "a": "GİB rehberine göre miras veya bağış gibi karşılıksız yolla edinilen hisse senetlerinin satışı değer artışı kazancı kapsamı dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
+  "srct": "Limited şirket payı ve hisse senedi satışında vergi"
+ },
+ {
+  "q": "Yurt dışı borsada hisse alım satımından kazanç elde ettim, beyan etmem gerekir mi?",
+  "a": "Evet. GİB rehberine göre yurt dışı borsalarda yapılan hisse senedi işlemlerinden elde edilen kazançlar değer artışı kazancı olarak yıllık gelir vergisi beyannamesiyle bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
+  "srct": "Limited şirket payı ve hisse senedi satışında vergi"
+ },
+ {
+  "q": "Limited şirket payını yıllarca elimde tuttum, satışta vergi muafiyeti olur mu?",
+  "a": "GİB rehberindeki örnekte, yıllar önce edinilen limited şirket payının devrinden doğan kazanç değer artışı kazancı olarak vergilendirilmiştir. Anonim şirket hisselerindeki iki yıl kuralı limited şirket paylarına uygulanmaz.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
+  "srct": "Limited şirket payı ve hisse senedi satışında vergi"
  }
 ]
