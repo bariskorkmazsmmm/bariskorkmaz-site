@@ -1188,5 +1188,75 @@
   "c": "Genel",
   "src": "/yazilar/bagkur-primi-2026/",
   "srct": "Bağ-Kur primi 2026: tutarlar, 5 puan indirim ve ödeme süresi"
+ },
+ {
+  "q": "Dul aylığı alan eş çalışmaya başlarsa aylık kesilir mi?",
+  "a": "SGK’ya göre dul eşin sigortalı olarak çalışmaya başlaması aylığı kesmez, ancak bağlanan oran değişebilir; ek ödemeler çalışmaya başlanan aybaşından itibaren kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Dul eş yeniden evlenirse ölüm aylığı ne olur?",
+  "a": "SGK’ya göre dul eşin aylığı evlenme hâlinde kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Malul çocuğa ölüm aylığı bağlanır mı?",
+  "a": "Evet. Çalışma gücünün en az %60’ını yitirdiği Kurum Sağlık Kurulunca tespit edilen çocuklara yaş, cinsiyet ve evlilik durumuna bakılmaksızın aylık bağlanır.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Anne ve babaya ölüm aylığı bağlanır mı?",
+  "a": "Eş ve çocuklardan artan hisse varsa ve gelirleri net asgari ücretten azsa bağlanır; 65 yaşını doldurmuş anne-babaya artan hisse olmasa bile bu şartlarla bağlanır.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Bağ-Kur borcu olan kişinin yakınlarına ölüm aylığı bağlanır mı?",
+  "a": "SGK’ya göre 4/b sigortalılarında aylık bağlanması için genel sağlık sigortası dahil tüm prim borçlarının ödenmiş olması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Ölüm aylığı için nereye başvurulur?",
+  "a": "4/a ve 4/b kapsamında sigortalının dosyasının bulunduğu sosyal güvenlik il müdürlüğüne veya merkezine Gelir/Aylık/Ödenek Talep Belgesi ile ya da e-Devlet üzerinden başvurulur.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Anne veya baba evlenirse ölüm aylığı kesilir mi?",
+  "a": "SGK’ya göre annenin aylığı evlenme tarihini izleyen aybaşından itibaren kesilir; babanın evlenmesi aylığı kesmez.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Ölüm aylığındaki 900 gün hesabına borçlanmalar dahil mi?",
+  "a": "SGK’ya göre 1 Ekim 2008’den sonra ölenlerde 900 gün hesabında borçlanılan süreler dikkate alınmaz.",
+  "c": "Genel",
+  "src": "/yazilar/olum-ayligi-dul-yetim/",
+  "srct": "Ölüm aylığı (dul ve yetim aylığı): şartlar, oranlar ve başvuru"
+ },
+ {
+  "q": "Evlenme ödeneği alındıktan sonra aylık ne zaman durur?",
+  "a": "Aylık, evlenme tarihini izleyen ödeme döneminin başından itibaren durdurulur ve durdurma tarihinden iki yıl sonra tamamen kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/evlenme-odenegi-sgk/",
+  "srct": "Evlenme ödeneği: ölüm aylığı alan kız çocuklarına 2 yıllık tutar"
+ },
+ {
+  "q": "Evlenme ödeneği başvurusunda hangi belge gerekir?",
+  "a": "Gelir/Aylık/Ödenek Talep Belgesi ile başvurulur; evlenme tarihi nüfus kütüğüne işlenmemişse evlenme cüzdanı örneği eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/evlenme-odenegi-sgk/",
+  "srct": "Evlenme ödeneği: ölüm aylığı alan kız çocuklarına 2 yıllık tutar"
  }
 ]
