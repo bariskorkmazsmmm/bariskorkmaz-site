@@ -1678,5 +1678,75 @@
   "c": "Genel",
   "src": "/yazilar/engelli-calistirma-zorunlulugu/",
   "srct": "Engelli çalıştırma zorunluluğu: 50 işçi ve %3 kuralı"
+ },
+ {
+  "q": "Basit usulden işletme hesabına geçen esnaf Defter-Beyan Sisteminde ne yapmalı?",
+  "a": "Sistemin 2026 kılavuzuna göre basit usulden işletme hesabına ya da tersine geçişte yeni yıl karşılama ekranına onay verilmesi yeterlidir; ayrıca başvuru gerekmez.",
+  "c": "Genel",
+  "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
+  "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
+ },
+ {
+  "q": "Vergi dairesindeki adres değişikliği Defter-Beyan Sistemine nasıl yansır?",
+  "a": "Sicil değişiklikleri sisteme belirli aralıklarla otomatik aktarılır. Hemen yansıtmak için Mükellef Bilgileri menüsündeki Sicil Bilgileri bölümünden güncelleme yapılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
+  "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
+ },
+ {
+  "q": "Bilançodan işletme hesabına geçecek mükellef nereye başvurur?",
+  "a": "İlk kez işletme hesabı esasına geçecekler yılbaşından itibaren basvuru.defterbeyan.gov.tr üzerinden başvurur, ardından karşılama ekranını onaylar.",
+  "c": "Genel",
+  "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
+  "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
+ },
+ {
+  "q": "Faaliyet konusunu değiştiren şirketin genel kuruluna Bakanlık temsilcisi katılır mı?",
+  "a": "Evet. Ticaret Bakanlığı’na göre işletme konusunun değiştirilmesi gündemde ise genel kurulda Bakanlık temsilcisinin bulunması zorunludur.",
+  "c": "Genel",
+  "src": "/yazilar/genel-kurulda-bakanlik-temsilcisi/",
+  "srct": "Şirket genel kurulunda Bakanlık temsilcisi ve elektronik genel kurul"
+ },
+ {
+  "q": "Genel kurul için Bakanlık temsilcisini kim görevlendirir?",
+  "a": "Yurt içindeki toplantılarda temsilciyi valilik görevlendirir; talep toplantıdan en az 10 gün önce yönetim kurulu üyesi veya yetkili temsilci tarafından yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/genel-kurulda-bakanlik-temsilcisi/",
+  "srct": "Şirket genel kurulunda Bakanlık temsilcisi ve elektronik genel kurul"
+ },
+ {
+  "q": "Anonim şirketin elektronik genel kurul teknik raporu ne zaman yenilenir?",
+  "a": "Ticaret Bakanlığı’na göre EGKS uygunluğunu gösteren teknik rapor tescil ve ilan edilir ve iki yılda bir yenilenir.",
+  "c": "Genel",
+  "src": "/yazilar/genel-kurulda-bakanlik-temsilcisi/",
+  "srct": "Şirket genel kurulunda Bakanlık temsilcisi ve elektronik genel kurul"
+ },
+ {
+  "q": "Emekli olan kişinin işsizlik ödeneği devam eder mi?",
+  "a": "Hayır. Herhangi bir kurumdan yaşlılık aylığı alınmaya başlanırsa işsizlik ödeneği aylığın başladığı tarihten itibaren kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İşsizlik ödeneği alırken İŞKUR’un önerdiği eğitime katılmazsam ne olur?",
+  "a": "Önerilen eğitimi haklı neden olmadan reddetmek veya devam etmemek ödemenin geçici olarak durdurulmasına yol açar. Durum düzelince ödeme yeniden başlar, ancak toplam hak süresi uzamaz.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İş kazası geçiren çalışana işe dönmeden eğitim verilmesi gerekir mi?",
+  "a": "Evet. 2026 İSG eğitim yönetmeliğine göre iş kazası veya meslek hastalığından sonra işe dönen çalışana kazanın sebepleri, korunma yolları ve güvenli çalışma yöntemleri konusunda ilave eğitim verilir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "İşten ayrılan çalışan İSG eğitim belgesini alabilir mi?",
+  "a": "Evet. Yönetmeliğe göre işten ayrılan çalışan talep ederse temel eğitim belgesinin imzalı bir örneği kendisine verilir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
  }
 ]
