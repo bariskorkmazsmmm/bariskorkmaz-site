@@ -2098,5 +2098,75 @@
   "c": "Genel",
   "src": "/yazilar/isyeri-kirasi-stopaj-ve-beyan/",
   "srct": "İşyeri kirasında stopaj ve beyan sınırı (2026)"
+ },
+ {
+  "q": "Fatura kesilmediği ilk kez tespit edilirse ceza ne kadar?",
+  "a": "Belgeye yazılması gereken tutarın %10’u oranında özel usulsüzlük cezası kesilir; ancak 2026’da ilk tespitte ceza 17.000 TL’den az olamaz.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-vermeme-cezasi-2026/",
+  "srct": "Fatura vermeme ve almama cezası 2026"
+ },
+ {
+  "q": "Fatura almayan tüketiciye ceza kesilir mi?",
+  "a": "Vergi mükellefi olmayanlar için fatura almama cezası 2026’da her belge için 8.700 TL’dir ve bir yılda toplam 87.000 TL’yi geçemez. Belgenin düzenlenmediği beş iş günü içinde idareye bildirilirse ceza kesilmez.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-vermeme-cezasi-2026/",
+  "srct": "Fatura vermeme ve almama cezası 2026"
+ },
+ {
+  "q": "Fatura cezalarında uzlaşma için alt sınır ne kadar?",
+  "a": "2026’da usulsüzlük ve özel usulsüzlük cezalarının uzlaşmaya konu olabilmesi için toplamın 40.000 TL ve üzeri olması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-vermeme-cezasi-2026/",
+  "srct": "Fatura vermeme ve almama cezası 2026"
+ },
+ {
+  "q": "Bir yılda fatura cezası en fazla ne kadar olabilir?",
+  "a": "Bir takvim yılı içinde her belge türü için kesilecek toplam özel usulsüzlük cezası 2026’da 17.000.000 TL’yi geçemez.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-vermeme-cezasi-2026/",
+  "srct": "Fatura vermeme ve almama cezası 2026"
+ },
+ {
+  "q": "KDV tevkifatında 9/10 oranı ne anlama gelir?",
+  "a": "Alıcının hesaplanan KDV’nin onda dokuzunu sorumlu sıfatıyla vergi dairesine ödeyeceği, kalan onda birini satıcının beyan edeceği anlamına gelir.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-tevkifati-ve-2-nolu-kdv-beyannamesi/",
+  "srct": "KDV tevkifatı nedir? 2 No.lu KDV beyannamesi ve 2026 sınırı"
+ },
+ {
+  "q": "Genel tatilde çalışmayan işçiye o günün ücreti ödenir mi?",
+  "a": "Evet. Çalışma ve Sosyal Güvenlik Bakanlığı’na göre ulusal bayram ve genel tatil günlerinde çalışılmasa bile o günün ücreti ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/resmi-tatil-ve-hafta-tatili-ucreti/",
+  "srct": "Resmi tatil ve hafta tatilinde çalışma ücreti"
+ },
+ {
+  "q": "Yıllık izne denk gelen bayram günleri izinden sayılır mı?",
+  "a": "Hayır. Yıllık izin dönemine denk gelen hafta tatili ve genel tatil günleri izin süresinden sayılmaz, izne eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/resmi-tatil-ve-hafta-tatili-ucreti/",
+  "srct": "Resmi tatil ve hafta tatilinde çalışma ücreti"
+ },
+ {
+  "q": "SGK işyeri bildirgesi ne zaman verilir?",
+  "a": "En geç sigortalı çalıştırmaya başlanan tarihte, e-Devlet üzerindeki işyeri bildirgesi hizmetiyle elektronik olarak verilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-isyeri-tescili-ve-isveren-bildirim-sureleri/",
+  "srct": "SGK işyeri tescili ve işverenin bildirim süreleri"
+ },
+ {
+  "q": "İşe giriş bildirgesi ne zaman verilmelidir?",
+  "a": "Kural olarak işe başlamadan en az 1 gün önce e-Sigorta ile verilir. İnşaat, balıkçılık ve tarım işlerinde en geç çalışmaya başlanan gün verilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-isyeri-tescili-ve-isveren-bildirim-sureleri/",
+  "srct": "SGK işyeri tescili ve işverenin bildirim süreleri"
+ },
+ {
+  "q": "Muhasebeci değiştirirken hangi belgeler teslim alınır?",
+  "a": "Önceki dönemlere ait yasal defterler veya e-Defter bilgileri, verilmiş beyannameler ve tahakkuklar, mizan ve son bilanço, personel ve bordro kayıtları ile varsa vergi dairesi ve SGK yazışmaları teslim alınır.",
+  "c": "Genel",
+  "src": "/yazilar/muhasebeci-degistirmek/",
+  "srct": "Muhasebeci değiştirmek: devir nasıl yapılır?"
  }
 ]
