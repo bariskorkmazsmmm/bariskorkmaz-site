@@ -1888,5 +1888,75 @@
   "c": "Genel",
   "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
   "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "Hem işvereni hem Bağ-Kur’lu olan kişi SGK borçlarını nasıl taksitlendirir?",
+  "a": "İşveren (4/a) ve Bağ-Kur (4/b) borçları ayrı ayrı değerlendirilir. Her biri için ayrı taksit talebinde bulunmak gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "SGK taksitlendirme başvurusu nereye yapılır?",
+  "a": "Borcun icra takibini yürüten SGK birimine yapılır. Borçlar birden fazla birim tarafından takip ediliyorsa her birine ayrı başvurulur.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "SGK borcunda ilk taksit ne zaman ödenir?",
+  "a": "SGK’nın belirlediği ilk taksit, en geç 1 Şubat 2027’ye kadar tek seferde ödenmelidir. Tecil, bu tutarın tamamının ödendiği gün başlar; süresinde ödenmezse %18 faizden yararlanılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "SGK borcu taksitlendirilince hacizler kalkar mı?",
+  "a": "İlk taksit ödendikten sonra icra takibi, haciz ve satış işlemleri durdurulur, araçlardaki yakalama şerhleri kaldırılır. Ancak daha önce konulmuş hacizler kendiliğinden kalkmaz.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "Satışa çıkarılan malım SGK taksitlendirmesiyle kurtarılabilir mi?",
+  "a": "Satış ilanına çıkılmış mallarda, satıştan önce ilk taksit ve satış masrafları ödenirse satış iptal edilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "SGK’ya ödediğim yüksek faiz iade edilir mi?",
+  "a": "Hayır. Mevcut taksit planı olanlara 3 Aralık 2026’dan itibaren kalan borç için %18 faiz uygulanır, ancak daha önce ödenmiş yüksek faiz iade edilmez.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "Mevcut SGK taksit planıma ek taksit eklenebilir mi?",
+  "a": "1 Şubat 2027’ye kadar talep edilirse, likidite oranı 0,50’nin üzerinde olanlar ya da raporsuz 36 aya kadar taksitlendirilenler için kalan taksit sayısına en fazla 12 taksit eklenebilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "Aralık 2026 SGK primi de taksitlendirilebilir mi?",
+  "a": "Hayır. Düzenleme 2026 Kasım ayı dahil öncesine ait borçları kapsar; Aralık 2026 ve sonrasına ait borçlar bu taksit planına dahil edilmez.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "SGK’da 48 aydan uzun taksit için ne gerekir?",
+  "a": "Tecil talep formuna ek olarak mali durumu gösteren ek form veya rapor istenir. Çok zor duruma ilişkin belge sunulmazsa en fazla 48 eşit taksit yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "Özel kanunla yapılandırılmış SGK borcu yeni düzenlemeyle taksitlendirilebilir mi?",
+  "a": "Hayır. Özel bir kanunla zaten yapılandırılmış borçlar bu düzenlemeyle taksitlendirilmez.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
+  "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
  }
 ]
