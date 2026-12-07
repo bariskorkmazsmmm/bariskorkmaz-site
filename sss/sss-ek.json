@@ -2028,5 +2028,75 @@
   "c": "Genel",
   "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
   "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Gece çalışması saat kaçta başlar?",
+  "a": "İş Kanunu’na göre gece süresi en geç saat 20:00’de başlayan ve en erken 06:00’ya kadar süren, her halde en fazla 11 saat süren dönemdir.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "4 saatten kısa çalışan işçiye ara dinlenmesi verilir mi?",
+  "a": "Evet. Günlük çalışma süresi 4 saat veya daha kısa olan işçiye en az 15 dakika ara dinlenmesi verilir.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "18 yaşından küçük işçi gece çalıştırılabilir mi?",
+  "a": "18 yaşını doldurmamış işçilerin sanayiye ait işlerde gece çalıştırılması yasaktır.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "Kendi evimi kiraya verip kirada oturuyorsam ödediğim kirayı gider yazabilir miyim?",
+  "a": "Evet. GİB rehberine göre gerçek gider yöntemini seçenler, kendi konutunu kiraya verip kirada oturuyorsa oturdukları konutun kira bedelini gider olarak düşebilir.",
+  "c": "Genel",
+  "src": "/yazilar/kira-gelirinde-goturu-gider-mi-gercek-gider-mi/",
+  "srct": "Kira gelirinde götürü gider mi, gerçek gider mi?"
+ },
+ {
+  "q": "Kira gelirinde konut kredisi faizi gider yazılır mı?",
+  "a": "Gerçek gider yönteminde, kiraya verilen taşınmazın edinimi için alınan borçların faizleri gider olarak düşülebilir; belgelerle ispatlanması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/kira-gelirinde-goturu-gider-mi-gercek-gider-mi/",
+  "srct": "Kira gelirinde götürü gider mi, gerçek gider mi?"
+ },
+ {
+  "q": "Hakların kiraya verilmesinde götürü gider kullanılabilir mi?",
+  "a": "Hayır. GİB rehberine göre hakların kiraya verilmesinden elde edilen gelirlerde götürü gider yöntemi kullanılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/kira-gelirinde-goturu-gider-mi-gercek-gider-mi/",
+  "srct": "Kira gelirinde götürü gider mi, gerçek gider mi?"
+ },
+ {
+  "q": "Hayat sigortası primleri beyannamede indirilebilir mi?",
+  "a": "Evet. Beyan edilen gelirin %15’ini ve asgari ücretin yıllık tutarını aşmamak şartıyla şahıs sigortası primleri indirilebilir; hayat sigortasında primin %50’si dikkate alınır.",
+  "c": "Genel",
+  "src": "/yazilar/ticari-kazancta-indirimler-ve-zarar-mahsubu/",
+  "srct": "Ticari kazançta indirimler ve zarar mahsubu: vergiyi azaltan yollar"
+ },
+ {
+  "q": "Şahıs işletmesi kazanç olmasa da beyanname verir mi?",
+  "a": "Evet. Gerçek usulde vergilendirilen ticari kazanç sahipleri kazanç olmasa bile yıllık gelir vergisi beyannamesi vermek zorundadır.",
+  "c": "Genel",
+  "src": "/yazilar/ticari-kazancta-indirimler-ve-zarar-mahsubu/",
+  "srct": "Ticari kazançta indirimler ve zarar mahsubu: vergiyi azaltan yollar"
+ },
+ {
+  "q": "Stopajlı işyeri kirasında 2026 beyan sınırı ne kadar?",
+  "a": "Brüt tutar gelir vergisi tarifesinin ikinci dilim tutarını aşmıyorsa beyan edilmez ve stopaj nihai vergi olur. Bu sınır 2026 için 400.000 TL’dir.",
+  "c": "Genel",
+  "src": "/yazilar/isyeri-kirasi-stopaj-ve-beyan/",
+  "srct": "İşyeri kirasında stopaj ve beyan sınırı (2026)"
+ },
+ {
+  "q": "Kiracı basit usul esnafsa işyeri kirasından stopaj kesilir mi?",
+  "a": "Hayır. Kiracı basit usulde vergilendirilen bir esnafsa kira ödemesinden stopaj kesilmez.",
+  "c": "Genel",
+  "src": "/yazilar/isyeri-kirasi-stopaj-ve-beyan/",
+  "srct": "İşyeri kirasında stopaj ve beyan sınırı (2026)"
  }
 ]
