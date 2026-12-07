@@ -1958,5 +1958,75 @@
   "c": "Genel",
   "src": "/yazilar/sgk-borcu-taksitlendirme-yuzde-18-faiz-72-ay/",
   "srct": "SGK borçları %18 faizle 72 aya kadar taksitlendirilebilecek: şartlar ve son tarih"
+ },
+ {
+  "q": "Vergi borcu taksitlendirmesinde gecikme zammı ne zamana kadar işler?",
+  "a": "Seri: B Sıra No: 21 Tebliğine göre gecikme zammı, vade tarihinden tecil talep tarihine kadar hesaplanır; sonrasında taksitlere tecil faizi uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Vergi borcunu tebliğdeki azami sayıdan daha az taksite bölebilir miyim?",
+  "a": "Evet. Borçlu, tebliğde belirtilen taksit sayısından daha az taksit talep edebilir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Vergi borcu taksit ödeme planını internetten alabilir miyim?",
+  "a": "Ödeme planı vergi dairesinden ya da şartlar uygunsa internet vergi dairesinden alınabilir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Birden fazla aracın MTV borcu için tek başvuru yeterli mi?",
+  "a": "Hayır. Tebliğe göre motorlu taşıtlar vergisi için taksitlendirme başvurusu her taşıt için ayrı ayrı yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Vergi borcu hangi yollarla ödenebilir?",
+  "a": "GİB broşürüne göre ödeme Dijital Vergi Dairesi ve GİB Mobil, anlaşmalı bankalar, PTT iş yerleri veya vergi dairesi veznelerinden yapılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "Tehlikeli sınıftaki işyerinde İSG temel eğitimi kaç saattir?",
+  "a": "2026 yönetmeliğine göre en az 12 ders saatidir ve en az 2 yılda bir tekrarlanır.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "İSG eğitim belgesi nerede saklanır?",
+  "a": "Eğitim sonunda başarılı olan çalışana düzenlenen temel eğitim belgesi çalışanın özlük dosyasında saklanır; işe başlama eğitimi de tutanakla kayda alınır.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Tarım işletmelerinde engelli çalıştırma zorunluluğu kaç işçiden başlar?",
+  "a": "Tarım ve orman işletmelerinde engelli çalıştırma yükümlülüğü 51 işçiden itibaren başlar; diğer özel sektör işyerlerinde eşik 50 işçidir.",
+  "c": "Genel",
+  "src": "/yazilar/engelli-calistirma-zorunlulugu/",
+  "srct": "Engelli çalıştırma zorunluluğu: 50 işçi ve %3 kuralı"
+ },
+ {
+  "q": "Komanditer ortak Bağ-Kur primini kâr payı beyanında indirebilir mi?",
+  "a": "Evet. GİB rehberine göre komanditer ortaklar da ödedikleri Bağ-Kur primlerini beyan ettikleri menkul sermaye iradı tutarıyla sınırlı olarak indirebilir.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-ortagi-kar-payi-beyani/",
+  "srct": "Şirket ortağının kâr payı: sermayeye ekleme, Bağ-Kur indirimi ve mahsup"
+ },
+ {
+  "q": "Arızi kazanç ne zaman beyan edilir?",
+  "a": "İstisnayı aşan arızi kazanç, izleyen yılın mart ayında yıllık gelir vergisi beyannamesiyle beyan edilir. Beyanname Hazır Beyan Sistemi’nden de verilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
  }
 ]
