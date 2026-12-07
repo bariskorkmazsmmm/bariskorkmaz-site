@@ -1818,5 +1818,75 @@
   "c": "Genel",
   "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
   "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
+ },
+ {
+  "q": "SGDP ödenen dönemde iş kazası geçirirsem SGK yardım yapar mı?",
+  "a": "Evet. SGK’ya göre sosyal güvenlik destek primi ödenen süreler için iş kazası ve meslek hastalığı yönünden yardım yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/emekli-calisirsa-sgdp/",
+  "srct": "Emekli olduktan sonra çalışmak: SGDP ve aylığın kesilmesi"
+ },
+ {
+  "q": "2008’den sonra ilk kez sigortalı olan emekli yeniden çalışırsa hangi primler ödenir?",
+  "a": "Aylığı kesilir ve SGDP yerine kısa vadeli, uzun vadeli sigorta ile genel sağlık sigortası primleri ödenir. Çalışma sona erdiğinde aylık, yeni hizmetler de eklenerek yeniden hesaplanır.",
+  "c": "Genel",
+  "src": "/yazilar/emekli-calisirsa-sgdp/",
+  "srct": "Emekli olduktan sonra çalışmak: SGDP ve aylığın kesilmesi"
+ },
+ {
+  "q": "Başka gelirim varsa içerik üreticisi istisnasından yararlanabilir miyim?",
+  "a": "GİB rehberine göre başka faaliyetlerden gelir elde edilmesi GVK 20/B istisnasından yararlanmaya engel değildir.",
+  "c": "Genel",
+  "src": "/yazilar/sosyal-icerik-ureticisi-vergi-istisnasi/",
+  "srct": "Sosyal içerik üreticileri ve uygulama geliştiriciler için vergi istisnası"
+ },
+ {
+  "q": "İçerik üreticisi istisna şartlarına uymazsa ne olur?",
+  "a": "Şartların sağlanmadığı tespit edilirse eksik tahakkuk eden vergi, vergi ziyaı cezası ve gecikme faiziyle birlikte tahsil edilir.",
+  "c": "Genel",
+  "src": "/yazilar/sosyal-icerik-ureticisi-vergi-istisnasi/",
+  "srct": "Sosyal içerik üreticileri ve uygulama geliştiriciler için vergi istisnası"
+ },
+ {
+  "q": "Bilançoya geçen mükellefin Defter-Beyan Sistemindeki işletme defteri ne olur?",
+  "a": "“Bilançoya Geçiş Yap (e-Defter)” işlemi onaylandıktan sonra işletme defteri kapanır ve sistemde “Bilançoya (e-Defter) geçti” ibaresi görünür.",
+  "c": "Genel",
+  "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
+  "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
+ },
+ {
+  "q": "Yurt dışında yapılan genel kurulda Bakanlık temsilcisi gerekir mi?",
+  "a": "Evet. Ticaret Bakanlığı’na göre elektronik ortamda veya yurt dışında yapılan genel kurullarda Bakanlık temsilcisinin bulunması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/genel-kurulda-bakanlik-temsilcisi/",
+  "srct": "Şirket genel kurulunda Bakanlık temsilcisi ve elektronik genel kurul"
+ },
+ {
+  "q": "İş ekipmanı değişirse İSG eğitimi yenilenir mi?",
+  "a": "Evet. 2026 yönetmeliğine göre iş ekipmanı, çalışma yeri veya teknoloji değiştiğinde eğitim, tekrar süreleri beklenmeden yenilenir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Çok tehlikeli işyerinde İSG temel eğitimi kaç saattir?",
+  "a": "En az 16 ders saatidir ve yılda en az bir kez tekrarlanır. Tekrar eğitimleri en az 8 ders saatidir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Eşim ve çocuklarım adına olan şirket paylarının kâr payını kim beyan eder?",
+  "a": "GİB rehberine göre beyanı gereken kâr payları için her kişi kendi adına ayrı beyanname verir.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-ortagi-kar-payi-beyani/",
+  "srct": "Şirket ortağının kâr payı: sermayeye ekleme, Bağ-Kur indirimi ve mahsup"
+ },
+ {
+  "q": "İşsizlik ödeneğinden hangi kesinti yapılır?",
+  "a": "İşsizlik ödeneğinden yalnızca damga vergisi kesilir.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
  }
 ]
