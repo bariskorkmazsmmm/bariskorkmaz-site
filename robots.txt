@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bariskorkmaz.com/sitemap.xml
-Disallow: /medya/
