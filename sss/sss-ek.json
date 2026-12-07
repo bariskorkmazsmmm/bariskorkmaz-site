@@ -2168,5 +2168,75 @@
   "c": "Genel",
   "src": "/yazilar/muhasebeci-degistirmek/",
   "srct": "Muhasebeci değiştirmek: devir nasıl yapılır?"
+ },
+ {
+  "q": "İş güvencesinden yararlanmak için kaç işçi çalışan bir işyeri gerekir?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı’na göre işyerinde en az 30 işçi çalışıyor olmalı; işçinin ayrıca en az 6 aylık kıdemi bulunmalı ve belirsiz süreli sözleşmeyle çalışıyor olması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/is-guvencesi-ve-ise-iade/",
+  "srct": "İş güvencesi ve işe iade: 30 işçi, 6 ay kıdem ve arabuluculuk"
+ },
+ {
+  "q": "İşe iade için arabulucuya ne zaman başvurulur?",
+  "a": "Fesih bildiriminin tebliğinden itibaren 1 ay içinde arabulucuya başvurulmalıdır. Anlaşma olmazsa son tutanağın düzenlendiği tarihten itibaren 2 hafta içinde dava açılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/is-guvencesi-ve-ise-iade/",
+  "srct": "İş güvencesi ve işe iade: 30 işçi, 6 ay kıdem ve arabuluculuk"
+ },
+ {
+  "q": "İşe iade kararından sonra işçi ne kadar sürede işe başlamak için başvurmalı?",
+  "a": "Kesinleşen kararın tebliğinden itibaren 10 iş günü içinde işverene başvurması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/is-guvencesi-ve-ise-iade/",
+  "srct": "İş güvencesi ve işe iade: 30 işçi, 6 ay kıdem ve arabuluculuk"
+ },
+ {
+  "q": "Performans nedeniyle işten çıkarmadan önce savunma alınmalı mı?",
+  "a": "Evet. İş güvencesi kapsamındaki işçide, davranış veya verimle ilgili nedenlerle fesihten önce işçinin savunması alınmalı, fesih bildirimi yazılı yapılmalı ve neden açıkça belirtilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/is-guvencesi-ve-ise-iade/",
+  "srct": "İş güvencesi ve işe iade: 30 işçi, 6 ay kıdem ve arabuluculuk"
+ },
+ {
+  "q": "İşçi hangi durumlarda iş sözleşmesini derhal feshedebilir?",
+  "a": "İş Kanunu md. 24’e göre sağlık sebepleri, işverenin işçiyi yanıltması veya ücretin ödenmemesi gibi ahlak ve iyi niyet kurallarına uymayan haller ile işi bir haftadan fazla durduran zorlayıcı sebeplerde işçi derhal fesih yapabilir.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "Devamsızlık yapan işçi hangi durumda tazminatsız çıkarılabilir?",
+  "a": "Bakanlığın açıklamasına göre işçinin kendi kastından veya düzensiz yaşayışından doğan hastalık nedeniyle devamsızlığın ardı ardına 3 iş günü veya bir ayda 5 iş gününden fazla sürmesi işveren için haklı fesih nedenidir.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "2026’da alım-satım yapan işletmede bilanço sınırı ne kadar?",
+  "a": "GİB rehberine göre 2026’da yıllık alım tutarı 2.500.000 TL’yi veya yıllık satış tutarı 3.500.000 TL’yi aşan alım-satım işletmeleri bilanço esasına göre defter tutar.",
+  "c": "Genel",
+  "src": "/yazilar/isletme-defteri-mi-bilanco-mu-2026-sinirlari/",
+  "srct": "İşletme defteri mi bilanço mu? 2026 defter tutma sınırları"
+ },
+ {
+  "q": "Hizmet işletmesinde 2026 bilanço sınırı ne kadar?",
+  "a": "Diğer işlerde (hizmet gibi) yıllık gayrisafi iş hasılatı 2026 için 1.200.000 TL’yi aşan şahıs işletmeleri bilanço esasına göre defter tutar.",
+  "c": "Genel",
+  "src": "/yazilar/isletme-defteri-mi-bilanco-mu-2026-sinirlari/",
+  "srct": "İşletme defteri mi bilanço mu? 2026 defter tutma sınırları"
+ },
+ {
+  "q": "2026’da sermaye şirketlerine 1. derece usulsüzlük cezası ne kadar?",
+  "a": "588 Sıra No.lu VUK Genel Tebliğine göre 2026’da sermaye şirketleri için 1. derece usulsüzlük cezası 35.000 TL’dir.",
+  "c": "Genel",
+  "src": "/yazilar/yeniden-degerleme-orani-ve-2026-tutarlari/",
+  "srct": "Yeniden değerleme oranı nedir? 2026 tutarları nasıl belirlendi"
+ },
+ {
+  "q": "Ba-Bs formlarında son bildirim sınırı ne kadardı?",
+  "a": "Ba-Bs formları kaldırılmadan önce son uygulanan bildirim haddi KDV hariç 5.000 TL’ydi. Formlar Eylül 2024 döneminden itibaren verilmiyor.",
+  "c": "Genel",
+  "src": "/yazilar/ba-bs-formlari-rehberi/",
+  "srct": "Ba-Bs formları kaldırıldı: ne zaman, neden ve şimdi ne yapılmalı?"
  }
 ]
