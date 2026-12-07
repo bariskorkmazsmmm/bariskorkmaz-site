@@ -2308,5 +2308,75 @@
   "c": "Genel",
   "src": "/yazilar/gecici-vergi-beyannamesi/",
   "srct": "Geçici vergi beyannamesi: dönemler ve 4. dönemin geri gelmesi"
+ },
+ {
+  "q": "Üst gelir dilimine geçersem tüm gelirim yüksek oranla mı vergilenir?",
+  "a": "Hayır. Gelir vergisi artan oranlıdır; yüksek oran yalnızca dilimi aşan kısma uygulanır, gelirin tamamına değil.",
+  "c": "Genel",
+  "src": "/yazilar/2026-gelir-vergisi-dilimleri/",
+  "srct": "2026 gelir vergisi dilimleri ve istisna tutarları"
+ },
+ {
+  "q": "Ücret ve ücret dışı gelirlerde vergi dilimleri farklı mı?",
+  "a": "Evet. 2026’da üçüncü dilimin üst sınırı ücretlerde 1.500.000 TL, kira ve ticari kazanç gibi ücret dışı gelirlerde 1.000.000 TL’dir.",
+  "c": "Genel",
+  "src": "/yazilar/2026-gelir-vergisi-dilimleri/",
+  "srct": "2026 gelir vergisi dilimleri ve istisna tutarları"
+ },
+ {
+  "q": "2026’da en yüksek gelir vergisi oranı hangi tutardan sonra uygulanır?",
+  "a": "2026 tarifesinde 5.300.000 TL’yi aşan gelir kısmına %40 oranı uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/2026-gelir-vergisi-dilimleri/",
+  "srct": "2026 gelir vergisi dilimleri ve istisna tutarları"
+ },
+ {
+  "q": "2026’da en yüksek Bağ-Kur primi ne kadar?",
+  "a": "SGK’nın 2026 tutarlarına göre en yüksek aylık Bağ-Kur primi 106.274,03 TL’dir; 5 puan indirimle 91.410,53 TL olur.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-primi-2026/",
+  "srct": "Bağ-Kur primi 2026: tutarlar, 5 puan indirim ve ödeme süresi"
+ },
+ {
+  "q": "Bağ-Kur primi neye göre hesaplanır?",
+  "a": "Prime esas kazanç, alt ve üst sınır arasında kalmak şartıyla sigortalının beyan ettiği günlük kazancın 30 katıdır. Beyan SGK’ya formla veya e-Devlet üzerinden yapılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-primi-2026/",
+  "srct": "Bağ-Kur primi 2026: tutarlar, 5 puan indirim ve ödeme süresi"
+ },
+ {
+  "q": "Muhtarlar Bağ-Kur 5 puan indiriminden yararlanabilir mi?",
+  "a": "Hayır. SGK’ya göre isteğe bağlı sigortalılar ve muhtarlar 5 puanlık indirimden yararlanamaz.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-primi-2026/",
+  "srct": "Bağ-Kur primi 2026: tutarlar, 5 puan indirim ve ödeme süresi"
+ },
+ {
+  "q": "Damga vergisi hangi belgelerden alınır?",
+  "a": "488 sayılı Kanun’a ekli (1) sayılı tabloda sayılan, yazılıp imzalanan ve bir hususu ispat için ibraz edilebilecek kağıtlardan alınır.",
+  "c": "Genel",
+  "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
+  "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
+ },
+ {
+  "q": "Nispi ve maktu damga vergisi arasındaki fark nedir?",
+  "a": "Nispi damga vergisi belgedeki tutarın binde bir oranı olarak, maktu damga vergisi ise belgenin türüne göre sabit bir tutar olarak alınır.",
+  "c": "Genel",
+  "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
+  "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
+ },
+ {
+  "q": "Mahkeme kararları gibi belli paralı kararlarda damga vergisi oranı kaç?",
+  "a": "2026’da belli parayı ihtiva eden kararlar ve mazbatalarda damga vergisi oranı binde 9,48’dir.",
+  "c": "Genel",
+  "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
+  "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
+ },
+ {
+  "q": "Muhtasar ve prim hizmet beyannamesinin vergi kısmında neler bildirilir?",
+  "a": "Ücret, serbest meslek ödemesi ve işyeri kirası gibi ödemelerden kesilen gelir vergisi ile damga vergisi bildirilir; SGK kısmında ise sigortalıların prime esas kazançları ve hizmet günleri yer alır.",
+  "c": "Genel",
+  "src": "/yazilar/muhtasar-ve-prim-hizmet-beyannamesi/",
+  "srct": "Muhtasar ve prim hizmet beyannamesi: ne zaman ve neden çıktı?"
  }
 ]
