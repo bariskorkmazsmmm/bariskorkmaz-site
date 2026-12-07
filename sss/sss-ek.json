@@ -2238,5 +2238,75 @@
   "c": "Genel",
   "src": "/yazilar/ba-bs-formlari-rehberi/",
   "srct": "Ba-Bs formları kaldırıldı: ne zaman, neden ve şimdi ne yapılmalı?"
+ },
+ {
+  "q": "12.000 TL’nin altındaki satışta müşteri fatura isterse vermek zorunda mıyım?",
+  "a": "Evet. Bedel fatura düzenleme sınırının altında olsa bile alıcı isterse fatura vermek zorunludur.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-duzenleme-siniri-ve-e-arsiv-2026/",
+  "srct": "Fatura düzenleme sınırı ve e-Arşiv fatura zorunluluğu (2026)"
+ },
+ {
+  "q": "e-Arşiv fatura müşteriye nasıl iletilir?",
+  "a": "e-Arşiv fatura, e-Fatura sistemine kayıtlı olmayan alıcıya e-posta ile ya da çıktı olarak verilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/e-fatura-e-arsiv-farki/",
+  "srct": "e-Fatura ve e-Arşiv fatura arasındaki fark"
+ },
+ {
+  "q": "Günlük en fazla kaç saat çalışılabilir?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı’na göre haftalık azami süre 45 saattir ve farklı günlere dağıtılabilir; ancak günlük çalışma süresi 11 saati aşamaz.",
+  "c": "Genel",
+  "src": "/yazilar/fazla-mesai-hesaplama-rehberi/",
+  "srct": "Fazla mesai nasıl hesaplanır? Sınırlar ve kurallar"
+ },
+ {
+  "q": "Sözleşmede haftalık 40 saat yazıyorsa 40-45 saat arası çalışma nasıl ödenir?",
+  "a": "Sözleşmedeki süreyi aşan ve 45 saate kadar yapılan çalışmalar fazla sürelerle çalışma sayılır ve normal saatlik ücretin %25 fazlası ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/fazla-mesai-hesaplama-rehberi/",
+  "srct": "Fazla mesai nasıl hesaplanır? Sınırlar ve kurallar"
+ },
+ {
+  "q": "Fazla mesai ücreti yerine izin kullanılabilir mi?",
+  "a": "Evet. İşçi isterse her bir fazla saat için 1 saat 30 dakika serbest zaman kullanabilir; bu süre 6 ay içinde, ücret kesintisi yapılmadan kullandırılmalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/fazla-mesai-hesaplama-rehberi/",
+  "srct": "Fazla mesai nasıl hesaplanır? Sınırlar ve kurallar"
+ },
+ {
+  "q": "Turizm sektöründe denkleştirme süresi ne kadar uzatılabilir?",
+  "a": "Denkleştirmede iki aylık dönemde haftalık ortalama 45 saat aşılmamalıdır. Bu süre toplu iş sözleşmesiyle 4 aya, turizm sektöründe 6 aya kadar uzatılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/fazla-mesai-hesaplama-rehberi/",
+  "srct": "Fazla mesai nasıl hesaplanır? Sınırlar ve kurallar"
+ },
+ {
+  "q": "Şahıs işletmesinde geçici vergi hangi oranla hesaplanır?",
+  "a": "Şahıs işletmelerinde kümülatif kazanca gelir vergisi tarifesinin ilk dilim oranı olan %15 uygulanır; şirketlerde kurumlar vergisi oranı uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/gecici-vergi-beyannamesi/",
+  "srct": "Geçici vergi beyannamesi: dönemler ve 4. dönemin geri gelmesi"
+ },
+ {
+  "q": "Ödenen geçici vergi yıl sonunda ne olur?",
+  "a": "Yıllık gelir veya kurumlar vergisi beyannamesinde hesaplanan vergiden mahsup edilir; mahsup edilemeyen kısım iade alınabilir.",
+  "c": "Genel",
+  "src": "/yazilar/gecici-vergi-beyannamesi/",
+  "srct": "Geçici vergi beyannamesi: dönemler ve 4. dönemin geri gelmesi"
+ },
+ {
+  "q": "Emlak vergi değerleri her yıl ne kadar artırılacak?",
+  "a": "7566 sayılı Kanunla vergi değerleri, genel takdir dönemleri arasında her yıl yeniden değerleme oranının yarısı yerine tamamı kadar artırılacak.",
+  "c": "Genel",
+  "src": "/yazilar/emlak-vergisi-2026-degisiklikleri/",
+  "srct": "Emlak vergisi 2026: 7566 sayılı Kanunla gelen değişiklikler"
+ },
+ {
+  "q": "Geçici vergide dönem sonu kayıtları neden önemli?",
+  "a": "Geçici vergi yılbaşından dönem sonuna kadar kümülatif kazanç üzerinden hesaplandığı için dönem sonu stok sayımı, amortisman ve gider-gelir tahakkuk kayıtları doğru sonuç için önemlidir.",
+  "c": "Genel",
+  "src": "/yazilar/gecici-vergi-beyannamesi/",
+  "srct": "Geçici vergi beyannamesi: dönemler ve 4. dönemin geri gelmesi"
  }
 ]
