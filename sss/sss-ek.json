@@ -1748,5 +1748,75 @@
   "c": "Genel",
   "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
   "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Taksitlendirilen vergi borcunda bir taksit gecikirse tecil bozulur mu?",
+  "a": "Seri: B Sıra No: 21 Tebliğine göre bir takvim yılında en fazla iki taksitin gecikmesi veya eksik ödenmesi, izleyen taksit süresi içinde faiziyle ödenirse ihlal sayılmaz. Aksi hâlde tecil bozulur ve borç takibe alınır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Yapılandırılmış borcun kalan taksitleri yeni düzenlemeyle taksitlendirilebilir mi?",
+  "a": "Hayır. Özel kanunlarla yapılandırılmış ve ihlal edilmemiş dosyaların ödenmemiş taksitleri bu Tebliğ kapsamında tecil edilemez.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Vergi borcu taksitlendirmesinde ilk taksit ne zaman ödenir?",
+  "a": "Seri: B Sıra No: 21 Tebliğine göre taksitler Şubat 2027’den itibaren aylık eşit tutarlarda ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Ödeme emrine hangi mahkemede dava açılır?",
+  "a": "Vergi Usul Kanunu kapsamındaki vergi ve cezalarda vergi mahkemesine, diğer amme alacaklarında idare mahkemesine başvurulur. Süre tebliğden itibaren 15 gündür.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "Ödeme emrine karşı dava reddedilirse ne yapmalıyım?",
+  "a": "GİB broşürüne göre dava kısmen de olsa reddedilirse, ret kararının tebliğinden itibaren 15 gün içinde mal bildiriminde bulunulması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "İşsizlik ödeneği haczedilebilir mi?",
+  "a": "Hayır. İşsizlik ödeneği nafaka borçları dışında haczedilemez ve başkasına devredilemez.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İşsizlik ödeneği alırken GSS primini kim öder?",
+  "a": "Ödenek alınan günler için genel sağlık sigortası primi İşsizlik Sigortası Fonu’ndan ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İSG eğitiminde bir ders saati kaç dakikadır?",
+  "a": "2026 yönetmeliğine göre bir ders saati en az 45 dakika ders ve 15 dakika aradan oluşur.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Kamu işyerlerinde engelli çalıştırma oranı kaçtır?",
+  "a": "Kamu işyerlerinde oran %4 engelli ve %2 eski hükümlü veya terörle mücadelede yaralanan işçidir. Özel sektörde 50 ve üzeri işçi çalıştıranlar için oran %3’tür.",
+  "c": "Genel",
+  "src": "/yazilar/engelli-calistirma-zorunlulugu/",
+  "srct": "Engelli çalıştırma zorunluluğu: 50 işçi ve %3 kuralı"
+ },
+ {
+  "q": "Esnaf odası üyesi adına Defter-Beyan Sisteminde işlem yapabilir mi?",
+  "a": "Evet. Esnaf odaları, Sıra No: 586 VUK Genel Tebliği çerçevesinde işletme hesabı esasındaki üyeleri adına aracılık ve sorumluluk sözleşmesiyle işlem yapabilir.",
+  "c": "Genel",
+  "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
+  "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
  }
 ]
