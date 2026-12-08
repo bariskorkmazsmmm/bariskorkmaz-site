@@ -2590,13 +2590,6 @@
   "srct": "Bağ-Kur (4/b) emeklilik şartları: 9000 gün, yaş tablosu ve borç şartı"
  },
  {
-  "q": "İş seyahatinde çalışana ödenen harcırah vergiden istisna mı?",
-  "a": "GİB Ücret Geliri Rehberi’ne göre iş seyahatlerinde gerçek yol giderleri ile yemek ve yatma karşılığı gündelikler istisnadır. Gündelik, devletin verdiği en yüksek gündelik tutarını aşarsa aradaki fark vergilendirilir.",
-  "c": "Genel",
-  "src": "/yazilar/ucret-istisnalari-yemek-yol-kres-2026/",
-  "srct": "Ücretlerde vergi istisnaları 2026: yemek, yol, kreş, harcırah"
- },
- {
   "q": "Bankalar ve sigorta şirketleri hangi oranda kurumlar vergisi öder?",
   "a": "GİB rehberine göre bankalar, finansal kiralama, faktoring ve finansman şirketleri, sigorta, reasürans ve emeklilik şirketleri gibi finans kurumları %30 oranına tabidir.",
   "c": "Genel",
@@ -2658,5 +2651,82 @@
   "c": "Genel",
   "src": "/yazilar/kira-geliri-beyannamesi-rehberi/",
   "srct": "Kira geliri beyannamesi: ev sahipleri yıl sonunda neleri bilmeli?"
+ },
+ {
+  "q": "Şahıs işletmesi sahibi eşine veya küçük çocuğuna ödediği ücreti gider yazabilir mi?",
+  "a": "Hayır. GİB Ticari Kazanç Rehberi’ne göre işletme sahibine, eşine ve küçük çocuklarına ödenen ücret, ikramiye ve benzeri ödemeler gider olarak indirilemez.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesinde-gider-yazilabilen-harcamalar/",
+  "srct": "Şahıs işletmesinde hangi giderler yazılır, hangileri yazılamaz?"
+ },
+ {
+  "q": "İşletme sahibinin işletmeden çektiği para gider sayılır mı?",
+  "a": "Hayır. İşletme sahibinin, eşinin ve çocuklarının işletmeden çektiği para veya mallar gider olarak yazılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesinde-gider-yazilabilen-harcamalar/",
+  "srct": "Şahıs işletmesinde hangi giderler yazılır, hangileri yazılamaz?"
+ },
+ {
+  "q": "Çalışanlara verilen yemek, giyim ve tedavi giderleri yazılabilir mi?",
+  "a": "Evet. GVK 40. maddeye göre çalışanların yemek (iaşe), barınma, tedavi, ilaç, sigorta primi, emekli aidatı ve giyim giderleri personel gideri olarak indirilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesinde-gider-yazilabilen-harcamalar/",
+  "srct": "Şahıs işletmesinde hangi giderler yazılır, hangileri yazılamaz?"
+ },
+ {
+  "q": "İşle ilgili seyahat ve konaklama harcamaları gider yazılır mı?",
+  "a": "Evet. İşle ilgili ve iş hacmiyle orantılı seyahat ve ikamet giderleri ticari kazancın tespitinde gider olarak indirilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesinde-gider-yazilabilen-harcamalar/",
+  "srct": "Şahıs işletmesinde hangi giderler yazılır, hangileri yazılamaz?"
+ },
+ {
+  "q": "Hafta tatili günü için çalışmadan ücret ödenir mi?",
+  "a": "Evet. Çalışma ve Sosyal Güvenlik Bakanlığı’na göre haftanın iş günlerinde tam çalışan işçiye, işveren hafta tatili günü için çalışma karşılığı olmaksızın ücret ödemek zorundadır.",
+  "c": "Genel",
+  "src": "/yazilar/resmi-tatil-ve-hafta-tatili-ucreti/",
+  "srct": "Resmi tatil ve hafta tatilinde çalışma ücreti"
+ },
+ {
+  "q": "Ücreti ödenmeyen işçi sözleşmeyi derhal feshedebilir mi?",
+  "a": "Evet. Ücretin kanun ve sözleşme hükümlerine göre ödenmemesi, işçiye haklı nedenle derhal fesih hakkı veren haller arasındadır. Şartları varsa (en az 1 yıllık kıdem) işçi kıdem tazminatına hak kazanır.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "İşyerinde çalışma bir haftadan fazla durursa işçi ne yapabilir?",
+  "a": "İşyerinde işçinin çalışmasını bir haftadan fazla durduracak zorlayıcı sebeplerin ortaya çıkması, işçiye sözleşmeyi haklı nedenle derhal feshetme hakkı verir.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "Uzun süre hastalanan işçinin sözleşmesini işveren ne zaman feshedebilir?",
+  "a": "Hastalık, kaza, doğum ve gebelik hallerinde devamsızlık işçinin bildirim süresini 6 hafta aşarsa işveren sözleşmeyi haklı nedenle feshedebilir.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "Gözaltına alınan veya tutuklanan işçinin sözleşmesi feshedilebilir mi?",
+  "a": "İşçinin gözaltına alınması veya tutuklanması halinde devamsızlık bildirim süresini aşarsa işveren sözleşmeyi haklı nedenle feshedebilir.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "Emlak vergi değerleri artık her yıl ne kadar artırılıyor?",
+  "a": "7566 sayılı Kanunla vergi değerleri, genel takdir dönemleri arasında her yıl yeniden değerleme oranının yarısı yerine tamamı kadar artırılacak şekilde değiştirildi.",
+  "c": "Genel",
+  "src": "/yazilar/emlak-vergisi-2026-degisiklikleri/",
+  "srct": "Emlak vergisi 2026: 7566 sayılı Kanunla gelen değişiklikler"
+ },
+ {
+  "q": "İşverenin işçiye sataşması haklı fesih sebebi mi?",
+  "a": "Evet. İşverenin işçiye sataşması, işçiye sözleşmeyi bildirim süresini beklemeden derhal feshetme hakkı veren ahlak ve iyi niyet kurallarına aykırı haller arasındadır.",
+  "c": "Genel",
+  "src": "/yazilar/hakli-nedenle-fesih/",
+  "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
  }
 ]
