@@ -2378,5 +2378,75 @@
   "c": "Genel",
   "src": "/yazilar/muhtasar-ve-prim-hizmet-beyannamesi/",
   "srct": "Muhtasar ve prim hizmet beyannamesi: ne zaman ve neden çıktı?"
+ },
+ {
+  "q": "Doğum izni toplam kaç haftadır?",
+  "a": "Kadın işçilerin doğumdan önce 8, doğumdan sonra 8 hafta olmak üzere toplam 16 hafta çalıştırılmaması esastır; çoğul gebelikte doğum öncesi süreye 2 hafta eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Doğum izninde işveren maaş öder mi?",
+  "a": "Hayır. Analık izni süresince işveren ücret ödemekle yükümlü değildir; şartları taşıyan sigortalıya SGK geçici iş göremezlik ödeneği öder.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Doğum sonrası ücretsiz izin yıllık izin hesabına dahil mi?",
+  "a": "Hayır. Bakanlığa göre doğum sonrası verilen ücretsiz izin süreleri yıllık ücretli izin hakkının hesabında dikkate alınmaz.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Emziren işçinin süt izninde geçirdiği kaza iş kazası sayılır mı?",
+  "a": "Evet. 5510 sayılı Kanun’a göre emziren kadın sigortalının süt izni için ayrılan sürelerde meydana gelen kazalar iş kazası sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/is-kazasi-bildirimi/",
+  "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
+ },
+ {
+  "q": "Görevli olarak işyeri dışına gönderilen çalışanın kazası iş kazası mı?",
+  "a": "Evet. Sigortalının görevli olarak işyeri dışına gönderildiğinde, asıl işini yapmadığı sürelerde meydana gelen kazalar da iş kazası sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/is-kazasi-bildirimi/",
+  "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
+ },
+ {
+  "q": "Tam tevkifat hangi durumda uygulanır?",
+  "a": "Tam tevkifatta KDV’nin tamamı alıcı tarafından sorumlu sıfatıyla beyan edilip ödenir. Örneğin Türkiye’de ikametgâhı ve işyeri bulunmayanlardan alınan hizmetlerde KDV’yi hizmeti alan öder.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-tevkifati-ve-2-nolu-kdv-beyannamesi/",
+  "srct": "KDV tevkifatı nedir? 2 No.lu KDV beyannamesi ve 2026 sınırı"
+ },
+ {
+  "q": "Konaklama vergisi hangi tutar üzerinden hesaplanır?",
+  "a": "Matrah, konaklama hizmeti karşılığında KDV hariç alınan veya borçlanılan tutarlar ile para ile temsil edilebilen diğer menfaatlerin toplamıdır.",
+  "c": "Genel",
+  "src": "/yazilar/konaklama-vergisi-rehberi/",
+  "srct": "Konaklama vergisi 2026: oran %1’e düştü, kimler öder?"
+ },
+ {
+  "q": "Her şey dahil satışta yemek ve havuz da konaklama vergisine tabi mi?",
+  "a": "Evet. Geceleme hizmetiyle birlikte satılan yeme, içme, aktivite, eğlence, havuz, spor ve termal alan kullanımı gibi hizmetler de konaklama vergisine tabidir.",
+  "c": "Genel",
+  "src": "/yazilar/konaklama-vergisi-rehberi/",
+  "srct": "Konaklama vergisi 2026: oran %1’e düştü, kimler öder?"
+ },
+ {
+  "q": "Konaklama vergisi faturada nasıl gösterilir?",
+  "a": "Konaklama vergisi faturada ayrıca gösterilir ve KDV matrahına dahil edilir.",
+  "c": "Genel",
+  "src": "/yazilar/konaklama-vergisi-rehberi/",
+  "srct": "Konaklama vergisi 2026: oran %1’e düştü, kimler öder?"
+ },
+ {
+  "q": "Ba-Bs formunu kimler veriyordu?",
+  "a": "Bilanço esasına göre defter tutan mükellefler, bir kişi veya kurumla bir ay içinde belirli tutarı aşan alım ve satışlarını karşı taraf bazında Gelir İdaresi’ne bildiriyordu.",
+  "c": "Genel",
+  "src": "/yazilar/ba-bs-formlari-rehberi/",
+  "srct": "Ba-Bs formları kaldırıldı: ne zaman, neden ve şimdi ne yapılmalı?"
  }
 ]
