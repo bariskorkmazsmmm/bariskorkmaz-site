@@ -2868,5 +2868,75 @@
   "c": "Genel",
   "src": "/yazilar/isletme-defteri-mi-bilanco-mu-2026-sinirlari/",
   "srct": "İşletme defteri mi bilanço mu? 2026 defter tutma sınırları"
+ },
+ {
+  "q": "Hamile işçi gece vardiyasında çalıştırılabilir mi?",
+  "a": "Hayır. Çalışma ve Sosyal Güvenlik Bakanlığı’na göre gebe olduğu sağlık raporuyla belgelenen kadın işçiler doğuma kadar gece postalarında çalıştırılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "Emziren anne ne kadar süre gece çalıştırılamaz?",
+  "a": "Emziren kadın işçiler doğumdan itibaren 1 yıl süreyle gece postalarında çalıştırılamaz; sağlık raporuyla bu süre 6 ay uzatılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "Ara dinlenmesi parça parça kullandırılabilir mi?",
+  "a": "Evet. Ara dinlenmesi süreleri asgari sürelerdir ve kesintisiz verilmesi esastır; ancak iklime, mevsime ve işin gereklerine göre bölünerek de kullandırılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "Eşiyle aynı işyerinde vardiyalı çalışan kadın işçinin gece postası nasıl düzenlenir?",
+  "a": "Kadın işçinin isteği halinde gece çalışması, eşinin postasına rastlamayacak şekilde düzenlenir; aynı postada çalışma istekleri ise imkân dahilinde karşılanır.",
+  "c": "Genel",
+  "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
+  "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
+ },
+ {
+  "q": "Cenaze ödeneği için dilekçe vermek gerekir mi?",
+  "a": "Kural olarak hayır; hak sahipleri Gelir/Aylık/Ödenek Talep Belgesi ile başvurur. Aylık bağlanma şartları oluşmuyorsa ya da cenazeyi sayılan yakınlar dışında biri kaldırdıysa dilekçeyle başvurulur.",
+  "c": "Genel",
+  "src": "/yazilar/cenaze-odenegi-2026/",
+  "srct": "Cenaze ödeneği 2026: kimler alır, ne kadar, nasıl başvurulur?"
+ },
+ {
+  "q": "Makine ve taşıt bakım-onarımında KDV tevkifat oranı kaç?",
+  "a": "KDV Genel Uygulama Tebliği’ne göre makine, teçhizat, demirbaş ve taşıtların tadil, bakım ve onarım hizmetlerinde tevkifat oranı 7/10’dur.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-tevkifati-ve-2-nolu-kdv-beyannamesi/",
+  "srct": "KDV tevkifatı nedir? 2 No.lu KDV beyannamesi ve 2026 sınırı"
+ },
+ {
+  "q": "Yemek servis hizmetinde KDV tevkifatı var mı?",
+  "a": "Evet. Tebliğe göre yemek servis ve organizasyon hizmetlerinde kısmi tevkifat oranı 5/10’dur.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-tevkifati-ve-2-nolu-kdv-beyannamesi/",
+  "srct": "KDV tevkifatı nedir? 2 No.lu KDV beyannamesi ve 2026 sınırı"
+ },
+ {
+  "q": "Danışmanlık hizmetinde KDV tevkifat oranı kaç?",
+  "a": "Tebliğe göre etüt, plan-proje, danışmanlık, denetim ve benzeri hizmetlerde tevkifat oranı 9/10’dur.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-tevkifati-ve-2-nolu-kdv-beyannamesi/",
+  "srct": "KDV tevkifatı nedir? 2 No.lu KDV beyannamesi ve 2026 sınırı"
+ },
+ {
+  "q": "Hem konut hem işyeri kirası alan konut istisnasını işyerine de uygular mı?",
+  "a": "Hayır. GİB rehberine göre konut kira istisnası yalnızca konut kirasına uygulanır; işyeri kirası için bu istisnadan yararlanılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/isyeri-kirasi-stopaj-ve-beyan/",
+  "srct": "İşyeri kirasında stopaj ve beyan sınırı (2026)"
+ },
+ {
+  "q": "İşyeri kirası beyan sınırı hesaplanırken diğer gelirler de dikkate alınır mı?",
+  "a": "Evet. GİB rehberine göre 400.000 TL’lik sınır kontrolünde, konut kirasının istisnayı aşan kısmı gibi beyana tabi diğer gelirler de hesaba katılır.",
+  "c": "Genel",
+  "src": "/yazilar/isyeri-kirasi-stopaj-ve-beyan/",
+  "srct": "İşyeri kirasında stopaj ve beyan sınırı (2026)"
  }
 ]
