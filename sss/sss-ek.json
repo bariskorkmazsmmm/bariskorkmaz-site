@@ -2436,8 +2436,8 @@
   "srct": "Konaklama vergisi 2026: oran %1’e düştü, kimler öder?"
  },
  {
-  "q": "Konaklama vergisi faturada nasıl gösterilir?",
-  "a": "Konaklama vergisi faturada ayrıca gösterilir ve KDV matrahına dahil edilir.",
+  "q": "Konaklama vergisinde vergi ne zaman doğar?",
+  "a": "Konaklama vergisinde vergiyi doğuran olay, konaklama hizmetinin sunulmasıdır; mükellef bu hizmeti sunan otel, pansiyon, apart otel gibi işletmelerdir.",
   "c": "Genel",
   "src": "/yazilar/konaklama-vergisi-rehberi/",
   "srct": "Konaklama vergisi 2026: oran %1’e düştü, kimler öder?"
