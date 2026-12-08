@@ -2798,5 +2798,75 @@
   "c": "Genel",
   "src": "/yazilar/sgk-isyeri-tescili-ve-isveren-bildirim-sureleri/",
   "srct": "SGK işyeri tescili ve işverenin bildirim süreleri"
+ },
+ {
+  "q": "Grev ve lokavt süreleri borçlanılabilir mi?",
+  "a": "Evet. SGK Borçlanmalar sayfasına göre grev ve lokavt süreleri, 5510 sayılı Kanun’un 41. maddesi kapsamında borçlanılabilen süreler arasındadır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Tutuklanıp beraat eden sigortalı tutukluluk süresini borçlanabilir mi?",
+  "a": "Evet. SGK’ya göre sigortalıyken tutuklanıp beraat edenlerin tutukluluk veya gözaltı süreleri borçlanılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Kamu görevlisinin aylıksız izin süresi borçlanılabilir mi?",
+  "a": "Evet. Kamu görevlilerinin aylıksız izin süreleri, kanunda sayılan borçlanılabilir süreler arasındadır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Borçlanmada günlük kazancı kim belirler?",
+  "a": "Talep tarihindeki prime esas günlük kazanç alt ve üst sınırları arasında kişinin kendisi belirler. Seçilen tutar hem ödenecek borçlanma bedelini hem de ileride bağlanacak aylığı etkiler.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Askerlik borçlanması hangi süreleri kapsar?",
+  "a": "SGK’ya göre er veya erbaş olarak silah altında ya da yedek subay okulunda geçen askerlik süreleri borçlanılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-borclanma-askerlik-ve-diger-sureler/",
+  "srct": "Askerlik borçlanması ve diğer SGK borçlanmaları"
+ },
+ {
+  "q": "Ba-Bs kalkmadan önce e-Faturalar bildirime dahil miydi?",
+  "a": "Hayır. 2021 Temmuz döneminden itibaren elektronik belgeler Ba-Bs bildirimlerine dahil edilmiyordu; formlar fiilen yalnızca kâğıt belgeler için veriliyordu.",
+  "c": "Genel",
+  "src": "/yazilar/ba-bs-formlari-rehberi/",
+  "srct": "Ba-Bs formları kaldırıldı: ne zaman, neden ve şimdi ne yapılmalı?"
+ },
+ {
+  "q": "Emekli personel işe alınırken işveren neye dikkat etmeli?",
+  "a": "İşe giriş bildirgesinin doğru sigortalılık türüyle verilmesi gerekir; aksi hâlde prim tahakkukları hatalı olur. Mevzuat sık değiştiğinden güncel durumun SGK’dan teyit edilmesi önerilir.",
+  "c": "Genel",
+  "src": "/yazilar/emekli-calisirsa-sgdp/",
+  "srct": "Emekli olduktan sonra çalışmak: SGDP ve aylığın kesilmesi"
+ },
+ {
+  "q": "Bilanço esasında hangi defterler tutulur?",
+  "a": "Bilanço esası çift taraflı kayıt sistemidir; yevmiye defteri, büyük defter ve envanter defteri tutulur, dönem sonunda bilanço ve gelir tablosu çıkarılır.",
+  "c": "Genel",
+  "src": "/yazilar/isletme-defteri-mi-bilanco-mu-2026-sinirlari/",
+  "srct": "İşletme defteri mi bilanço mu? 2026 defter tutma sınırları"
+ },
+ {
+  "q": "Hem alım-satım hem hizmet yapan işletmede bilanço sınırı nasıl hesaplanır?",
+  "a": "GİB rehberine göre birlikte yapılan işlerde hizmet hasılatının beş katı ile yıllık satış tutarı toplanır; bu toplam 2026 için 2.500.000 TL’yi aşarsa bilanço esasına geçilir.",
+  "c": "Genel",
+  "src": "/yazilar/isletme-defteri-mi-bilanco-mu-2026-sinirlari/",
+  "srct": "İşletme defteri mi bilanço mu? 2026 defter tutma sınırları"
+ },
+ {
+  "q": "Bilanço esasına geçerken ilk yapılacak iş nedir?",
+  "a": "Geçişte açılış envanteri çıkarılır ve kayıt düzeni çift taraflı sisteme göre yeniden kurulur. Sınır aşımı yıl içinde fark edilirse hazırlığa erken başlamak yeni yılın ilk beyannamelerinde sorun yaşanmasını önler.",
+  "c": "Genel",
+  "src": "/yazilar/isletme-defteri-mi-bilanco-mu-2026-sinirlari/",
+  "srct": "İşletme defteri mi bilanço mu? 2026 defter tutma sınırları"
  }
 ]
