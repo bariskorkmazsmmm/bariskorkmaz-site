@@ -2518,5 +2518,75 @@
   "c": "Genel",
   "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
   "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
+ },
+ {
+  "q": "Rapor parası ne zaman ve nereden alınır?",
+  "a": "SGK’nın açıklamasına göre ödeme, rapor bitiş tarihini takip eden günlerde yapılır. Sigortalı, ödeme işleminden sonra kimlik numarasıyla anlaşmalı bankadan ödeneğini alabilir.",
+  "c": "Genel",
+  "src": "/yazilar/rapor-parasi-gecici-is-goremezlik-odenegi/",
+  "srct": "Rapor parası (geçici iş göremezlik ödeneği): şartlar ve hesaplama"
+ },
+ {
+  "q": "Rapor parasında günlük kazanç nasıl bulunur?",
+  "a": "Rapor başlangıcından önceki son 3 aydaki prime esas kazançlar toplamı, aynı dönemdeki prim ödeme gün sayısına bölünür. Ödenek bu günlük kazanç üzerinden hesaplanır.",
+  "c": "Genel",
+  "src": "/yazilar/rapor-parasi-gecici-is-goremezlik-odenegi/",
+  "srct": "Rapor parası (geçici iş göremezlik ödeneği): şartlar ve hesaplama"
+ },
+ {
+  "q": "Doğumda analık ödeneği için kaç gün prim gerekir?",
+  "a": "SGK’ya göre doğumdan önceki 1 yıl içinde en az 90 gün kısa vadeli sigorta primi bildirilmiş olması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/rapor-parasi-gecici-is-goremezlik-odenegi/",
+  "srct": "Rapor parası (geçici iş göremezlik ödeneği): şartlar ve hesaplama"
+ },
+ {
+  "q": "Evlendikten sonra ölüm aylığını almaya devam edersem ne olur?",
+  "a": "Evlenmeden sonra ödenen ölüm aylığı sonradan geri istenir. Bu yüzden evlenme tarihini izleyen dönemde SGK’ya başvurup evlenme ödeneğini talep etmek gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/evlenme-odenegi-sgk/",
+  "srct": "Evlenme ödeneği: ölüm aylığı alan kız çocuklarına 2 yıllık tutar"
+ },
+ {
+  "q": "Doğum borçlanması için işverenden belge istenir mi?",
+  "a": "Hayır. SGK’ya göre doğum borçlanmasında işverenden belge istenmez; işlem SGK kayıtlarından yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-borclanmasi/",
+  "srct": "Doğum borçlanması: şartlar, %32 prim ve başvuru"
+ },
+ {
+  "q": "Kamu görevlisi kadınlar doğum borçlanmasına nereye başvurur?",
+  "a": "Kamu görevlileri (4/c) dilekçeyle SGK Emeklilik Hizmetleri Genel Müdürlüğü’ne ya da e-Devlet üzerinden başvurur.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-borclanmasi/",
+  "srct": "Doğum borçlanması: şartlar, %32 prim ve başvuru"
+ },
+ {
+  "q": "Doğum sonrası istirahat süresi doğum borçlanmasına dahil mi?",
+  "a": "Doğum sonrası 8 haftalık (çoğul gebelikte 10 hafta) istirahat süresi, borçlanılabilecek 2 yıllık sürenin içindedir. Doğumdan sonra adına prim ödenmiş süreler de 2 yıldan düşülür.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-borclanmasi/",
+  "srct": "Doğum borçlanması: şartlar, %32 prim ve başvuru"
+ },
+ {
+  "q": "Binek otomobil gider sınırları serbest meslek erbabına da uygulanır mı?",
+  "a": "Evet. 2026 binek otomobil kira, amortisman ve ÖTV-KDV sınırları ticari kazanç ve serbest meslek kazancı sahipleri ile kurumlar için uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/binek-otomobil-gider-sinirlari-2026/",
+  "srct": "Şirket aracı 2026: binek otomobil gider ve amortisman sınırları"
+ },
+ {
+  "q": "Yıl sonu kapanışında dönemsellik kontrolü ne demek?",
+  "a": "Gelecek yıla ait peşin ödenmiş giderlerin ve bu yıla ait tahakkuk etmiş giderlerin birbirinden ayrılmasıdır. Böylece her gider ait olduğu yılın kazancında dikkate alınır.",
+  "c": "Genel",
+  "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
+  "srct": "Yıl sonu kapanış kontrol listesi"
+ },
+ {
+  "q": "2008 sonrası Bağ-Kur’lu olanlar 2036’da kaç yaşında emekli olur?",
+  "a": "SGK’ya göre 30 Nisan 2008’den sonra ilk kez sigortalı olanlarda 9000 gün primle, 2036–2037 yıllarında talepte kadınlar 59, erkekler 61 yaşında aylık alabilir. Talep tarihinde prim borcu bulunmamalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-emeklilik-sartlari/",
+  "srct": "Bağ-Kur (4/b) emeklilik şartları: 9000 gün, yaş tablosu ve borç şartı"
  }
 ]
