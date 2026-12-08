@@ -2728,5 +2728,75 @@
   "c": "Genel",
   "src": "/yazilar/hakli-nedenle-fesih/",
   "srct": "Haklı nedenle fesih: işçi ve işveren hangi durumlarda sözleşmeyi bitirebilir?"
+ },
+ {
+  "q": "Evlenen kadın işçi istifa ederse kıdem tazminatı alır mı?",
+  "a": "Evet. Çalışma ve Sosyal Güvenlik Bakanlığı rehberine göre kadın işçinin evlendiği tarihten itibaren bir yıl içinde kendi isteğiyle ayrılması kıdem tazminatı hakkı doğurur; diğer şartların da (en az 1 yıllık kıdem gibi) taşınması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı: kimler alır, nasıl hesaplanır?"
+ },
+ {
+  "q": "Askerlik için işten ayrılan işçi kıdem tazminatı alır mı?",
+  "a": "Evet. Bakanlık rehberine göre muvazzaf askerlik hizmeti nedeniyle işten ayrılma, kıdem tazminatı hakkı doğuran haller arasındadır.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı: kimler alır, nasıl hesaplanır?"
+ },
+ {
+  "q": "İşçi vefat ederse kıdem tazminatı kime ödenir?",
+  "a": "Bakanlık rehberine göre işçinin ölümü hâlinde kıdem tazminatı yasal mirasçılarına ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı: kimler alır, nasıl hesaplanır?"
+ },
+ {
+  "q": "Kıdem tazminatında yıl küsuratı da hesaba katılır mı?",
+  "a": "Evet. Bir yıldan artan süreler (örneğin 3 yıl 5 ay) için de oransal olarak ödeme yapılır; hesaplama işçinin son ücreti üzerinden yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı: kimler alır, nasıl hesaplanır?"
+ },
+ {
+  "q": "Küçük işyerlerine iş sağlığı ve güvenliği desteği var mı?",
+  "a": "SGK’ya göre 10’dan az çalışanı olan tehlikeli ve çok tehlikeli sınıftaki işyerlerine, günlük brüt asgari ücretin tehlikeli sınıfta %1,4’ü, çok tehlikeli sınıfta %1,6’sı oranında destek verilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-tesvikleri-2026-isverenler/",
+  "srct": "SGK teşvikleri 2026: işverenler hangi desteklerden yararlanır?"
+ },
+ {
+  "q": "Genç ve kadın istihdamında prim desteği ne kadar sürer?",
+  "a": "SGK’ya göre 01.03.2011–31.12.2026 arasında işe alınan belirli gruplar için işveren payının tamamı İşsizlik Sigortası Fonu’ndan karşılanır; destek süresi 6 ila 54 ay arasındadır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-tesvikleri-2026-isverenler/",
+  "srct": "SGK teşvikleri 2026: işverenler hangi desteklerden yararlanır?"
+ },
+ {
+  "q": "Yapılandırması devam eden vergi borcu borçlular listesinde açıklanır mı?",
+  "a": "Hayır. 597 Sıra No.lu VUK Genel Tebliği’ne göre 6736, 7020, 7143, 7256, 7326 ve 7440 sayılı Kanunlar kapsamında yapılandırması devam eden alacaklar açıklama dışında tutulur.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borclulari-listesi-2026/",
+  "srct": "Vergi borçluları listesi 2026: 5 milyon TL ve üzeri borçlar açıklanıyor"
+ },
+ {
+  "q": "Tahsil edilemeyen borçlar borçlular listesinden çıkarılır mı?",
+  "a": "Hayır. Tahsil kabiliyeti bulunmayan alacaklar listeden çıkarılmaz; açıklama sütununa “Alacağın tahsil kabiliyeti bulunmamaktadır.” ifadesi yazılır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borclulari-listesi-2026/",
+  "srct": "Vergi borçluları listesi 2026: 5 milyon TL ve üzeri borçlar açıklanıyor"
+ },
+ {
+  "q": "Toptan ödemede isteğe bağlı sigorta primleri de geri verilir mi?",
+  "a": "Evet. SGK’ya göre malullük, yaşlılık ve ölüm sigortası primlerinin yanında varsa borçlanma tutarları ve isteğe bağlı sigorta primleri de yaşlılık toptan ödemesine dahildir.",
+  "c": "Genel",
+  "src": "/yazilar/yaslilik-toptan-odemesi-ve-ihya/",
+  "srct": "Yaşlılık toptan ödemesi: primleri geri almak ve ihya"
+ },
+ {
+  "q": "Onaylanan SGK işyeri bildirgesi düzeltilebilir mi?",
+  "a": "SGK’ya göre gönderilen işyeri bildirgesi Kurum onaylayana kadar düzenlenebilir; onaydan sonra yalnızca görüntülenebilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-isyeri-tescili-ve-isveren-bildirim-sureleri/",
+  "srct": "SGK işyeri tescili ve işverenin bildirim süreleri"
  }
 ]
