@@ -2938,5 +2938,75 @@
   "c": "Genel",
   "src": "/yazilar/isyeri-kirasi-stopaj-ve-beyan/",
   "srct": "İşyeri kirasında stopaj ve beyan sınırı (2026)"
+ },
+ {
+  "q": "Fatura vermeme cezası tekrarlanırsa artar mı?",
+  "a": "Evet. 2026’da asgari ceza ilk tespitte 17.000 TL, ikincide 35.000 TL, üçüncüde 53.000 TL, dördüncüde 70.000 TL, beşincide 87.000 TL; altıncı ve sonraki tespitlerde 170.000 TL’dir.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-vermeme-cezasi-2026/",
+  "srct": "Fatura vermeme ve almama cezası 2026"
+ },
+ {
+  "q": "İş kazası SGK’ya hangi yolla bildirilir?",
+  "a": "e-Sigorta (İş Kazası ve Meslek Hastalığı e-Bildirim) uygulaması üzerinden ya da SGK-032 formuyla sosyal güvenlik il müdürlüğüne veya merkezine doğrudan veya posta yoluyla bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/is-kazasi-bildirimi/",
+  "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
+ },
+ {
+  "q": "İş kazasında sürekli iş göremezlik geliri için ne kadar güç kaybı gerekir?",
+  "a": "SGK’ya göre meslekte kazanma gücü en az %10 azalan sigortalıya sürekli iş göremezlik geliri bağlanır.",
+  "c": "Genel",
+  "src": "/yazilar/is-kazasi-bildirimi/",
+  "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
+ },
+ {
+  "q": "İş kazasında ölen sigortalının yakınlarına hangi ödemeler yapılır?",
+  "a": "SGK’ya göre iş kazası sonucu ölüm hâlinde hak sahiplerine gelir bağlanır; şartları varsa evlenme ve cenaze ödeneği de ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/is-kazasi-bildirimi/",
+  "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
+ },
+ {
+  "q": "Muhasebeci değiştirmek için en uygun zaman ne zamandır?",
+  "a": "Değişiklik her zaman yapılabilir; ancak ay başında ve beyanname dönemlerinden önce yapılan devir daha sorunsuz ilerler.",
+  "c": "Genel",
+  "src": "/yazilar/muhasebeci-degistirmek/",
+  "srct": "Muhasebeci değiştirmek: devir nasıl yapılır?"
+ },
+ {
+  "q": "Hamile işçi doğuma kaç hafta kalana kadar çalışabilir?",
+  "a": "Sağlık durumu uygun olduğu doktor raporuyla belgelenirse işçi isterse doğumdan önceki 3 haftaya kadar çalışabilir; bu durumda çalıştığı süreler doğum sonrası izne eklenir.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Süt izninin saatlerini kim belirler?",
+  "a": "Bakanlığa göre süt izninin hangi saatler arasında ve kaç bölümde kullanılacağını işçi kendisi belirler. Süt izni günlük çalışma süresinden sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Analık raporu çıkan çalışan için işveren SGK’ya ne bildirir?",
+  "a": "Analık raporu sisteme düştüğünde işveren SGK’ya “çalışılmadığına dair bildirim” yapar; izin dönemi puantaj ve bordroda eksik gün olarak kodlanır.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "Kira sözleşmesinde damga vergisini kim öder?",
+  "a": "Hangi tarafın ödeyeceği sözleşmede kararlaştırılabilir; ancak vergi dairesine karşı her iki taraf da müteselsilen sorumlu tutulabileceğinden ödemenin yapıldığından emin olmak gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
+  "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
+ },
+ {
+  "q": "Bordrodaki damga vergisi hangi beyannameyle ödenir?",
+  "a": "Ücret ödemelerinde bordro üzerinden hesaplanan damga vergisi muhtasar ve prim hizmet beyannamesiyle beyan edilir. Asgari ücrete isabet eden kısma ilişkin istisna ayrıca dikkate alınır.",
+  "c": "Genel",
+  "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
+  "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
  }
 ]
