@@ -2588,5 +2588,75 @@
   "c": "Genel",
   "src": "/yazilar/bagkur-emeklilik-sartlari/",
   "srct": "Bağ-Kur (4/b) emeklilik şartları: 9000 gün, yaş tablosu ve borç şartı"
+ },
+ {
+  "q": "İş seyahatinde çalışana ödenen harcırah vergiden istisna mı?",
+  "a": "GİB Ücret Geliri Rehberi’ne göre iş seyahatlerinde gerçek yol giderleri ile yemek ve yatma karşılığı gündelikler istisnadır. Gündelik, devletin verdiği en yüksek gündelik tutarını aşarsa aradaki fark vergilendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/ucret-istisnalari-yemek-yol-kres-2026/",
+  "srct": "Ücretlerde vergi istisnaları 2026: yemek, yol, kreş, harcırah"
+ },
+ {
+  "q": "Bankalar ve sigorta şirketleri hangi oranda kurumlar vergisi öder?",
+  "a": "GİB rehberine göre bankalar, finansal kiralama, faktoring ve finansman şirketleri, sigorta, reasürans ve emeklilik şirketleri gibi finans kurumları %30 oranına tabidir.",
+  "c": "Genel",
+  "src": "/yazilar/kurumlar-vergisi-oranlari-2026/",
+  "srct": "Kurumlar vergisi oranları 2026: %25, %30, indirimler ve 2027’de %12,5"
+ },
+ {
+  "q": "Yap-işlet-devret projelerinde kurumlar vergisi oranı kaç?",
+  "a": "GİB rehberine göre 2025 ve sonrası kazançlar için yap-işlet-devret ve kamu-özel işbirliği projelerinde sözleşme tarafı şirketler %30 oranına tabidir.",
+  "c": "Genel",
+  "src": "/yazilar/kurumlar-vergisi-oranlari-2026/",
+  "srct": "Kurumlar vergisi oranları 2026: %25, %30, indirimler ve 2027’de %12,5"
+ },
+ {
+  "q": "2027’de %12,5 orandan yararlanan şirkete ihracat indirimi de uygulanır mı?",
+  "a": "Hayır. 7582 sayılı Kanunla getirilen düzenlemeye göre üretim faaliyetinden elde edilip %12,5 orandan yararlanan kazançlar için ihracat indirimi ayrıca uygulanmaz.",
+  "c": "Genel",
+  "src": "/yazilar/kurumlar-vergisi-oranlari-2026/",
+  "srct": "Kurumlar vergisi oranları 2026: %25, %30, indirimler ve 2027’de %12,5"
+ },
+ {
+  "q": "İzahat zammı oranı şu an kaç?",
+  "a": "TÜRMOB duyurusuna göre 27 Kasım 2026’dan itibaren izahat zammı aylık %3,2’dir. İzahat zammı kanunen gecikme zammı oranına bağlı olduğundan onunla birlikte değişir.",
+  "c": "Genel",
+  "src": "/yazilar/gecikme-zammi-ve-gecikme-faizi-2026/",
+  "srct": "Gecikme zammı ve gecikme faizi: yeni oran aylık %3,2"
+ },
+ {
+  "q": "Defter ve belgeler kaç yıl saklanmalı?",
+  "a": "GİB broşürüne göre defter ve belgeler, ilgili oldukları yılı izleyen takvim yılından başlayarak 5 yıl saklanır.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesi-acarken-vergi-yukumlulukleri/",
+  "srct": "Şahıs işletmesi açarken vergi yükümlülükleri: ilk adımlar"
+ },
+ {
+  "q": "İşi bırakan esnaf vergi dairesine kaç gün içinde bildirir?",
+  "a": "GİB broşürüne göre işi bırakma ile adres, iş veya işletme değişiklikleri 1 ay içinde vergi dairesine bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesi-acarken-vergi-yukumlulukleri/",
+  "srct": "Şahıs işletmesi açarken vergi yükümlülükleri: ilk adımlar"
+ },
+ {
+  "q": "Yeni yapılan bina vergi dairesine ne kadar sürede bildirilir?",
+  "a": "GİB broşürüne göre yeni inşa edilen binalar 2 ay içinde vergi dairesine bildirilir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesi-acarken-vergi-yukumlulukleri/",
+  "srct": "Şahıs işletmesi açarken vergi yükümlülükleri: ilk adımlar"
+ },
+ {
+  "q": "İşletme hesabı esasında hangi beyannameler verilir?",
+  "a": "Gerçek usulde ticari kazancı olan mükellefler yıllık gelir vergisi, geçici vergi, KDV ve muhtasar ve prim hizmet beyannamelerini elektronik ortamda verir.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-isletmesi-acarken-vergi-yukumlulukleri/",
+  "srct": "Şahıs işletmesi açarken vergi yükümlülükleri: ilk adımlar"
+ },
+ {
+  "q": "Geçmiş yıllara ait kira bu yıl tahsil edilirse hangi yılın geliri sayılır?",
+  "a": "Kira geliri tahsil edildiği yıl itibarıyla vergilendirilir. Önceki yıllara ait olup bu yıl tahsil edilen kiralar da tahsil edildiği yılın geliri sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/kira-geliri-beyannamesi-rehberi/",
+  "srct": "Kira geliri beyannamesi: ev sahipleri yıl sonunda neleri bilmeli?"
  }
 ]
