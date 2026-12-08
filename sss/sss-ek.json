@@ -2947,8 +2947,8 @@
   "srct": "Fatura vermeme ve almama cezası 2026"
  },
  {
-  "q": "İş kazası SGK’ya hangi yolla bildirilir?",
-  "a": "e-Sigorta (İş Kazası ve Meslek Hastalığı e-Bildirim) uygulaması üzerinden ya da SGK-032 formuyla sosyal güvenlik il müdürlüğüne veya merkezine doğrudan veya posta yoluyla bildirilir.",
+  "q": "İş kazası polise veya jandarmaya ne zaman bildirilir?",
+  "a": "SGK’ya göre hizmet akdiyle çalışanlarda işveren kazayı kolluk kuvvetlerine derhal bildirir; SGK’ya bildirim ise kazadan sonraki 3 iş günü içinde yapılır.",
   "c": "Genel",
   "src": "/yazilar/is-kazasi-bildirimi/",
   "srct": "İş kazası bildirimi: 3 iş günü kuralı ve işverenin yükümlülükleri"
