@@ -2448,5 +2448,75 @@
   "c": "Genel",
   "src": "/yazilar/ba-bs-formlari-rehberi/",
   "srct": "Ba-Bs formları kaldırıldı: ne zaman, neden ve şimdi ne yapılmalı?"
+ },
+ {
+  "q": "Maaş bankadan ödenmek zorunda mı?",
+  "a": "Çalışma ve Sosyal Güvenlik Bakanlığı’nın açıklamasına göre belirli sayıda ve üzerinde işçi çalıştıran işverenler, yasal kesintilerden sonra kalan net ücreti bankalar aracılığıyla ödemek zorundadır. Bankadan ödeme, işveren için ispat kolaylığı da sağlar.",
+  "c": "Genel",
+  "src": "/yazilar/ucretin-odenmesi-ve-ucret-kesme-cezasi/",
+  "srct": "Ücretin ödenmesi ve ücret kesme cezası: işverenin bilmesi gerekenler"
+ },
+ {
+  "q": "Geç ödenen maaşa faiz işler mi?",
+  "a": "Evet. Zamanında ödenmeyen ücretler için mevduata uygulanan en yüksek faiz oranı uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/ucretin-odenmesi-ve-ucret-kesme-cezasi/",
+  "srct": "Ücretin ödenmesi ve ücret kesme cezası: işverenin bilmesi gerekenler"
+ },
+ {
+  "q": "İşçiden kesilen ücret kesme cezası nereye yatırılır?",
+  "a": "Kesilen tutar, kesildiği tarihten itibaren 1 ay içinde ilgili hesaba yatırılmalıdır. Kesinti ayrıca nedeniyle birlikte işçiye derhal yazılı olarak bildirilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/ucretin-odenmesi-ve-ucret-kesme-cezasi/",
+  "srct": "Ücretin ödenmesi ve ücret kesme cezası: işverenin bilmesi gerekenler"
+ },
+ {
+  "q": "Maaş yabancı para ile ödenebilir mi?",
+  "a": "İş Kanunu’na göre ücret kural olarak Türk parasıyla ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/ucretin-odenmesi-ve-ucret-kesme-cezasi/",
+  "srct": "Ücretin ödenmesi ve ücret kesme cezası: işverenin bilmesi gerekenler"
+ },
+ {
+  "q": "Yıllık izin süresi sözleşmeyle artırılabilir mi?",
+  "a": "Evet. Kanundaki 14, 20 ve 26 günlük süreler en az sürelerdir; iş sözleşmesi veya toplu iş sözleşmesiyle artırılabilir, ancak bu sürelerin altına inilemez.",
+  "c": "Genel",
+  "src": "/yazilar/yillik-ucretli-izin-rehberi/",
+  "srct": "Yıllık ücretli izin: kaç gün, kimler hak kazanır?"
+ },
+ {
+  "q": "Aynı işverenin farklı işyerlerinde geçen süre yıllık izinde birleştirilir mi?",
+  "a": "Evet. Bakanlığın açıklamasına göre aynı işverene ait farklı işyerlerinde geçen çalışma süreleri birleştirilerek yıllık izin hakkı hesaplanır.",
+  "c": "Genel",
+  "src": "/yazilar/yillik-ucretli-izin-rehberi/",
+  "srct": "Yıllık ücretli izin: kaç gün, kimler hak kazanır?"
+ },
+ {
+  "q": "AFAD yardım kampanyasına yapılan bağış vergiden düşülür mü?",
+  "a": "Evet. GİB Bağış ve Yardımlar Rehberi’ne göre Cumhurbaşkanınca başlatılan yardım kampanyalarına (AFAD koordinasyonundakiler dahil) makbuz karşılığı yapılan ayni ve nakdi bağışların tamamı indirilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
+  "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
+ },
+ {
+  "q": "İşletmeden yapılan ayni bağışta hangi değer esas alınır?",
+  "a": "Ayni bağışta malın kayıtlı değeri esas alınır; amortismana tabi varlıklarda birikmiş amortisman düşülür. Faturanın arka yüzüne kurumun bağış olarak aldığına dair şerh ve yetkili imzası da gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
+  "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
+ },
+ {
+  "q": "Kültür ve turizm projelerine yapılan bağış vergiden düşülür mü?",
+  "a": "Kültür ve Turizm Bakanlığınca desteklenen projelere yapılan harcama ve bağışlar indirilebilir; bunun için Bakanlık yazısının beyannameye eklenmesi gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
+  "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
+ },
+ {
+  "q": "Bağış indirimi hangi beyannamede yapılır?",
+  "a": "Bağış indirimi yıllık gelir vergisi veya kurumlar vergisi beyannamesinin ilgili satırlarında yapılır. İndirim için o yıl beyan edilen gelir veya kurum kazancı bulunmalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/bagis-ve-yardimlarin-vergiden-indirimi/",
+  "srct": "Bağışlar vergiden düşülür mü? Bağış ve yardım indirimi"
  }
 ]
