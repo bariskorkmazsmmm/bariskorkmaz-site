@@ -3204,5 +3204,19 @@
   "c": "Genel",
   "src": "/yazilar/yeniden-degerleme-orani-2026-yuzde-27-83/",
   "srct": "2026 yeniden değerleme oranı %27,83: 599 No.lu Tebliğ"
+ },
+ {
+  "q": "2025’te e-Arşiv fatura zorunluluğu hangi tutardan başlıyordu?",
+  "a": "2025 yılında e-Fatura uygulamasına dahil olmayan alıcılara düzenlenen faturalarda e-Arşiv eşiği 3.000 TL idi. 1 Ocak 2026’dan itibaren bu alıcılara faturalar tutarına bakılmaksızın e-Arşiv olarak düzenlenir.",
+  "c": "Genel",
+  "src": "/yazilar/fatura-duzenleme-siniri-ve-e-arsiv-2026/",
+  "srct": "Fatura düzenleme sınırı ve e-Arşiv fatura zorunluluğu (2026)"
+ },
+ {
+  "q": "e-Fatura’ya geçiş zorunluluğu neye göre belirlenir?",
+  "a": "e-Fatura ve e-Arşiv faturaya geçiş zorunluluğu ciro ve sektör ölçütlerine göre belirlenir ve bu ölçütler zaman zaman değişir. Güncel durum için Gelir İdaresi duyurularının takip edilmesi gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/e-fatura-e-arsiv-farki/",
+  "srct": "e-Fatura ve e-Arşiv fatura arasındaki fark"
  }
 ]
