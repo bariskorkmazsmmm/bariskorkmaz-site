@@ -3288,5 +3288,75 @@
   "c": "Genel",
   "src": "",
   "srct": ""
+ },
+ {
+  "q": "Ücret Garanti Fonu nedir?",
+  "a": "İŞKUR’a göre Ücret Garanti Fonu; konkordato ilanı, aciz vesikası alınması veya iflas gibi nedenlerle işverenin ödeme güçlüğüne düşmesi hâlinde işçilerin ödenmeyen 3 aylık ücret alacaklarını karşılamak için kurulmuştur.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "Ücret Garanti Fonu’ndan kimler yararlanabilir?",
+  "a": "İŞKUR’a göre işverenin ödeme güçlüğüne düşmesinden önceki son bir yıl içinde aynı işyerinde en az bir gün çalışmış işçiler yararlanabilir. Ücret alacağının 5 yıllık zamanaşımına uğramamış olması gerekir.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "Ücret Garanti Fonu en fazla ne kadar öder?",
+  "a": "İŞKUR’a göre 3 ayı geçmemek üzere işverenden olan temel ücret alacakları kadar ödeme yapılır. Ödeme, prime esas günlük kazanç üst sınırını aşamaz.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "Ücret Garanti Fonu başvurusu için hangi belgeler gerekir?",
+  "a": "İŞKUR birimine şahsen başvurulur. Talep dilekçesi, ödeme güçlüğünü gösteren belge (aciz vesikası, iflas kararı ya da konkordato mühlet kararı gibi) ve ücret alacağını aylar itibarıyla gösteren İşçi Alacak Belgesi gerekir.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "Ücret Garanti Fonu ödemesi ne zaman yapılır?",
+  "a": "İŞKUR’a göre belgelerde eksik yoksa ödeme başvuruyu izleyen ayın sonuna kadar, IBAN ya da PTTBank aracılığıyla yapılır.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "İşbaşı eğitim programını hangi işverenler düzenleyebilir?",
+  "a": "İŞKUR’a göre en az beş sigortalı çalışanı olan ve İŞKUR’a kayıtlı işverenler düzenleyebilir. Nitelik gerektirmeyen meslekler için program açılamaz.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "İşbaşı eğitim programına kaç katılımcı alınabilir?",
+  "a": "İŞKUR’a göre aynı ildeki ve aynı vergi numarasındaki sigortalı sayısının %30’una kadar katılımcı talep edilebilir.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "İşbaşı eğitim programı ne kadar sürer?",
+  "a": "İŞKUR’a göre bilişim, imalat ve belirli mesleklerde en fazla 6 ay, diğer sektörlerde en fazla 3 ay, geleceğin mesleklerinde en fazla 9 aydır. Günlük 5-8 saat, haftalık en fazla 45 saat uygulanır.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "İşbaşı eğitim katılımcısının harçlığını kim öder?",
+  "a": "İŞKUR’a göre katılımcıya zaruri gider (cep harçlığı) ödemesini İŞKUR yapar. İşverenin ayrıca yaptığı, aylık brüt asgari ücretin yarısını geçmeyen ödemeler gelir vergisi matrahından indirilebilir.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
+ },
+ {
+  "q": "İşbaşı eğitim programından sonra işveren işçi almak zorunda mı?",
+  "a": "Evet. İŞKUR’a göre işveren katılımcıların en az %60’ını, program süresinin en az iki katı kadar (en az 60 gün) istihdam etmeyi taahhüt eder. 31.12.2026’ya kadar imalat sektöründeki özel sektör işyerlerinde bu oran %50, süre ise program süresinin en az bir buçuk katıdır.",
+  "c": "Genel",
+  "src": "",
+  "srct": ""
  }
 ]
