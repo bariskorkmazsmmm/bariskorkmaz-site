@@ -3358,5 +3358,75 @@
   "c": "Genel",
   "src": "",
   "srct": ""
+ },
+ {
+  "q": "İzaha davet yazısına ne kadar sürede cevap verilmeli?",
+  "a": "Yazının tebliğinden itibaren 30 gün içinde yazılı olarak ya da komisyona sözlü olarak açıklama yapılır. Aynı süre içinde açıklama yerine doğrudan beyanname de verilebilir. Yazı genellikle e-Tebligat ile geldiği için tebligat kutusunu düzenli kontrol etmek gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/izaha-davet-nedir/",
+  "srct": "İzaha davet nedir? 30 gün süre ve %20 ceza"
+ },
+ {
+  "q": "İzaha davette açıklamam yetersiz bulunursa ceza ne olur?",
+  "a": "Sonuç yazısının tebliğinden itibaren 30 gün içinde beyanname verilir ve vergi izah zammıyla birlikte ödenirse vergi ziyaı cezası %20 oranında kesilir. Beyanname verilip vergi ödenmezse ceza %50 olarak yeniden hesaplanır ve izah zammı gecikme faizine dönüşür.",
+  "c": "Genel",
+  "src": "/yazilar/izaha-davet-nedir/",
+  "srct": "İzaha davet nedir? 30 gün süre ve %20 ceza"
+ },
+ {
+  "q": "İzaha davet konusu için pişmanlıkla beyan verilebilir mi?",
+  "a": "Hayır. İzaha davet yazısındaki tespitle sınırlı olarak pişmanlık hükümlerinden yararlanılamaz. Bu konuda izaha davet süreci ve süreleri izlenir.",
+  "c": "Genel",
+  "src": "/yazilar/izaha-davet-nedir/",
+  "srct": "İzaha davet nedir? 30 gün süre ve %20 ceza"
+ },
+ {
+  "q": "İzaha davet vergi incelemesi anlamına mı gelir?",
+  "a": "Hayır. İzaha davet (VUK 370), vergi idaresinin bir ön tespiti hakkında mükelleften açıklama istemesidir; inceleme değildir. Ancak izah yapılmaz ya da yetersiz kalır ve beyanname verilmezse konu vergi incelemesine veya takdir komisyonuna sevk edilebilir.",
+  "c": "Genel",
+  "src": "/yazilar/izaha-davet-nedir/",
+  "srct": "İzaha davet nedir? 30 gün süre ve %20 ceza"
+ },
+ {
+  "q": "Değersiz alacak nedir, nasıl gider yazılır?",
+  "a": "VUK 322’ye göre değersiz alacak, tahsiline artık imkân kalmadığı belgelenen alacaktır. Bu alacak, değersiz hâle geldiği tarihte kayıtlı değeriyle zarar yazılır. Tahsili yalnızca şüpheli olan alacaklar için ise şüpheli alacak karşılığı ayrılır.",
+  "c": "Genel",
+  "src": "/yazilar/supheli-alacak-karsiligi/",
+  "srct": "Şüpheli alacak karşılığı nasıl ayrılır? VUK 323 şartları"
+ },
+ {
+  "q": "Arsa ve arazi için amortisman ayrılır mı?",
+  "a": "Hayır. Boş arazi ve arsalar zamanla değer kaybetmediği için amortismana tabi değildir. Amortisman, işletmede bir yıldan fazla kullanılan ve yıpranan bina, araç, makine, demirbaş gibi varlıklar için ayrılır.",
+  "c": "Genel",
+  "src": "/yazilar/amortisman-nedir-amortisman-oranlari/",
+  "srct": "Amortisman nedir? Amortisman oranları ve faydalı ömür tablosu"
+ },
+ {
+  "q": "Yoklamaya gelen görevliden kimlik ve yetki belgesi istenebilir mi?",
+  "a": "Evet. Yoklama yapmaya VUK 128. maddede sayılan görevliler yetkilidir ve mükellef görevliden kimlik ve yetki belgesini göstermesini isteyebilir. Görevli tespitlerini yoklama fişine yazar ve fiş mükellefe veya temsilcisine imzalatılır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-dairesi-yoklamasi/",
+  "srct": "Vergi dairesi yoklaması: ne zaman gelir, nelere bakılır?"
+ },
+ {
+  "q": "Vergi incelemesinde defter ve belgeleri teslim için ne kadar süre verilir?",
+  "a": "Defter ve belgeler yazıyla istenir ve ibraz için en az 15 gün süre verilir. Belgeler imzalı bir tutanakla teslim edilir. Defter ve belgelerin ibraz edilmemesi re’sen takdir ve ceza gibi ağır sonuçlar doğurabilir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-incelemesi-sureci/",
+  "srct": "Vergi incelemesi süreci: nasıl başlar, ne kadar sürer?"
+ },
+ {
+  "q": "Vergi incelemesi tutanağını imzalamak zorunda mıyım?",
+  "a": "Hayır, mükellef tutanağı imzalamaya zorlanamaz. Tutanak taslağını kesinleşmeden en az 2 gün önce isteyebilir ve itirazlarını tutanağa yazdırabilirsiniz.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-incelemesi-sureci/",
+  "srct": "Vergi incelemesi süreci: nasıl başlar, ne kadar sürer?"
+ },
+ {
+  "q": "Vergi incelemesine başlanacağı önceden bildirilir mi?",
+  "a": "Hayır, incelemeye başlanacağının önceden bildirilmesi zorunlu değildir. İnceleme, tarh zamanaşımı dolmamış bütün dönemler için yapılabilir; bu yüzden defter ve belgelerin düzenli saklanması önemlidir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-incelemesi-sureci/",
+  "srct": "Vergi incelemesi süreci: nasıl başlar, ne kadar sürer?"
  }
 ]
