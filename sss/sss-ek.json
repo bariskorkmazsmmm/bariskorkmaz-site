@@ -3148,5 +3148,61 @@
   "c": "Genel",
   "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
   "srct": "Yıl sonu kapanış kontrol listesi"
+ },
+ {
+  "q": "Zarar eden şahıs işletmesi yıllık beyanname vermek zorunda mı?",
+  "a": "Evet. GİB Ticari Kazanç Rehberi’ne göre gerçek usulde vergilendirilen ticari kazanç sahipleri, kazanç olmasa bile yıllık gelir vergisi beyannamesi vermek zorundadır.",
+  "c": "Genel",
+  "src": "/yazilar/ticari-kazancta-indirimler-ve-zarar-mahsubu/",
+  "srct": "Ticari kazançta indirimler ve zarar mahsubu: vergiyi azaltan yollar"
+ },
+ {
+  "q": "2026 yılı ticari kazancı ne zaman beyan edilecek?",
+  "a": "2026 kazançları 2027 yılının mart ayında yıllık gelir vergisi beyannamesiyle beyan edilecektir. Vergi, mart ve temmuz aylarında iki eşit taksitte ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/ticari-kazancta-indirimler-ve-zarar-mahsubu/",
+  "srct": "Ticari kazançta indirimler ve zarar mahsubu: vergiyi azaltan yollar"
+ },
+ {
+  "q": "Eğitim ve sağlık harcaması belgeleri kimin adına olmalı?",
+  "a": "Belgelerin mükellefin kendisi, eşi veya küçük çocukları adına düzenlenmiş olması gerekir. İndirim, beyan edilen gelirin %10’unu aşmamak şartıyla yapılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/ticari-kazancta-indirimler-ve-zarar-mahsubu/",
+  "srct": "Ticari kazançta indirimler ve zarar mahsubu: vergiyi azaltan yollar"
+ },
+ {
+  "q": "Yıl içinde ödenen geçici vergiler ne olur?",
+  "a": "Üçer aylık dönemlerde ödenen geçici vergiler, yıllık beyannamede hesaplanan gelir vergisinden mahsup edilir.",
+  "c": "Genel",
+  "src": "/yazilar/ticari-kazancta-indirimler-ve-zarar-mahsubu/",
+  "srct": "Ticari kazançta indirimler ve zarar mahsubu: vergiyi azaltan yollar"
+ },
+ {
+  "q": "Vergi uyuşmazlığı nedir?",
+  "a": "Vergi idaresinin vergi tarh etmesi veya ceza kesmesi ile mükellefin bu işlemin hukuka uygun olmadığını düşünmesi arasındaki anlaşmazlıktır. Genellikle bir vergi incelemesi raporu ve ardından gelen ihbarnameyle başlar.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-uyusmazliklarinda-cozum-yollari/",
+  "srct": "Vergi uyuşmazlıklarında çözüm yolları: uzlaşma, indirim, dava"
+ },
+ {
+  "q": "Uzlaşmada sadece bir kısım üzerinde anlaşılabilir mi?",
+  "a": "Hayır. GİB broşürüne göre kısmi uzlaşma yapılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-uyusmazliklarinda-cozum-yollari/",
+  "srct": "Vergi uyuşmazlıklarında çözüm yolları: uzlaşma, indirim, dava"
+ },
+ {
+  "q": "Uzlaşma sağlanamazsa dava açma süresi nasıl hesaplanır?",
+  "a": "Genel hükümlere göre dava açılır; dava süresi kısa kalırsa süre uzlaşma tutanağının tebliğinden itibaren 15 güne uzar. Aynı vergi ve cezalar için yeniden uzlaşma talep edilemez.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-uyusmazliklarinda-cozum-yollari/",
+  "srct": "Vergi uyuşmazlıklarında çözüm yolları: uzlaşma, indirim, dava"
+ },
+ {
+  "q": "2027 maktu tutarlarını yeniden değerleme oranıyla kendim hesaplayabilir miyim?",
+  "a": "Hesap fikir verir ama 2027 tutarları ayrı tebliğlerle ilan edilir. İlan edilmeden önce kendi hesaplamanızla bulduğunuz tutarı uygulamayın.",
+  "c": "Genel",
+  "src": "/yazilar/yeniden-degerleme-orani-2026-yuzde-27-83/",
+  "srct": "2026 yeniden değerleme oranı %27,83: 599 No.lu Tebliğ"
  }
 ]
