@@ -3078,5 +3078,75 @@
   "c": "Genel",
   "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
   "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
+ },
+ {
+  "q": "Mobil uygulama geliştiriciler vergi istisnasından yararlanabilir mi?",
+  "a": "Evet. GİB Ticari Kazanç Rehberi’ne göre akıllı telefon, tablet gibi cihazlar için uygulama geliştirenler GVK 20/B istisnasından yararlanabilir. Bunun için Türkiye’de bu faaliyete özel banka hesabı açılması ve hasılatın tamamının bu hesaptan tahsil edilmesi gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/sosyal-icerik-ureticisi-vergi-istisnasi/",
+  "srct": "Sosyal içerik üreticileri ve uygulama geliştiriciler için vergi istisnası"
+ },
+ {
+  "q": "Değer artışı kazancının vergisi kaç taksitte ödenir?",
+  "a": "Vergiye tabi değer artışı kazancı izleyen yılın mart ayında yıllık beyannameyle beyan edilir ve vergi mart ve temmuz aylarında iki taksitte ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
+  "srct": "Limited şirket payı ve hisse senedi satışında vergi"
+ },
+ {
+  "q": "Değer artışı kazancında maliyet enflasyona göre güncellenir mi?",
+  "a": "Şartları varsa evet. Satış bedelinden düşülecek maliyet bedeli Yİ-ÜFE ile endekslenebilir; ardından giderler de düşülerek kazanç bulunur.",
+  "c": "Genel",
+  "src": "/yazilar/sirket-payi-ve-hisse-satisi-vergisi/",
+  "srct": "Limited şirket payı ve hisse senedi satışında vergi"
+ },
+ {
+  "q": "KDV Türkiye’de ne zamandan beri uygulanıyor?",
+  "a": "3065 sayılı Katma Değer Vergisi Kanunu 25 Ekim 1984’te kabul edildi, 2 Kasım 1984 tarihli Resmî Gazete’de yayımlandı ve 1 Ocak 1985’ten itibaren uygulanmaya başladı.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-beyannamesi-ve-kdv-oranlari/",
+  "srct": "KDV beyannamesi ve KDV oranları: tarihçe, amaç ve güncel kurallar"
+ },
+ {
+  "q": "KDV’de indirim sistemi nasıl işler?",
+  "a": "İşletme satışları üzerinden hesapladığı KDV’den alışlarında ödediği KDV’yi düşer ve yalnızca farkı öder. Böylece vergi, her aşamada yalnızca o aşamada eklenen değer üzerinden alınmış olur.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-beyannamesi-ve-kdv-oranlari/",
+  "srct": "KDV beyannamesi ve KDV oranları: tarihçe, amaç ve güncel kurallar"
+ },
+ {
+  "q": "KDV neden getirildi?",
+  "a": "KDV’den önce mal ve hizmetler üzerindeki vergiler dağınıktı ve her el değiştirmede vergi üzerine vergi binebiliyordu. KDV bunu önlemek ve alıcıyı belge almaya yönelterek kayıt dışılıkla mücadeleye katkı sağlamak amacıyla getirildi.",
+  "c": "Genel",
+  "src": "/yazilar/kdv-beyannamesi-ve-kdv-oranlari/",
+  "srct": "KDV beyannamesi ve KDV oranları: tarihçe, amaç ve güncel kurallar"
+ },
+ {
+  "q": "Yıl sonunda kasa ve banka hesapları neden kontrol edilir?",
+  "a": "Kasa bakiyesinin gerçek durumla, banka bakiyelerinin de hesap dökümleriyle uyumlu olduğundan emin olmak için kontrol edilir. Uyumsuzluklar yıl kapanmadan düzeltilirse mali tablolar doğru hazırlanır.",
+  "c": "Genel",
+  "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
+  "srct": "Yıl sonu kapanış kontrol listesi"
+ },
+ {
+  "q": "Cari hesap mutabakatı nedir?",
+  "a": "Müşteri ve tedarikçilerle alacak-borç bakiyelerinin karşılıklı olarak doğrulanmasıdır. Yıl sonu kapanışından önce yapılması, kayıtlardaki farkların zamanında fark edilmesini sağlar.",
+  "c": "Genel",
+  "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
+  "srct": "Yıl sonu kapanış kontrol listesi"
+ },
+ {
+  "q": "Yıl sonunda stok sayımı yapmak gerekir mi?",
+  "a": "Evet. Yıl sonundaki mal mevcudu sayılarak kayıtlarla karşılaştırılır; bu envanter çalışması dönem sonu kârının doğru hesaplanması için gereklidir.",
+  "c": "Genel",
+  "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
+  "srct": "Yıl sonu kapanış kontrol listesi"
+ },
+ {
+  "q": "Yıl sonunda hangi değerlemeler gözden geçirilir?",
+  "a": "Dövizli hesaplar, şüpheli alacaklar ve vadeli senetler için gerekli değerlemeler yıl sonunda gözden geçirilir. Yapılacak işlemler işletmenin defter türüne göre farklılık gösterebilir.",
+  "c": "Genel",
+  "src": "/yazilar/yil-sonu-kapanis-kontrol-listesi/",
+  "srct": "Yıl sonu kapanış kontrol listesi"
  }
 ]
