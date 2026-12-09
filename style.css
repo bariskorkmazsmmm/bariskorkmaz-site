@@ -603,3 +603,7 @@ footer.h-footer{background:#081426}
 .f-marka strong{font-family:var(--sans);font-weight:700}
 body .bkc-btn{background:var(--blue);box-shadow:0 12px 30px -10px rgba(29,95,209,.7)}
 @media (max-width:560px){.h-hero{padding:72px 0 64px!important}.home section{padding:72px 0}.h-hizmetler a{padding:26px 22px}}
+/* görüşme kartı kaldırıldı (9 Ara 18:47): giriş tek sütun */
+.h-hero-grid{grid-template-columns:1fr!important}
+.h-hero-text{max-width:860px}
+.h-hero h1{max-width:18ch}
