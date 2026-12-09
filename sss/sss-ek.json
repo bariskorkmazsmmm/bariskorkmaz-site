@@ -3008,5 +3008,75 @@
   "c": "Genel",
   "src": "/yazilar/damga-vergisi-2026-oranlar-kira-sozlesmesi/",
   "srct": "Damga vergisi 2026: oranlar ve kira sözleşmesi damga vergisi"
+ },
+ {
+  "q": "ÖTV borcu yeni vergi taksitlendirmesine dahil mi?",
+  "a": "Hayır. Seri: B Sıra No: 21 Tahsilat Genel Tebliği’ne göre ÖTV, banka ve sigorta muameleleri vergisi ile bunlara bağlı ceza, faiz ve zamlar kapsam dışındadır.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Birden fazla vergi dairesine borcu olan taksit başvurusunu nasıl yapar?",
+  "a": "Her vergi dairesine ayrı başvuru yapılır ve o dairedeki kapsama giren borçların tamamı için talepte bulunulur. Başvuru gib.gov.tr, Dijital Vergi Dairesi, e-Devlet veya yazılı dilekçeyle yapılabilir.",
+  "c": "Genel",
+  "src": "/yazilar/vergi-borcu-taksitlendirme-seri-b-21/",
+  "srct": "Vergi borcuna %18 faizle 72 aya kadar taksit: Seri B Sıra No 21"
+ },
+ {
+  "q": "Şirketin vergi borcunda mal bildirimini kim yapar?",
+  "a": "GİB broşürüne göre şirketlerde ödeme emrine karşı mal bildirimi yükümlülüğü kanuni temsilciye aittir.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "Gerçeğe aykırı mal bildirimi yapmanın yaptırımı var mı?",
+  "a": "Evet. GİB broşürüne göre gerçeğe aykırı mal bildirimi ve malların gizlenmesi için hapis cezaları öngörülmüştür.",
+  "c": "Genel",
+  "src": "/yazilar/odeme-emri-gelince-ne-yapilir/",
+  "srct": "Vergi dairesinden ödeme emri geldi: 15 gün içinde ne yapılmalı?"
+ },
+ {
+  "q": "İŞKUR’un önerdiği işi reddedersem işsizlik ödeneğim kesilir mi?",
+  "a": "İŞKUR’a göre mesleğine uygun ve yaşanılan yerdeki bir işi haklı neden olmadan reddetmek ödeneği kalıcı olarak keser.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İşsizlik ödeneği alırken kayıt dışı çalışırsam ne olur?",
+  "a": "İŞKUR’a göre ödenek alırken kayıt dışı çalışırken tespit edilmek ödeneğin kalıcı olarak kesilmesine yol açar.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İşsizlik ödeneği alırken yurt dışına çıkarsam İŞKUR’a bildirmem gerekir mi?",
+  "a": "Evet. Adres değişikliği, askerlik ve yurt dışına çıkış gibi durumlar 15 gün içinde İŞKUR’a bildirilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/issizlik-odenegi-sartlari-2026/",
+  "srct": "İşsizlik ödeneği 2026: şartlar, süre ve tutar"
+ },
+ {
+  "q": "İSG tekrar eğitimi kaç saat olmalı?",
+  "a": "Yeni yönetmeliğe göre tekrar eğitimleri tehlike sınıfından bağımsız olarak en az 8 ders saatidir.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "İSG eğitiminin masrafı çalışandan kesilebilir mi?",
+  "a": "Hayır. Yönetmeliğe göre eğitimin maliyeti çalışana yansıtılamaz; eğitimde geçen süre de çalışma süresinden sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/isg-egitimleri-yeni-yonetmelik-2026/",
+  "srct": "İSG eğitimlerinde yeni dönem: 2026 yönetmeliği ne getirdi?"
+ },
+ {
+  "q": "Bir defalık ticari işte kazanç nasıl hesaplanır?",
+  "a": "GİB rehberine göre arızi ticari muamelede satış bedelinden maliyet ve satış giderleri düşülerek kazanç bulunur. 2026’da arızi kazançların yıllık toplamına 350.000 TL’ye kadar istisna uygulanır; aşan kısım beyan edilir.",
+  "c": "Genel",
+  "src": "/yazilar/arizi-kazanc-istisnasi-2026/",
+  "srct": "Arızi kazanç: tek seferlik işler, hava parası ve 350.000 TL istisna"
  }
 ]
