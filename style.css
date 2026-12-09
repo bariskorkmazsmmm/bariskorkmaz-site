@@ -272,3 +272,28 @@ footer a:hover{color:#fff}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{header,.mbar,footer,section.alt,.cta,.cta-box{display:none!important}body{background:#fff;padding:0}.page .body{max-width:none}}
 @media (max-width:1180px){.hero::before{left:14px}.hero::after{left:14px}.hero .wrap{padding-left:max(var(--gut),40px)}}
+
+/* Blog: sol konu sütunu */
+.blog-grid{display:grid;gap:40px}
+.blog-main{min-width:0}
+.blog-side{order:2;font-size:.94rem}
+.side-all{display:flex;justify-content:space-between;align-items:center;margin:0;padding:12px 0;border-bottom:1px solid var(--ink)}
+.side-all a{font:500 1.15rem/1.2 var(--serif);color:var(--ink);text-decoration:none}
+.side-all a[aria-current]{color:var(--blue-ink)}
+.blog-side small{color:var(--muted);font:500 .8rem/1 var(--sans);font-variant-numeric:tabular-nums}
+.blog-side details{border-bottom:1px solid var(--line)}
+.blog-side details:first-of-type{border-top:0}
+.blog-side summary{min-height:44px;padding:11px 2px;font:600 .95rem/1.3 var(--sans);color:var(--ink);align-items:center}
+.blog-side summary small{margin-left:auto}
+.blog-side summary::after{width:20px;height:20px;margin:0;border:0;background:linear-gradient(var(--muted),var(--muted)) center/9px 1.5px no-repeat,linear-gradient(var(--muted),var(--muted)) center/1.5px 9px no-repeat}
+.blog-side details[open] summary::after{background:linear-gradient(var(--blue),var(--blue)) center/9px 1.5px no-repeat}
+.blog-side ul{list-style:none;margin:0 0 12px;padding:0 0 0 12px;border-left:1px solid var(--line)}
+.blog-side li a{display:block;padding:6px 8px;border-radius:6px;color:var(--ink-2);text-decoration:none;line-height:1.35}
+.blog-side li a:hover{background:var(--blue-soft);color:var(--ink)}
+.blog-side li a[aria-current]{background:var(--ink);color:#fff}
+.blog-side li.side-konu a{color:var(--blue);font-weight:600}
+@media (min-width:1000px){
+  .blog-grid{grid-template-columns:290px minmax(0,1fr);gap:56px;align-items:start}
+  .blog-side{order:0;position:sticky;top:96px;max-height:calc(100vh - 116px);overflow:auto;margin-top:32px;padding-right:8px;scrollbar-width:thin}
+  .blog-main .konu-nav{display:none}
+}
