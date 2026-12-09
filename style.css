@@ -297,3 +297,31 @@ footer a:hover{color:#fff}
   .blog-side{order:0;position:sticky;top:96px;max-height:calc(100vh - 116px);overflow:auto;margin-top:32px;padding-right:8px;scrollbar-width:thin}
   .blog-main .konu-nav{display:none}
 }
+
+/* Blog arama */
+.blog-search{position:relative;margin-top:28px}
+.blog-search label{display:block;margin:0 0 8px;font:500 1.15rem/1.2 var(--serif);color:var(--ink)}
+.bs-box{position:relative}
+.bs-box svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.blog-search input{width:100%;min-height:50px;padding:0 14px 0 42px;border:1px solid var(--rule);border-radius:var(--r-btn);background:var(--surface);
+  font:400 1rem/1.3 var(--sans);color:var(--ink);-webkit-appearance:none;appearance:none}
+.blog-search input::placeholder{color:#8392a8}
+.blog-search input:focus{outline:2px solid var(--blue);outline-offset:0;border-color:var(--blue)}
+.bs-durum{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
+.bs-sonuc{list-style:none;margin:8px 0 0;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);
+  box-shadow:0 18px 40px -24px rgba(14,38,71,.35)}
+.bs-sonuc[hidden]{display:none}
+.bs-sonuc a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.bs-sonuc a:hover,.bs-sonuc a:focus{background:var(--blue-soft);outline:none}
+.bs-sonuc a:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.bs-sonuc strong{display:block;font:500 1rem/1.3 var(--serif);color:var(--ink)}
+.bs-sonuc span{display:block;margin-top:2px;font-size:.82rem;color:var(--muted)}
+.bs-yok{padding:10px 12px;color:var(--ink-2);font-size:.93rem}
+.blog-search{order:-1}
+@media (min-width:1000px){
+  .blog-grid{grid-template-areas:"ara ana" "yan ana";grid-template-rows:auto 1fr}
+  .blog-search{grid-area:ara;margin-top:32px}
+  .blog-side{grid-area:yan;margin-top:8px;top:96px;max-height:calc(100vh - 116px)}
+  .blog-main{grid-area:ana}
+  .bs-sonuc{position:absolute;left:0;right:-40px;z-index:25;max-height:60vh;overflow:auto}
+}
