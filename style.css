@@ -468,3 +468,20 @@ body .bkc-btn{background:var(--ink);box-shadow:0 14px 34px -12px rgba(14,38,71,.
 @media (max-width:560px){.h-defter{padding:20px 18px 14px 48px}.h-defter dl div{grid-template-columns:1fr;gap:2px;padding:12px 0}}
 body .bkc-btn{box-shadow:0 0 0 2px rgba(255,255,255,.85),0 14px 34px -12px rgba(14,38,71,.6)}
 @media (max-width:560px){.h-kim{line-height:1.5;margin-bottom:24px}}
+
+/* SSS: sol konu listesi */
+.side-links{list-style:none;margin:0;padding:0}
+.side-links li{border-bottom:1px solid var(--line)}
+.side-links a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:8px 8px;border-radius:6px;color:var(--ink);text-decoration:none;font-weight:500}
+.side-links a:hover{background:var(--blue-soft)}
+.side-links a[aria-current]{background:var(--ink);color:#fff}
+.side-links a[aria-current] small{color:#c9d4e6}
+.sss-cat .konu-head{margin-bottom:6px}
+.sss-tum{margin:14px 0 0}
+.sss-tum a{font-weight:600}
+details:target summary{color:var(--blue-ink)}
+@media (min-width:1000px){.blog-grid{grid-template-rows:min-content 1fr}}
+.blog-side ul.side-links{padding:0;margin:0;border-left:0}
+.blog-side .side-links a{display:flex;justify-content:space-between;align-items:center;padding:10px 8px;border-radius:6px;color:var(--ink);font-weight:500}
+.blog-side .side-links a[aria-current]{background:var(--ink);color:#fff}
+@media (min-width:1000px){.blog-grid{row-gap:0}.blog-side{margin-top:28px}}
