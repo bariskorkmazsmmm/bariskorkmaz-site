@@ -671,3 +671,30 @@ footer .f-linkler a,footer .f-iletisim a{min-height:32px;display:inline-flex;ali
 .crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:560px){.crumb{white-space:normal}}
 @media (max-width:999px){.blog-grid{gap:20px}.blog-main .crumb{margin-top:8px}.blog-search{margin-top:20px}}
+
+/* Aşama 7 — randevu ve 404 (v4) */
+.randevu h1{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+.rv-grid{display:grid;gap:28px;margin-top:8px}
+@media (min-width:960px){.rv-grid{grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:start}}
+.randevu .bk-form{max-width:none;margin:0;padding:32px;border-radius:22px;border-color:var(--line);box-shadow:0 1px 2px rgba(11,27,51,.05),0 24px 48px -24px rgba(11,27,51,.2)}
+.randevu .bk-form label{font-weight:600;font-size:.92rem;color:var(--ink)}
+.randevu .bk-form input,.randevu .bk-form select,.randevu .bk-form textarea{border-radius:12px;border-color:#dfe5ee;background:#f9fafc;min-height:50px;transition:border-color .15s,background-color .15s}
+.randevu .bk-form input:focus,.randevu .bk-form select:focus,.randevu .bk-form textarea:focus{background:#fff;border-color:var(--blue);outline:3px solid rgba(29,95,209,.15);outline-offset:0}
+.randevu .bk-form .btn{justify-self:stretch;min-height:54px;font-size:1.02rem}
+@media (min-width:560px){.randevu .bk-form .btn{justify-self:start;padding:0 32px}}
+.rv-yan{display:grid;gap:18px;padding:28px;border-radius:22px;background:#f7f9fc;border:1px solid var(--line)}
+@media (min-width:960px){.rv-yan{position:sticky;top:100px}}
+.rv-yan-t{margin:0;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:-.02em}
+.rv-adim{list-style:none;margin:0;padding:0;counter-reset:rv;display:grid;gap:14px}
+.rv-adim li{counter-increment:rv;position:relative;padding-left:46px;min-height:34px}
+.rv-adim li::before{content:counter(rv);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--blue);font-weight:800;font-size:.9rem;box-shadow:inset 0 0 0 1px #dce6f8}
+.rv-adim strong{display:block;color:var(--ink);font-size:.98rem}
+.rv-adim span{color:var(--muted);font-size:.9rem;line-height:1.5}
+.rv-iletisim p{margin:10px 0 0;color:var(--muted);font-size:.88rem;line-height:1.55}
+.e404{max-width:640px;margin:56px auto 0;padding:48px 32px;text-align:center;border-radius:28px;background:radial-gradient(520px 260px at 50% 0%,rgba(29,95,209,.10),transparent 70%),#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.e404-kod{margin:0 0 6px;font-size:clamp(4.5rem,14vw,7rem);font-weight:800;line-height:1;letter-spacing:-.06em;color:var(--blue);opacity:.9}
+.e404 h1{max-width:none;margin:0 0 10px}
+.e404 .intro{margin:0 auto 26px}
+.e404 .cta{justify-content:center}
+@media (max-width:560px){.e404{padding:36px 20px;margin-top:28px}.e404 .cta .btn{flex:1 1 100%}}
+.rv-adim span{display:block;margin-top:2px}.rv-adim li{line-height:1.4}
