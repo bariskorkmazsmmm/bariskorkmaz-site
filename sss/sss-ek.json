@@ -3498,5 +3498,75 @@
   "c": "Genel",
   "src": "/yazilar/bilanco-nasil-okunur/",
   "srct": "Bilanço nasıl okunur? İşletme sahipleri için sade rehber"
+ },
+ {
+  "q": "Emeklilik başvurumun durumunu nereden takip edebilirim?",
+  "a": "Başvurunuzu ve tahsis talep belgenizi e-Devlet’teki “Gelir, Aylık, Ödenek Talep Belgesinin Verilmesi” hizmetinden takip edebilirsiniz.",
+  "c": "Genel",
+  "src": "/yazilar/emeklilik-basvurusu-nasil-yapilir/",
+  "srct": "Emeklilik başvurusu nasıl yapılır? e-Devlet ve SGK adımları"
+ },
+ {
+  "q": "Emeklilikte yaş şartı hangi tarihe göre değerlendirilir?",
+  "a": "Yaş şartı, emeklilik için yazılı talepte bulunduğunuz tarihe (tahsis talep tarihi) göre değerlendirilir. Bu nedenle şartları sağladığınız tarihten sonra başvurmanız gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/emeklilik-basvurusu-nasil-yapilir/",
+  "srct": "Emeklilik başvurusu nasıl yapılır? e-Devlet ve SGK adımları"
+ },
+ {
+  "q": "Gider pusulası kaç nüsha düzenlenir?",
+  "a": "En az iki nüsha düzenlenir: bir nüshası işi yapana veya malı satana verilir, diğeri düzenleyen işletmede kalır.",
+  "c": "Genel",
+  "src": "/yazilar/gider-pusulasi-nedir/",
+  "srct": "Gider pusulası nedir, ne zaman ve nasıl düzenlenir?"
+ },
+ {
+  "q": "Gider pusulasında bilgi eksik olursa ne olur?",
+  "a": "İşin veya malın cinsi, tutarı, tarafların ad ve adresleri ve imza gibi zorunlu bilgileri eksik olan gider pusulası hiç düzenlenmemiş sayılabilir; bu da gider kaydını ve ceza riskini etkiler.",
+  "c": "Genel",
+  "src": "/yazilar/gider-pusulasi-nedir/",
+  "srct": "Gider pusulası nedir, ne zaman ve nasıl düzenlenir?"
+ },
+ {
+  "q": "İhbar süresinde günde kaç saat iş arama izni verilir?",
+  "a": "İşveren, bildirim süresi içinde işçiye yeni iş araması için çalışma saatleri içinde ve ücret kesmeden izin vermek zorundadır; bu izin günde iki saatten az olamaz (İş Kanunu md. 27).",
+  "c": "Genel",
+  "src": "/yazilar/isten-cikarilan-iscinin-haklari/",
+  "srct": "İşten çıkarılan işçinin hakları: tazminat, ihbar ve işe iade"
+ },
+ {
+  "q": "İşten çıkarılan işçi işsizlik maaşı alabilir mi?",
+  "a": "Kendi isteği ve kusuru dışında işten çıkarılan ve gerekli prim gün şartlarını sağlayan işçi işsizlik ödeneği alabilir. Ahlak ve iyi niyet kurallarına aykırı davranış nedeniyle çıkarılanlar ise ödenek alamaz.",
+  "c": "Genel",
+  "src": "/yazilar/isten-cikarilan-iscinin-haklari/",
+  "srct": "İşten çıkarılan işçinin hakları: tazminat, ihbar ve işe iade"
+ },
+ {
+  "q": "Limited şirket ortağı Bağ-Kur’lu olur mu?",
+  "a": "Evet. Limited şirket ortakları, şahıs işletmesi sahipleri gibi 4/b kapsamında (Bağ-Kur) sigortalı sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/sahis-sirketi-mi-limited-sirket-mi/",
+  "srct": "Şahıs şirketi mi limited şirket mi? Vergi, sorumluluk ve maliyet karşılaştırması"
+ },
+ {
+  "q": "Brüt kâr oranı nasıl hesaplanır?",
+  "a": "Brüt satış kârı net satışlara bölünüp 100 ile çarpılır. Örneğin 2.000.000 TL net satış ve 700.000 TL brüt kârda oran %35’tir (örnek rakamlar).",
+  "c": "Genel",
+  "src": "/yazilar/gelir-tablosu-nasil-okunur/",
+  "srct": "Gelir tablosu nasıl okunur: brüt kâr, faaliyet kârı, net kâr"
+ },
+ {
+  "q": "Gelir tablosunda hangi hesaplar yer alır?",
+  "a": "Tek Düzen Hesap Planı’nda gelir tablosu hesapları 6 ile başlayan hesaplardır: satışlar, satış indirimleri, satışların maliyeti, faaliyet giderleri, diğer gelir ve giderler, finansman giderleri ve dönem kârı.",
+  "c": "Genel",
+  "src": "/yazilar/gelir-tablosu-nasil-okunur/",
+  "srct": "Gelir tablosu nasıl okunur: brüt kâr, faaliyet kârı, net kâr"
+ },
+ {
+  "q": "Nakit akışı hangi bölümlerden oluşur?",
+  "a": "Üç bölümden oluşur: işletme faaliyetleri (tahsilat ve günlük ödemeler), yatırım faaliyetleri (makine, araç, demirbaş alım-satımı) ve finansman faaliyetleri (kredi, ortak parası, kâr dağıtımı).",
+  "c": "Genel",
+  "src": "/yazilar/nakit-akisi-nasil-takip-edilir/",
+  "srct": "Nakit akışı nasıl takip edilir? Küçük işletmeler için yöntem"
  }
 ]
