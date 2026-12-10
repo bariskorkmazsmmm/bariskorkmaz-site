@@ -3708,5 +3708,75 @@
   "c": "Genel",
   "src": "/yazilar/mazeret-izinleri-evlilik-olum-babalik/",
   "srct": "Mazeret izinleri: evlilik, ölüm ve babalık izni kaç gün?"
+ },
+ {
+  "q": "Personel maaşlarında 30.000 TL banka sınırı brüt mü, net mi hesaplanır?",
+  "a": "Sınır, kanuni kesintiler düşüldükten sonra ilgili ayda personele ödenen net tutara göre uygulanır. Net ödeme 30.000 TL’yi aşıyorsa maaş banka gibi aracı finansal kurumlar üzerinden ödenmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/30-bin-tl-uzeri-odemeler-banka-zorunlulugu/",
+  "srct": "30.000 TL üzeri ödemelerde banka zorunluluğu ve %10 ceza"
+ },
+ {
+  "q": "Şirketin ortağına yaptığı ödemeler de banka zorunluluğuna tabi mi?",
+  "a": "Evet. İşletmelerin ortaklarıyla yaptığı tahsilat ve ödemeler de 30.000 TL’yi aşarsa aracı finansal kurumlar üzerinden yapılmalı ve bu kurumların belgesiyle tevsik edilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/30-bin-tl-uzeri-odemeler-banka-zorunlulugu/",
+  "srct": "30.000 TL üzeri ödemelerde banka zorunluluğu ve %10 ceza"
+ },
+ {
+  "q": "Araç kiralama bedeli 30.000 TL’nin altındaysa nakit ödenebilir mi?",
+  "a": "Hayır. Kayda ve tescile tabi motorlu kara taşıtlarının kiralama bedelleri, 30.000 TL sınırına bakılmaksızın aracı finansal kurumlar tarafından düzenlenen belgelerle tevsik edilmelidir.",
+  "c": "Genel",
+  "src": "/yazilar/30-bin-tl-uzeri-odemeler-banka-zorunlulugu/",
+  "srct": "30.000 TL üzeri ödemelerde banka zorunluluğu ve %10 ceza"
+ },
+ {
+  "q": "Aynı tedarikçiye aynı gün birden fazla nakit ödeme yapılabilir mi?",
+  "a": "Aynı gün aynı kişiye yapılan ödemelerin toplamı 30.000 TL’yi aşarsa, sınırın aşıldığı işlemden itibaren kalan ödemeler bankadan yapılmalıdır. Ödemeleri bölerek sınırın altında tutmak zorunluluğu ortadan kaldırmaz.",
+  "c": "Genel",
+  "src": "/yazilar/30-bin-tl-uzeri-odemeler-banka-zorunlulugu/",
+  "srct": "30.000 TL üzeri ödemelerde banka zorunluluğu ve %10 ceza"
+ },
+ {
+  "q": "Banka zorunluluğuna uymama cezasının yıllık bir üst sınırı var mı?",
+  "a": "Evet. Bu fiil nedeniyle bir takvim yılında kesilecek özel usulsüzlük cezasının toplamı 20.000.000 TL’yi geçemez. Ceza her işlem için ve ödeyen ile tahsil eden taraf için ayrı ayrı hesaplanır.",
+  "c": "Genel",
+  "src": "/yazilar/30-bin-tl-uzeri-odemeler-banka-zorunlulugu/",
+  "srct": "30.000 TL üzeri ödemelerde banka zorunluluğu ve %10 ceza"
+ },
+ {
+  "q": "Ücret hesap pusulası vermeyen işverene 2026’da ne kadar ceza kesilir?",
+  "a": "İş Kanunu’nun 37. maddesindeki ücret hesap pusulası yükümlülüğüne uymayan işverene 2026 yılında 9.943 TL idari para cezası uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/brutten-nete-maas-hesaplama-2026/",
+  "srct": "Brütten nete maaş hesaplama 2026: adım adım örnek bordro"
+ },
+ {
+  "q": "Ücreti zamanında ödemeyen işverene 2026’da idari para cezası ne kadar?",
+  "a": "İş Kanunu’nun 32. maddesine aykırı olarak ücreti ödemeyen veya özel banka hesabına yatırmayan işverene 2026’da bu durumdaki her işçi ve her ay için 2.734 TL idari para cezası uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/ucretin-odenmesi-ve-ucret-kesme-cezasi/",
+  "srct": "Ücretin ödenmesi ve ücret kesme cezası: işverenin bilmesi gerekenler"
+ },
+ {
+  "q": "İş Kanunu’nun 8. maddesindeki yazılı belge yükümlülüğüne uymamanın cezası ne kadar?",
+  "a": "İş Kanunu’nun 8. maddesindeki yazılı belge yükümlülüğüne uymayan işverene 2026’da bu durumdaki her işçi için 2.531 TL idari para cezası uygulanır.",
+  "c": "Genel",
+  "src": "/yazilar/is-sozlesmesi-turleri/",
+  "srct": "İş sözleşmesi türleri: belirli süreli, part-time, çağrı üzerine, deneme"
+ },
+ {
+  "q": "Prim borcu olan Bağ-Kurlunun devlet hastanesinden hizmet alması için şart var mı?",
+  "a": "60 günden fazla prim borcu olan Bağ-Kurlular ve bakmakla yükümlü oldukları kişiler 31 Aralık 2026’ya kadar devlet hastaneleri ile devlet üniversitelerinin hastanelerinden hizmet alabilir; bunun için ikametgâhlarının Türkiye’de olması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/bagkur-prim-borcu-saglik-hizmeti-2026/",
+  "srct": "Bağ-Kur prim borcu varken sağlık hizmeti alınır mı? (2026)"
+ },
+ {
+  "q": "Yatırım yapan işletmede devreden KDV neden artar?",
+  "a": "Makine, demirbaş veya tadilat gibi büyük alımlarda ödenen KDV aynı dönemdeki satışların KDV’sinden fazla olabilir. Aradaki fark ödenmez, sonraki aylara devreder ve ilerideki satışların KDV’sinden düşülerek kullanılır.",
+  "c": "Genel",
+  "src": "/yazilar/devreden-kdv-nedir/",
+  "srct": "Devreden KDV nedir, neden oluşur ve nasıl yönetilir?"
  }
 ]
