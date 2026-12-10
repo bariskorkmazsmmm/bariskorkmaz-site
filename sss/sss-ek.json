@@ -3568,5 +3568,75 @@
   "c": "Genel",
   "src": "/yazilar/nakit-akisi-nasil-takip-edilir/",
   "srct": "Nakit akışı nasıl takip edilir? Küçük işletmeler için yöntem"
+ },
+ {
+  "q": "Tapu harcı hangi yollarla ödenebilir?",
+  "a": "Tapu işlemi başlatıldığında alıcı ve satıcının telefonuna e-tahsilat seri numarası gönderilir. Harç vergi dairelerine, anlaşmalı banka şubelerine ya da Dijital Vergi Dairesi’ndeki “Hızlı Ödeme – Tapu Harcı Ödeme” bölümünden ödenebilir.",
+  "c": "Genel",
+  "src": "/yazilar/tapu-harci-2026-oran-ve-kim-oder/",
+  "srct": "Tapu harcı 2026: oran, kim öder ve nasıl hesaplanır"
+ },
+ {
+  "q": "Tapuda düşük gösterdiğim satış bedelini sonradan düzeltebilir miyim?",
+  "a": "Durum idarece tespit edilmeden önce kendiliğinden vergi dairesine bildirirseniz VUK 371. madde kapsamındaki pişmanlık hükümlerinden yararlanabilirsiniz. Tespit sonrasında ise eksik harç bir kat vergi ziyaı cezasıyla birlikte alıcı ve satıcıdan alınır.",
+  "c": "Genel",
+  "src": "/yazilar/tapu-harci-2026-oran-ve-kim-oder/",
+  "srct": "Tapu harcı 2026: oran, kim öder ve nasıl hesaplanır"
+ },
+ {
+  "q": "Emlak vergisiyle birlikte ayrıca bir tutar tahakkuk eder mi?",
+  "a": "Evet. Emlak vergisinin %10’u oranında Taşınmaz Kültür Varlıklarının Korunmasına Katkı Payı ayrıca tahakkuk ettirilir.",
+  "c": "Genel",
+  "src": "/yazilar/emlak-vergisi-2026-degisiklikleri/",
+  "srct": "Emlak vergisi 2026: 7566 sayılı Kanunla gelen değişiklikler"
+ },
+ {
+  "q": "Hiç geliri olmayan kişi oturduğu evin emlak vergisini öder mi?",
+  "a": "Bakmakla yükümlü olduğu 18 yaşından küçükler dışında hiçbir geliri olmadığını belgeleyen ve Türkiye’de brüt 200 m²’yi geçmeyen tek konutu bulunan kişi, bu konut için bina vergisini sıfır oranla öder. Başvuru konutun bulunduğu belediyeye yapılır.",
+  "c": "Genel",
+  "src": "/yazilar/emeklilerin-emlak-vergisi-muafiyeti/",
+  "srct": "Emeklilerin emlak vergisi muafiyeti: tek konut ve 200 m² şartı"
+ },
+ {
+  "q": "e-Defter kayıtlarımı muhasebecim saklıyorsa sorumluluk kimdedir?",
+  "a": "e-Defter kayıtlarının asıl muhafazası mükellefin sorumluluğundadır. Kayıtların üçüncü kişilerde ya da yurt dışında tutulması bu sorumluluğu ortadan kaldırmaz; bu yüzden yedeklerin size de teslim edilmesi önemlidir.",
+  "c": "Genel",
+  "src": "/yazilar/e-defter-zorunlulugu-ve-berat-sureleri/",
+  "srct": "e-Defter zorunluluğu: kimler tutar, berat yükleme süreleri"
+ },
+ {
+  "q": "e-Defter’e geçen işletme yeniden kâğıt deftere dönebilir mi?",
+  "a": "Hayır. e-Defter kapsamına giren mükellefler kâğıt ortama geri dönemez; kapsamdayken kâğıtta tutulan defterler hiç tutulmamış sayılır.",
+  "c": "Genel",
+  "src": "/yazilar/e-defter-zorunlulugu-ve-berat-sureleri/",
+  "srct": "e-Defter zorunluluğu: kimler tutar, berat yükleme süreleri"
+ },
+ {
+  "q": "Vergi dairesi beni e-Defter’e geçmekle yükümlü tutarsa ne kadar sürem olur?",
+  "a": "İdarenin risk veya uyum düzeyine göre seçip yazıyla bildirdiği mükelleflere e-Defter’e geçiş için en az 3 ay süre verilir.",
+  "c": "Genel",
+  "src": "/yazilar/e-defter-zorunlulugu-ve-berat-sureleri/",
+  "srct": "e-Defter zorunluluğu: kimler tutar, berat yükleme süreleri"
+ },
+ {
+  "q": "Mart ayının e-Defter beratını aylık yüklüyorsam son gün ne zamandır?",
+  "a": "Aylık yüklemede süre, ilgili ayı izleyen dördüncü ayın 10’u (gelir vergisi mükellefleri) ya da 14’üdür (diğer mükellefler). Buna göre Mart ayının beratı Temmuz’un 10’una veya 14’üne kadar yüklenir.",
+  "c": "Genel",
+  "src": "/yazilar/e-defter-zorunlulugu-ve-berat-sureleri/",
+  "srct": "e-Defter zorunluluğu: kimler tutar, berat yükleme süreleri"
+ },
+ {
+  "q": "Elektronik tutulan pay defteri için noter onayı gerekir mi?",
+  "a": "Hayır. Elektronik ortamda tutulan pay defteri ile genel kurul toplantı ve müzakere defteri için açılış ve kapanış onayı aranmaz.",
+  "c": "Genel",
+  "src": "/yazilar/pay-defteri-genel-kurul-ve-karar-defteri/",
+  "srct": "Pay defteri, genel kurul ve karar defteri: şirketlerin defterleri"
+ },
+ {
+  "q": "Pay defterini elektronik tutmaya başlayan şirket kâğıda dönebilir mi?",
+  "a": "Hayır. İsteğe bağlı olarak elektronik ortama geçen şirket, pay ve genel kurul defterlerini artık elektronik tutmak zorundadır ve fiziki deftere geri dönemez.",
+  "c": "Genel",
+  "src": "/yazilar/pay-defteri-genel-kurul-ve-karar-defteri/",
+  "srct": "Pay defteri, genel kurul ve karar defteri: şirketlerin defterleri"
  }
 ]
