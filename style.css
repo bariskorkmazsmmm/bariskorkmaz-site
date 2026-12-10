@@ -706,3 +706,15 @@ footer .f-linkler a,footer .f-iletisim a{min-height:32px;display:inline-flex;ali
 .dil .body .note{margin-top:40px;padding:14px 16px;border-radius:14px;background:#f7f9fc;color:var(--muted);font-size:.9rem}
 .dil section.alt{scroll-margin-top:80px}
 .dil .mbar,.mbar:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+
+/* Aşama 9a — cila: yazdırma */
+@media print{
+  .blog-side,.blog-search,.bs-kutu,.hz-yan,.menu-btn,#ana-menu,.langs,.chips,.e404 .cta,.rv-yan{display:none!important}
+  .blog-grid,.hz-grid{display:block!important}
+  body{color:#000;font-size:11pt}
+  a{color:#000;text-decoration:underline}
+  .page .body a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#444;word-break:break-all}
+  h1,h2,h3{break-after:avoid}
+  table,.kisa,details,li{break-inside:avoid}
+  details>*{display:block!important}
+}
