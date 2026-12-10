@@ -649,3 +649,24 @@ footer .f-linkler a,footer .f-iletisim a{min-height:32px;display:inline-flex;ali
   table,.kisa,details,li{break-inside:avoid}
   details>*{display:block!important}
 }
+
+/* Aşama 10 — erişilebilirlik: kontrast ve dokunma hedefleri */
+:root{--muted:#5b6a80}
+.crumb,.crumb a{color:var(--muted)}
+.stars{color:#8a6414}
+.konu-nav a[aria-current] small,.side-links a[aria-current] small,.blog-side li a[aria-current] small{color:#e3eaf6}
+.blog-side li.side-konu a[aria-current]{color:#fff}
+@media (max-width:760px){
+  header .btn.primary{display:none}
+  .menu-btn{flex:none;min-width:44px}
+  .langs a{min-height:44px;min-width:36px;justify-content:center}
+  .brand{min-height:44px}
+}
+@media (max-width:999px){
+  .blog-side li a,.blog-side .side-links a,.side-all a{display:flex;align-items:center;min-height:44px}
+  .konu-nav a{min-height:44px}
+  footer .f-linkler a,footer .f-iletisim a{min-height:44px}
+}
+@media (max-width:999px){.konu-head a{display:inline-flex;align-items:center;min-height:44px}}
+@media (max-width:760px){.h-tel{display:inline-flex;align-items:center;min-height:44px}.h-sag a:not(.btn){display:inline-flex;align-items:center;min-height:44px}}
+footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
