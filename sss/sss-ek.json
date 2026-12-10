@@ -3428,5 +3428,75 @@
   "c": "Genel",
   "src": "/yazilar/vergi-incelemesi-sureci/",
   "srct": "Vergi incelemesi süreci: nasıl başlar, ne kadar sürer?"
+ },
+ {
+  "q": "İşveren istifa dilekçemi kabul etmezse ne olur?",
+  "a": "İstifa tek taraflı bir fesih beyanıdır ve işverene ulaştığında sonuç doğurur; işverenin ayrıca kabul etmesi gerekmez. Dilekçenin işverene ulaştığını ispat edebilmek için imzalı bir nüshasını saklamak ya da noter aracılığıyla göndermek faydalıdır.",
+  "c": "Genel",
+  "src": "/yazilar/istifa-eden-iscinin-haklari/",
+  "srct": "İstifa eden işçinin hakları: kıdem, izin ücreti ve ihbar süresi"
+ },
+ {
+  "q": "İstifa dilekçesinde neler yazmalı?",
+  "a": "Ad-soyad, dilekçe tarihi, işten ayrılış tarihi ve imza yeterlidir. İstifa ücretin ödenmemesi gibi haklı bir nedene dayanıyorsa bu neden dilekçede açıkça yazılmalıdır; aksi halde ileride kıdem tazminatı talebini ispatlamak zorlaşır.",
+  "c": "Genel",
+  "src": "/yazilar/istifa-eden-iscinin-haklari/",
+  "srct": "İstifa eden işçinin hakları: kıdem, izin ücreti ve ihbar süresi"
+ },
+ {
+  "q": "İhbar süresine uymadan istifa eden işçi ne öder?",
+  "a": "Belirsiz süreli sözleşmede bildirim süresine uymadan ayrılan işçi, kural olarak bu sürenin ücreti tutarında ihbar tazminatını işverene ödemekle yükümlü olabilir (İş Kanunu md. 17). Haklı nedenle derhal fesihte bildirim süresi aranmaz.",
+  "c": "Genel",
+  "src": "/yazilar/istifa-eden-iscinin-haklari/",
+  "srct": "İstifa eden işçinin hakları: kıdem, izin ücreti ve ihbar süresi"
+ },
+ {
+  "q": "Deneme süresinde istifa eden işçi ihbar süresine uymak zorunda mı?",
+  "a": "Hayır. İş Kanunu’nun 15. maddesine göre deneme süresi içinde taraflar iş sözleşmesini bildirim süresine gerek olmadan ve tazminatsız feshedebilir; çalışılan günlerin ücreti ödenir.",
+  "c": "Genel",
+  "src": "/yazilar/istifa-eden-iscinin-haklari/",
+  "srct": "İstifa eden işçinin hakları: kıdem, izin ücreti ve ihbar süresi"
+ },
+ {
+  "q": "Kıdem tazminatı alacağı kaç yılda zamanaşımına uğrar?",
+  "a": "Kıdem tazminatı alacağında zamanaşımı süresi beş yıldır (4857 sayılı İş Kanunu ek madde 3). Aynı süre ihbar tazminatı ve yıllık izin ücreti alacakları için de geçerlidir.",
+  "c": "Genel",
+  "src": "/yazilar/kidem-ve-ihbar-tazminati-rehberi/",
+  "srct": "Kıdem ve ihbar tazminatı"
+ },
+ {
+  "q": "Son aylardaki SGK bildirimlerimi nereden görebilirim?",
+  "a": "e-Devlet’teki “4A Hizmet Dökümü (Son 6 ay)” hizmetinden son altı aya ait 4/a hizmetlerinizi görüntüleyebilirsiniz. Tüm geçmiş için “SGK Tescil ve Hizmet Dökümü” hizmeti kullanılır.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-hizmet-dokumu-nasil-alinir/",
+  "srct": "SGK hizmet dökümü nasıl alınır, nasıl okunur?"
+ },
+ {
+  "q": "Eksik bildirilen günler emekliliği etkiler mi?",
+  "a": "Evet. Emeklilikte yalnızca SGK’ya bildirilen ve primi ödenen günler sayılır; eksik ya da hiç bildirilmeyen çalışma, prim gün sayınızı ve ileride bağlanacak aylığı düşürür. Bu yüzden hizmet dökümünü düzenli kontrol etmek önemlidir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-hizmet-dokumu-nasil-alinir/",
+  "srct": "SGK hizmet dökümü nasıl alınır, nasıl okunur?"
+ },
+ {
+  "q": "Bilançoda dönen varlık ile duran varlık farkı nedir?",
+  "a": "Dönen varlıklar kasa, banka, alacak ve stok gibi bir yıl içinde nakde dönmesi beklenen kalemlerdir. Duran varlıklar ise bina, makine, taşıt ve demirbaş gibi bir yıldan uzun süre kullanılacak varlıklardır.",
+  "c": "Genel",
+  "src": "/yazilar/bilanco-nasil-okunur/",
+  "srct": "Bilanço nasıl okunur? İşletme sahipleri için sade rehber"
+ },
+ {
+  "q": "Ortakların şirketle cari hesabı bilançoda nerede görünür?",
+  "a": "Ortağın şirkete borcu dönen varlıklarda “Ortaklardan Alacaklar” (131) hesabında, şirketin ortağa borcu ise kısa vadeli yabancı kaynaklarda “Ortaklara Borçlar” (331) hesabında görünür. Ortaktan alacak hesabının yüksek olması vergi açısından ayrıca değerlendirilir.",
+  "c": "Genel",
+  "src": "/yazilar/bilanco-nasil-okunur/",
+  "srct": "Bilanço nasıl okunur? İşletme sahipleri için sade rehber"
+ },
+ {
+  "q": "Öz kaynak nedir, neden önemlidir?",
+  "a": "Öz kaynak; ortakların koyduğu sermaye, geçmiş yıl kârları ve dönem kârından oluşan, işletmenin borçlardan arındırılmış değeridir. Yıldan yıla artması kârın işletmede kaldığını, azalması ise zarar ya da kâr dağıtımıyla sermayenin eridiğini gösterir.",
+  "c": "Genel",
+  "src": "/yazilar/bilanco-nasil-okunur/",
+  "srct": "Bilanço nasıl okunur? İşletme sahipleri için sade rehber"
  }
 ]
