@@ -1,4 +1,4 @@
-/* bariskorkmaz.com — "Defter" tasarım sistemi (v16)
+/* bariskorkmaz.com — tasarım sistemi (tema v4; eski kurallar sonradan v4 bloklarıyla ezilir)
    Mürekkep lacivert + kâğıt beyazı + tek mavi vurgu. Tek cesur unsur: ana sayfa girişindeki çizgili defter sayfası. */
 :root{
   --paper:#f6f8fb;--surface:#fff;--ink:#0e2647;--ink-2:#33486a;--muted:#5a6b85;
@@ -47,7 +47,7 @@ header .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
 nav{display:none;gap:4px}
 nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:6px;color:var(--ink-2);text-decoration:none;font-weight:500;font-size:.97rem;white-space:nowrap}
 nav a:hover{color:var(--ink);background:var(--blue-soft)}
-nav a[href="#surec"]{display:none}
+
 @media (min-width:1080px){nav{display:flex}}
 .langs{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
 .langs a{display:inline-flex;align-items:center;min-height:30px;padding:0 9px;border-radius:999px;text-decoration:none;font:600 .78rem/1 var(--sans);color:var(--muted)}
@@ -88,51 +88,17 @@ section>.wrap>h2,section h2{margin-bottom:14px}
 @media (max-width:560px){section{padding:64px 0}}
 
 /* Ana sayfa girişi: çizgili defter sayfası */
-.hero{--lh:36px;position:relative;padding:calc(var(--lh)*3) 0 calc(var(--lh)*2.5);overflow:hidden;
-  background-color:var(--surface);
-  background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--lh) - 1px),var(--rule) calc(var(--lh) - 1px),var(--rule) var(--lh));
-  border-bottom:1px solid var(--line)}
-.hero::before,.hero::after{content:"";position:absolute;top:0;bottom:0;width:1px;background:var(--margin);opacity:.55;
-  left:max(calc((100vw - var(--wrap))/2 + var(--gut) - 30px),10px)}
-.hero::after{margin-left:5px}
+
 .hero .wrap{position:relative}
 .hero .wrap>div:first-child{max-width:820px}
-.hero h1{font-size:clamp(2.35rem,5.6vw,4rem);line-height:calc(var(--lh)*2);letter-spacing:-.025em;font-weight:500;max-width:17ch}
-.hero p.lead{font-size:1.15rem;line-height:var(--lh);color:var(--ink-2);max-width:58ch;margin:var(--lh) 0}
-.hero .cta{margin-top:calc(var(--lh)*.5)}
-@media (max-width:560px){.hero{--lh:32px;padding:calc(var(--lh)*2) 0 calc(var(--lh)*2)}.hero h1{line-height:calc(var(--lh)*1.5)}.hero p.lead{font-size:1.06rem}}
-.proof{margin:20px 0 0;color:var(--muted);font-size:.95rem}
 
 /* Hakkımda */
 #hakkimda{border-top:0}
-.about{display:grid;gap:36px}
-@media (min-width:860px){.about{grid-template-columns:.82fr 1.18fr;gap:72px}}
-.about-side{display:grid;gap:20px;align-self:start}
-@media (min-width:860px){.about-side{position:sticky;top:96px}}
-.portrait{margin:0;border-radius:var(--r-card);overflow:hidden;background:#1b2430;aspect-ratio:720/688}
-.portrait video{display:block;width:100%;height:100%;object-fit:cover}
-.id-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:22px 24px}
-.id-card .n{font:500 1.7rem/1.15 var(--serif);color:var(--ink)}
-.id-card .t{margin:10px 0 0;color:var(--muted);font-size:.97rem}
-.about p{max-width:64ch}
-.about h2{margin-bottom:22px}
-.about h3.sub,h3.sub{font:500 1.35rem/1.25 var(--serif);color:var(--ink);margin:40px 0 0}
-.pillars{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0 32px;border-top:1px solid var(--line)}
-@media (min-width:620px){.pillars{grid-template-columns:1fr 1fr}}
-.pillars li{padding:16px 0;border-bottom:1px solid var(--line)}
-.pillars strong{display:block;font:500 1.12rem/1.3 var(--serif);margin-bottom:4px}
-.pillars span{color:var(--muted);font-size:.97rem}
-.pillars+p{margin-top:1.4rem}
+
 .tools{margin-top:18px;color:var(--muted);font-size:.95rem}
 
 /* Satır listeleri ve kartlar */
-.rows{margin:0;border-top:1px solid var(--ink)}
-.row{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
-.row dt{font:500 1.35rem/1.25 var(--serif);color:var(--ink)}
-.row dt a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--blue),var(--blue)) 0 100%/0 1px no-repeat;transition:background-size .2s}
-.row dt a:hover{background-size:100% 1px}
-.row dd{margin:0;color:var(--muted);max-width:62ch}
-@media (min-width:760px){.row{grid-template-columns:.85fr 1.15fr;gap:40px;padding:26px 0}}
+
 .cards{display:grid;gap:14px;margin:0;padding:0;list-style:none}
 @media (min-width:760px){.cards{grid-template-columns:repeat(2,1fr)}}
 .cards a{display:block;height:100%;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);
@@ -141,7 +107,6 @@ section>.wrap>h2,section h2{margin-bottom:14px}
 .cards a strong{display:block;font:500 1.2rem/1.3 var(--serif);color:var(--ink);margin-bottom:6px}
 .cards a:hover strong{color:var(--blue-ink)}
 .cards a span{color:var(--muted);font-size:.95rem;line-height:1.55}
-.more{display:inline-block;margin-top:18px;font-weight:600}
 
 /* Süreç (gerçek bir sıra) */
 ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:28px;counter-reset:s}
@@ -172,10 +137,7 @@ summary:hover{color:var(--blue-ink)}
 details>p{margin:0 0 22px;padding:0 2px;color:var(--ink-2);max-width:70ch}
 
 /* İletişim */
-.contact{display:grid;gap:36px}
-@media (min-width:820px){.contact{grid-template-columns:1fr 1fr;gap:72px}}
-.contact address{font-style:normal;display:grid;gap:16px}
-.contact strong{display:block;font:500 1.08rem var(--serif)}
+
 .contact a.tel{font:500 2rem/1.2 var(--serif);color:var(--ink);text-decoration:none}
 
 /* İç sayfalar */
@@ -224,14 +186,11 @@ main.page h2 small{font-size:.55em}
 .konu-head p{margin:0;color:var(--muted);font-size:.97rem}
 
 /* SSS sayfası */
-.sss-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 28px}
-.sss-chips button{font:500 .93rem/1 var(--sans);min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
-.sss-chips button:hover{border-color:var(--blue);color:var(--ink)}
-.sss-chips button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
 .sss-cat{padding:0;margin:0 0 40px}
 .sss-cat[hidden]{display:none}
 .sss-cat h2{font-size:clamp(1.4rem,2.4vw,1.7rem);margin:0 0 12px}
-.sss-toc{display:flex;flex-wrap:wrap;gap:8px 14px;margin:14px 0 8px}
+
 #sss .btn.rdv{margin-top:20px}
 
 /* Randevu formu */
@@ -264,14 +223,10 @@ footer a:hover{color:#fff}
 }
 
 /* Eski bileşenler (geçiş sürecinde) */
-.ledger,.quick{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:24px}
-.qlinks{list-style:none;margin:0 0 16px;padding:0}
-.qlinks a{display:flex;justify-content:space-between;align-items:center;min-height:50px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500}
-.qinfo{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:.9rem;margin-bottom:16px}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{header,.mbar,footer,section.alt,.cta,.cta-box{display:none!important}body{background:#fff;padding:0}.page .body{max-width:none}}
-@media (max-width:1180px){.hero::before{left:14px}.hero::after{left:14px}.hero .wrap{padding-left:max(var(--gut),40px)}}
+@media (max-width:1180px){.hero .wrap{padding-left:max(var(--gut),40px)}}
 
 /* Blog: sol konu sütunu */
 .blog-grid{display:grid;gap:40px}
@@ -357,21 +312,6 @@ footer a:hover{color:#fff}
 @media (max-width:560px){.h-hero{--lh:32px;padding:calc(var(--lh)*2) 0 calc(var(--lh)*2.5)!important}.h-hero h1{line-height:calc(var(--lh)*1.5)}.h-hero .lead{font-size:1.05rem}}
 @media (max-width:1180px){.h-hero::before,.h-hero::after{left:14px}.h-hero .wrap{padding-left:max(var(--gut),40px)}}
 /* defter sayfası kartı */
-.h-defter{--lh:44px;position:relative;background-color:#fbfcfe;color:var(--ink-2);border-radius:4px 14px 14px 4px;padding:26px 28px 22px 58px;
-  box-shadow:0 1px 0 rgba(255,255,255,.08),0 40px 80px -30px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);
-  background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--lh) - 1px),var(--rule) calc(var(--lh) - 1px),var(--rule) var(--lh));
-  background-position:0 26px}
-.h-defter::before,.h-defter::after{content:"";position:absolute;top:0;bottom:0;left:38px;width:1px;background:var(--margin);opacity:.7}
-.h-defter::after{left:43px}
-.h-defter-t{margin:0;line-height:var(--lh);font:500 1.35rem/var(--lh) var(--serif);color:var(--ink)}
-.h-defter dl{margin:0}
-.h-defter dl div{display:grid;grid-template-columns:118px 1fr;gap:12px;min-height:var(--lh);align-items:center}
-.h-defter dt{font-size:.82rem;color:var(--muted);line-height:1.3}
-.h-defter dd{margin:0;color:var(--ink);font-weight:500;font-size:.97rem;line-height:1.3;padding:8px 0}
-.h-defter dd a{color:var(--ink);text-decoration:none;font:500 1.3rem/1 var(--serif);font-variant-numeric:lining-nums}
-.h-defter-link{display:flex;align-items:center;justify-content:space-between;min-height:var(--lh);margin-top:0;font-weight:600;color:var(--blue);text-decoration:none}
-.h-defter-link:hover .ok{transform:translateX(4px)}
-@media (max-width:560px){.h-defter{padding:20px 18px 16px 46px}.h-defter::before{left:28px}.h-defter::after{left:33px}.h-defter dl div{grid-template-columns:1fr;gap:0;padding:6px 0}.h-defter dd{padding:0 0 4px}}
 
 /* kimler */
 .home .h-kimler{padding:56px 0;background:var(--surface);border-bottom:1px solid var(--line)}
@@ -459,13 +399,7 @@ body .bkc-btn{background:var(--ink);box-shadow:0 14px 34px -12px rgba(14,38,71,.
 /* düzeltme: defter kartı satırları çizgiyle */
 @media (min-width:980px){.h-hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(400px,.75fr)}}
 .h-hero{padding:calc(var(--lh)*2.5) 0 calc(var(--lh)*2.5)!important}
-.h-defter{background-image:none;padding:28px 30px 20px 62px}
-.h-defter-t{line-height:1.2;padding-bottom:16px;border-bottom:1px solid var(--rule)}
-.h-defter dl div{grid-template-columns:120px 1fr;min-height:0;padding:14px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-.h-defter dd{padding:0}
-.h-defter dd a{white-space:nowrap;font-size:1.4rem}
-.h-defter-link{min-height:52px;margin-top:4px}
-@media (max-width:560px){.h-defter{padding:20px 18px 14px 48px}.h-defter dl div{grid-template-columns:1fr;gap:2px;padding:12px 0}}
+
 body .bkc-btn{box-shadow:0 0 0 2px rgba(255,255,255,.85),0 14px 34px -12px rgba(14,38,71,.6)}
 @media (max-width:560px){.h-kim{line-height:1.5;margin-bottom:24px}}
 
@@ -540,7 +474,7 @@ summary{font-weight:600;letter-spacing:-.01em;font-size:1.06rem}
 .kisa strong:first-child{font-weight:700;font-size:1rem;color:var(--blue)}
 .konu-head{border-top:0;padding-top:0}
 .konu-head h2{font-weight:700}
-.konu-nav a[aria-current],.blog-side li a[aria-current],.blog-side .side-links a[aria-current],.sss-chips button.on{background:var(--blue);border-color:var(--blue)}
+.konu-nav a[aria-current],.blog-side li a[aria-current],.blog-side .side-links a[aria-current]{background:var(--blue);border-color:var(--blue)}
 .side-all{border-bottom:1px solid var(--line)}
 .side-all a{font-weight:700}
 .blog-side summary{font-weight:600}
@@ -559,7 +493,7 @@ ol.steps li::before{color:var(--blue);font-weight:800;font-size:2rem}
 .home h2{font-size:clamp(1.9rem,3.4vw,2.75rem);font-weight:800;letter-spacing:-.035em}
 .h-hero{color:var(--ink-2);background:#fff!important;background-image:radial-gradient(900px 520px at 85% 10%,rgba(29,95,209,.10),transparent 65%),radial-gradient(700px 420px at 5% 100%,rgba(29,95,209,.06),transparent 70%)!important;
   padding:120px 0 110px!important;border-bottom:1px solid #eef1f6}
-.h-hero::before,.h-hero::after,.h-defter::before,.h-defter::after{display:none!important}
+.h-hero::before,.h-hero::after{display:none!important}
 .h-hero .wrap{padding-left:var(--gut)!important}
 .h-kim{display:inline-flex;align-items:center;gap:8px;margin:0 0 26px;padding:7px 14px;line-height:1.3!important;border-radius:999px;background:var(--blue-soft);color:var(--blue-ink);font-weight:600;font-size:.9rem;box-shadow:inset 0 0 0 1px #dce6f8}
 .h-hero h1{color:var(--ink);font-size:clamp(2.4rem,5.4vw,4.25rem);line-height:1.04!important;font-weight:800;letter-spacing:-.045em;max-width:16ch}
@@ -569,10 +503,7 @@ ol.steps li::before{color:var(--blue);font-weight:800;font-size:2rem}
 .h-hero .btn.light:hover{background:var(--blue-ink)}
 .h-hero .btn.line{color:var(--ink);border-color:#d8dfea;background:#fff}
 .h-hero .btn.line:hover{border-color:var(--ink)}
-.h-defter{background:#fff!important;border-radius:22px;padding:30px 30px 22px!important;box-shadow:0 1px 2px rgba(11,27,51,.05),0 30px 60px -24px rgba(11,27,51,.22),0 0 0 1px #edf0f5}
-.h-defter-t{font-weight:700;font-size:1.15rem;border-bottom-color:var(--line)}
-.h-defter dl div{border-bottom-color:var(--line)}
-.h-defter dd a{font-family:var(--sans);font-weight:700;letter-spacing:-.02em}
+
 .home .h-kimler{background:#f7f9fc;border-bottom:0}
 .h-kucuk{font-family:var(--sans)!important;font-weight:600!important;font-size:.95rem!important}
 .h-uc strong{font-weight:700;font-size:1.15rem}
@@ -585,7 +516,7 @@ ol.steps li::before{color:var(--blue);font-weight:800;font-size:2rem}
 .h-alinti{border-left:3px solid var(--blue);padding-left:22px}
 .h-alinti p{font-weight:600;letter-spacing:-.02em;font-size:clamp(1.3rem,2.1vw,1.65rem);line-height:1.4}
 .h-kunye{border-top:1px solid var(--line)}
-.h-liste strong,.pillars strong{font-weight:700;font-size:1.02rem}
+.h-liste strong{font-weight:700;font-size:1.02rem}
 .home .h-surec{background:#f7f9fc}
 .home .h-surec ol.steps li::before{color:var(--blue);font-size:2.2rem;font-weight:800}
 .home .h-blog{background:#fff}
@@ -705,7 +636,7 @@ footer .f-linkler a,footer .f-iletisim a{min-height:32px;display:inline-flex;ali
 .dil .body h2+ul li strong{display:block;color:var(--ink);font-weight:700;margin-bottom:2px}
 .dil .body .note{margin-top:40px;padding:14px 16px;border-radius:14px;background:#f7f9fc;color:var(--muted);font-size:.9rem}
 .dil section.alt{scroll-margin-top:80px}
-.dil .mbar,.mbar:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+.mbar:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
 
 /* Aşama 9a — cila: yazdırma */
 @media print{
