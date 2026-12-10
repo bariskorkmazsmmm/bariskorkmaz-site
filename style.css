@@ -646,3 +646,28 @@ body .bkc-btn{background:var(--blue);box-shadow:0 12px 30px -10px rgba(29,95,209
 footer .f-linkler a,footer .f-iletisim a{min-height:32px;display:inline-flex;align-items:center;padding:0;border-radius:0;font-size:.95rem}
 .f-linkler,.f-iletisim{gap:6px}
 @media (max-width:999px){.hz-yan{display:none}}
+
+/* Aşama 5 — yazı şablonu cilası (v4) */
+.blog-main .body{font-size:1.06rem}
+.blog-main .body h2{scroll-margin-top:100px}
+.page .body table{border:1px solid var(--line);border-radius:14px;border-collapse:separate;border-spacing:0;overflow:hidden;box-shadow:var(--shadow)}
+.page .body th,.page .body td{border-bottom:1px solid var(--line)}
+.page .body tr:last-child>*{border-bottom:0}
+.page .body thead th,.page .body tr:first-child th{background:#f2f6fd;border-bottom:1px solid #dfe8f8;color:var(--ink);font-weight:700}
+.page .body tbody tr:nth-child(even) td{background:#fafbfd}
+@media (max-width:640px){.page .body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;white-space:nowrap;font-size:.9rem}}
+.blog-main .body details{border-color:var(--line)}
+/* kaynaklar */
+.blog-main .body h2+ul a[href^="http"]{font-weight:500;font-size:.95rem;text-decoration-thickness:1px}
+/* çağrı kutusu */
+.page .cta-box{display:block;margin:40px 0 24px;padding:24px 26px;border:0;border-radius:20px;background:linear-gradient(135deg,#f2f6fd 0%,#e8f0fd 100%);box-shadow:inset 0 0 0 1px #dce6f8;color:var(--ink-2)}
+.page .cta-box strong{display:block;margin-bottom:6px;font-size:1.12rem;color:var(--ink);letter-spacing:-.015em}
+.page .cta-box a{font-weight:700}
+/* yazar kutusu (fotoğrafsız, logo ile) */
+.page .byline{position:relative;display:block;margin:28px 0 0;padding:18px 20px 18px 84px;border:1px solid var(--line);border-radius:18px;background:#fff;color:var(--muted);font-size:.93rem;line-height:1.5;min-height:84px}
+.page .byline::before{content:"";position:absolute;left:18px;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:#fff url(/logo-192.png) center/cover no-repeat;box-shadow:0 0 0 1px var(--line)}
+.page .byline strong{display:block;color:var(--ink);font-size:1rem}
+.page .note{border-top:0;padding-top:0;margin-top:18px;font-size:.85rem}
+.crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:560px){.crumb{white-space:normal}}
+@media (max-width:999px){.blog-grid{gap:20px}.blog-main .crumb{margin-top:8px}.blog-search{margin-top:20px}}
