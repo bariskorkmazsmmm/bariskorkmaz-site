@@ -3638,5 +3638,75 @@
   "c": "Genel",
   "src": "/yazilar/pay-defteri-genel-kurul-ve-karar-defteri/",
   "srct": "Pay defteri, genel kurul ve karar defteri: şirketlerin defterleri"
+ },
+ {
+  "q": "Genel kurulun finansal tabloları onaylama ve denetçi seçme yetkisi yönetime bırakılabilir mi?",
+  "a": "Hayır. Denetçi seçimi ve finansal tablolara ilişkin kararlar genel kurulun devredilemez yetkileri arasındadır; bu kararlar yönetim kuruluna veya müdürlere bırakılamaz.",
+  "c": "Genel",
+  "src": "/yazilar/olagan-genel-kurul-ne-zaman-yapilir/",
+  "srct": "Olağan genel kurul ne zaman yapılır? Süre, gündem ve çağrı"
+ },
+ {
+  "q": "Sermaye artırımı kararı ne kadar sürede tescil edilmelidir?",
+  "a": "Sermaye artırımı, karar tarihinden itibaren üç ay içinde ticaret siciline tescil edilmelidir. Bu süre içinde tescil edilmeyen artırım kararı geçersiz olur.",
+  "c": "Genel",
+  "src": "/yazilar/olagan-genel-kurul-ne-zaman-yapilir/",
+  "srct": "Olağan genel kurul ne zaman yapılır? Süre, gündem ve çağrı"
+ },
+ {
+  "q": "Halka açık anonim ortaklıkta genel kurul çağrısı ne kadar önce yapılır?",
+  "a": "Genel kurul çağrısı ilan ve toplantı günleri hariç en az iki hafta önce yapılır; halka açık anonim ortaklıklarda bu süre üç haftadır.",
+  "c": "Genel",
+  "src": "/yazilar/olagan-genel-kurul-ne-zaman-yapilir/",
+  "srct": "Olağan genel kurul ne zaman yapılır? Süre, gündem ve çağrı"
+ },
+ {
+  "q": "Limited şirket genel kurulunu elektronik ortamda yapabilir mi?",
+  "a": "Evet. Limited şirketlerde genel kurul ile müdürler kurulu toplantıları elektronik toplantı sistemi üzerinden yapılabilir. Elektronik katılım uygulanan toplantılarda Bakanlık temsilcisi bulunması gerekir.",
+  "c": "Genel",
+  "src": "/yazilar/olagan-genel-kurul-ne-zaman-yapilir/",
+  "srct": "Olağan genel kurul ne zaman yapılır? Süre, gündem ve çağrı"
+ },
+ {
+  "q": "Noter onaysız ücretsiz izin belgesi geriye dönük geçerli sayılır mı?",
+  "a": "Noter onaysız (adi) ücretsiz izin veya kısmi çalışma belgeleri, SGK’ya ibraz edildiği tarihten itibaren geçerli kabul edilir; geriye dönük geçerlilik denetim sırasında değerlendirilir. Noter onaylı belgeler ise düzenlendiği tarihten itibaren geçerlidir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-eksik-gun-kodlari-ve-belgeleri/",
+  "srct": "SGK eksik gün kodları: bildirim, belgeler ve saklama süresi"
+ },
+ {
+  "q": "SGK’nın istediği eksik gün belgelerini 15 gün içinde vermezsem ne olur?",
+  "a": "Tebliğe rağmen belgeler 15 gün içinde sunulmazsa SGK aylık prim ve hizmet belgesini ya da muhtasar ve prim hizmet beyannamesini resen düzenler. Bu durumda eksik gün kabul edilmeyerek prim farkı çıkabilir.",
+  "c": "Genel",
+  "src": "/yazilar/sgk-eksik-gun-kodlari-ve-belgeleri/",
+  "srct": "SGK eksik gün kodları: bildirim, belgeler ve saklama süresi"
+ },
+ {
+  "q": "Ebeveyn kısmi süreli çalışmayı ne zamana kadar talep edebilir?",
+  "a": "Ebeveynlerden biri, çocuğun zorunlu ilköğretim çağının başladığı tarihi izleyen ayın başına kadar kısmi süreli çalışma talep edebilir. Talep en az bir ay önce yazılı olarak bildirilir; eşi çalışmayan işçi bu hakkı kullanamaz.",
+  "c": "Genel",
+  "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
+  "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
+ },
+ {
+  "q": "e-Defter beratlarını aylık mı, üç aylık mı yüklemeliyim?",
+  "a": "İkisi de mümkündür. Üç aylık yüklemede örneğin Ocak–Mart beratları Haziran’ın 10’una (gelir vergisi mükellefleri) veya 14’üne kadar; aylık yüklemede her ay, izleyen dördüncü ayın 10’una veya 14’üne kadar yüklenir.",
+  "c": "Genel",
+  "src": "/yazilar/e-defter-zorunlulugu-ve-berat-sureleri/",
+  "srct": "e-Defter zorunluluğu: kimler tutar, berat yükleme süreleri"
+ },
+ {
+  "q": "İade edilen ürünün yerine daha pahalı bir ürün verilirse KDV düzeltmesi değişir mi?",
+  "a": "Hayır. İade için gider makbuzu düzenlenip KDV düzeltilir, yeni verilen mal için ayrıca fatura veya fiş düzenlenir. İki malın değer farkı iade düzeltmesini etkilemez.",
+  "c": "Genel",
+  "src": "/yazilar/mal-iadesinde-kdv-ve-gider-makbuzu/",
+  "srct": "Mal iadesinde KDV: tüketici iadesi, gider makbuzu ve değişim"
+ },
+ {
+  "q": "Engelli çocuğu olan işçiye tedavi için kaç gün izin verilir?",
+  "a": "En az %70 engelli veya süreğen hastalığı olan çocuğun tedavisi için işçiye yılda 10 güne kadar, toptan veya bölümler hâlinde ücretli izin verilir.",
+  "c": "Genel",
+  "src": "/yazilar/mazeret-izinleri-evlilik-olum-babalik/",
+  "srct": "Mazeret izinleri: evlilik, ölüm ve babalık izni kaç gün?"
  }
 ]
