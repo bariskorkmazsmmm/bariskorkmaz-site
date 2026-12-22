@@ -134,7 +134,7 @@
  },
  {
   "q": "Doğum sonrası ücretsiz izin ne kadar kullanılabilir?",
-  "a": "Kadın işçiye, isteği halinde 16 haftalık (çoğul gebelikte 18 haftalık) analık izninin bitiminden sonra 6 aya kadar ücretsiz izin verilir.",
+  "a": "Kadın işçiye, isteği halinde analık izninin bitiminden sonra 6 aya kadar ücretsiz izin verilir.",
   "c": "Genel",
   "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
   "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
@@ -1128,7 +1128,7 @@
  },
  {
   "q": "Doğuma kadar çalışmaya devam edebilir miyim?",
-  "a": "Hekim onayıyla doğuma 3 hafta kalana kadar çalışılabilir; kullanılamayan doğum öncesi süreler doğum sonrasına eklenerek ödenek ödenir.",
+  "a": "Hekim onayıyla doğuma 2 hafta kalana kadar çalışılabilir; kullanılamayan doğum öncesi süreler doğum sonrasına eklenerek ödenek ödenir.",
   "c": "Genel",
   "src": "/yazilar/analik-ve-emzirme-odenegi-2026/",
   "srct": "Doğum ödenekleri 2026: analık ödeneği ve 1.621 TL emzirme ödeneği"
@@ -1814,7 +1814,7 @@
  },
  {
   "q": "Esnaf odası üyesi adına Defter-Beyan Sisteminde işlem yapabilir mi?",
-  "a": "Evet. Esnaf odaları, Sıra No: 586 VUK Genel Tebliği çerçevesinde işletme hesabı esasındaki üyeleri adına aracılık ve sorumluluk sözleşmesiyle işlem yapabilir.",
+  "a": "Evet. Esnaf odaları, 486 Sıra No.lu VUK Genel Tebliği ve bu tebliğe 586 Sıra No.lu Tebliğle eklenen geçici madde çerçevesinde, aracılık ve sorumluluk sözleşmesiyle üyeleri adına sistemde işlem yapabilir.",
   "c": "Genel",
   "src": "/yazilar/defter-beyan-sistemi-yeni-yil-islemleri/",
   "srct": "Defter-Beyan Sisteminde yeni yıl işlemleri: karşılama ekranı ve geçişler"
@@ -2381,7 +2381,7 @@
  },
  {
   "q": "Doğum izni toplam kaç haftadır?",
-  "a": "Kadın işçilerin doğumdan önce 8, doğumdan sonra 8 hafta olmak üzere toplam 16 hafta çalıştırılmaması esastır; çoğul gebelikte doğum öncesi süreye 2 hafta eklenir.",
+  "a": "Kadın işçilerin doğumdan önce 8, doğumdan sonra 16 hafta olmak üzere toplam 24 hafta çalıştırılmaması esastır; çoğul gebelikte doğum öncesi süreye 2 hafta eklenir.",
   "c": "Genel",
   "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
   "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
@@ -2976,7 +2976,7 @@
  },
  {
   "q": "Hamile işçi doğuma kaç hafta kalana kadar çalışabilir?",
-  "a": "Sağlık durumu uygun olduğu doktor raporuyla belgelenirse işçi isterse doğumdan önceki 3 haftaya kadar çalışabilir; bu durumda çalıştığı süreler doğum sonrası izne eklenir.",
+  "a": "Sağlık durumu uygun olduğu doktor raporuyla belgelenirse işçi isterse doğumdan önceki 2 haftaya kadar çalışabilir; bu durumda çalıştığı süreler doğum sonrası izne eklenir.",
   "c": "Genel",
   "src": "/yazilar/dogum-izni-sut-izni-babalik-izni/",
   "srct": "Doğum izni, süt izni ve babalık izni: işçi ve işveren rehberi"
