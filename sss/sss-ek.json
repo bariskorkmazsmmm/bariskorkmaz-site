@@ -2885,7 +2885,7 @@
  },
  {
   "q": "Ara dinlenmesi parça parça kullandırılabilir mi?",
-  "a": "Evet. Ara dinlenmesi süreleri asgari sürelerdir ve kesintisiz verilmesi esastır; ancak iklime, mevsime ve işin gereklerine göre bölünerek de kullandırılabilir.",
+  "a": "Evet. Ara dinlenmesi süreleri asgari sürelerdir ve kesintisiz verilmesi esastır; ancak iklim, mevsim, yöre gelenekleri ve işin niteliği göz önünde tutularak sözleşmelerle bölünerek de kullandırılabilir.",
   "c": "Genel",
   "src": "/yazilar/ara-dinlenmesi-ve-gece-calismasi/",
   "srct": "Ara dinlenmesi ve gece çalışması: süreler ve kurallar"
@@ -3739,7 +3739,7 @@
  },
  {
   "q": "Banka zorunluluğuna uymama cezasının yıllık bir üst sınırı var mı?",
-  "a": "Evet. Bu fiil nedeniyle bir takvim yılında kesilecek özel usulsüzlük cezasının toplamı 20.000.000 TL’yi geçemez. Ceza her işlem için ve ödeyen ile tahsil eden taraf için ayrı ayrı hesaplanır.",
+  "a": "Evet. Bu fiil nedeniyle bir takvim yılında kesilecek özel usulsüzlük cezasının toplamı 35.000.000 TL’yi (2026 tutarı) geçemez. Ceza her işlem için ve ödeyen ile tahsil eden taraf için ayrı ayrı hesaplanır.",
   "c": "Genel",
   "src": "/yazilar/30-bin-tl-uzeri-odemeler-banka-zorunlulugu/",
   "srct": "30.000 TL üzeri ödemelerde banka zorunluluğu ve %10 ceza"
