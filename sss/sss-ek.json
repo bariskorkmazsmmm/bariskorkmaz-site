@@ -421,7 +421,7 @@
  },
  {
   "q": "Gider pusulası kaç gün içinde düzenlenir?",
-  "a": "Gider pusulası, teslim veya hizmet tarihinden itibaren en geç 7 gün içinde düzenlenir.",
+  "a": "Gider pusulası fatura hükmünde olduğundan, faturadaki azami 7 günlük düzenleme süresi (VUK 231/5) gözetilerek düzenlenmesi önerilir.",
   "c": "Genel",
   "src": "/yazilar/serbest-meslek-erbabi-ilk-yukumlulukler/",
   "srct": "Serbest meslek erbabı: işe başlarken vergi yükümlülükleri"
@@ -659,7 +659,7 @@
  },
  {
   "q": "Engelliler hangi araçta ÖTV istisnasından yararlanabilir?",
-  "a": "2026’da bedeli 2.873.900 TL’nin altındaki taşıtlarda, engellilik ve tadilat şartlarıyla ÖTV istisnası uygulanır. Araç 5 yıl dolmadan istisnadan yararlanamayan birine satılırsa ÖTV ödenir.",
+  "a": "2026’da vergiler dahil 2.873.900 TL’yi aşmayan binek taşıtlarda, engellilik derecesine göre aranan şartlarla 10 yılda bir ÖTV istisnası uygulanır. Araç 5 yıl dolmadan istisnadan yararlanamayan birine satılırsa ÖTV ödenir.",
   "c": "Genel",
   "src": "/yazilar/engellilik-indirimi-2026/",
   "srct": "Engellilik indirimi 2026: tutarlar, başvuru ve bordroda uygulama"
@@ -1674,7 +1674,7 @@
  },
  {
   "q": "Engelli işçiyi nereden bulabilirim?",
-  "a": "İşverenler engelli işçi taleplerini İŞKUR’a iletir; İŞKUR il müdürlükleri kontenjan açığı olan işverenleri aylık olarak izler ve iletişime geçer.",
+  "a": "İşverenler engelli işçi taleplerini İŞKUR’a iletir.",
   "c": "Genel",
   "src": "/yazilar/engelli-calistirma-zorunlulugu/",
   "srct": "Engelli çalıştırma zorunluluğu: 50 işçi ve %3 kuralı"
@@ -2276,7 +2276,7 @@
  },
  {
   "q": "Turizm sektöründe denkleştirme süresi ne kadar uzatılabilir?",
-  "a": "Denkleştirmede iki aylık dönemde haftalık ortalama 45 saat aşılmamalıdır. Bu süre toplu iş sözleşmesiyle 4 aya, turizm sektöründe 6 aya kadar uzatılabilir.",
+  "a": "Denkleştirmede iki aylık dönemde haftalık ortalama 45 saat aşılmamalıdır. Bu süre toplu iş sözleşmesiyle 4 aya kadar uzatılabilir; turizm sektöründe denkleştirme süresi 4 aydır ve toplu iş sözleşmesiyle 6 aya kadar uzatılabilir.",
   "c": "Genel",
   "src": "/yazilar/fazla-mesai-hesaplama-rehberi/",
   "srct": "Fazla mesai nasıl hesaplanır? Sınırlar ve kurallar"
