@@ -3368,7 +3368,7 @@
  },
  {
   "q": "İzaha davette açıklamam yetersiz bulunursa ceza ne olur?",
-  "a": "Sonuç yazısının tebliğinden itibaren 30 gün içinde beyanname verilir ve vergi izah zammıyla birlikte ödenirse vergi ziyaı cezası %20 oranında kesilir. Beyanname verilip vergi ödenmezse ceza %50 olarak yeniden hesaplanır ve izah zammı gecikme faizine dönüşür.",
+  "a": "Sonuç yazısının tebliğinden itibaren 30 gün içinde beyanname verilir ve vergi izah zammıyla birlikte ödenirse vergi ziyaı cezası %20 oranında kesilir. Vergi ve izah zammı 30 gün içinde ödenmezse ceza %50 oranı esas alınarak yeniden hesaplanır ve izah zammı gecikme faizine dönüşür.",
   "c": "Genel",
   "src": "/yazilar/izaha-davet-nedir/",
   "srct": "İzaha davet nedir? 30 gün süre ve %20 ceza"
