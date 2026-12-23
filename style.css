@@ -685,3 +685,6 @@ main.page .duyurular{max-width:760px;margin-top:24px}
 @media (min-width:980px){.h-hero h1{font-size:clamp(2.4rem,4.2vw,3.4rem)}}
 @media (min-width:1080px) and (max-width:1319px){header .wrap{gap:12px}nav{gap:0}nav a{padding:0 6px;font-size:.9rem}.brand small{display:none}header .wrap>.btn{display:none}}
 @media (min-width:980px){.home .h-hero .h-hero-grid{display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(340px,.7fr)!important;gap:56px;align-items:center}}
+.duyurular li>div{padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card)}
+main.page .duyuru-bas{font-size:1.35rem;margin-top:32px}
+main.page .duyuru-bas+.duyurular{margin-top:12px}
