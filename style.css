@@ -688,3 +688,5 @@ main.page .duyurular{max-width:760px;margin-top:24px}
 .duyurular li>div{padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card)}
 main.page .duyuru-bas{font-size:1.35rem;margin-top:32px}
 main.page .duyuru-bas+.duyurular{margin-top:12px}
+.duyurular .rg{margin-top:8px;font-weight:600}
+.duyurular .rg a{text-decoration:underline}
