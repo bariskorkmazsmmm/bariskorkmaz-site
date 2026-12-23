@@ -690,3 +690,4 @@ main.page .duyuru-bas{font-size:1.35rem;margin-top:32px}
 main.page .duyuru-bas+.duyurular{margin-top:12px}
 .duyurular .rg{margin-top:8px;font-weight:600}
 .duyurular .rg a{text-decoration:underline}
+.duyurular li .kunye{margin-top:8px;font-size:.85rem;opacity:.8}
