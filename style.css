@@ -670,3 +670,18 @@ footer .f-linkler a,footer .f-iletisim a{min-height:32px;display:inline-flex;ali
 @media (max-width:999px){.konu-head a{display:inline-flex;align-items:center;min-height:44px}}
 @media (max-width:760px){.h-tel{display:inline-flex;align-items:center;min-height:44px}.h-sag a:not(.btn){display:inline-flex;align-items:center;min-height:44px}}
 footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
+
+/* Duyurular */
+.duyurular{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.duyurular a{display:block;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);text-decoration:none;color:var(--ink-2)}
+.duyurular a:hover{border-color:var(--blue)}
+.duyurular time{display:block;font-size:.8rem;color:var(--muted)}
+.duyurular h2,.duyurular h3{font:700 1.02rem/1.35 var(--sans);letter-spacing:-.01em;margin:2px 0 4px;color:var(--ink)}
+.duyurular p{margin:0;font-size:.92rem;line-height:1.5;color:var(--muted)}
+main.page .duyurular{max-width:760px;margin-top:24px}
+.h-duyuru{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--blue-soft)}
+.h-hero .h-duyuru h2{font-size:1.25rem;line-height:1.3;margin:0 0 12px;color:var(--ink)}
+.h-duyuru-tum{display:inline-block;margin-top:12px;font-weight:600;text-decoration:none}
+@media (min-width:980px){.h-hero h1{font-size:clamp(2.4rem,4.2vw,3.4rem)}}
+@media (min-width:1080px) and (max-width:1319px){header .wrap{gap:12px}nav{gap:0}nav a{padding:0 6px;font-size:.9rem}.brand small{display:none}header .wrap>.btn{display:none}}
+@media (min-width:980px){.home .h-hero .h-hero-grid{display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(340px,.7fr)!important;gap:56px;align-items:center}}
