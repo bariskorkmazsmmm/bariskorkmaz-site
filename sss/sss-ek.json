@@ -294,34 +294,6 @@
   "srct": "Sık sorulan sorular"
  },
  {
-  "q": "Başka bir yerde maaşlı çalışan kişi basit usulden yararlanabilir mi?",
-  "a": "Başka bir işyerinde ücretli çalışanlar basit usulden yararlanamaz; kısmi süreli ve mevsimlik çalışma bu kuralın dışındadır.",
-  "c": "Genel",
-  "src": "/sss/",
-  "srct": "Sık sorulan sorular"
- },
- {
-  "q": "Antalya’da lokanta işleten esnaf basit usulde kalabilir mi?",
-  "a": "10679 sayılı Cumhurbaşkanı Kararı ile büyükşehirlerde lokanta ve benzeri işletmeler 1 Ocak 2026’dan itibaren gerçek usulde vergilendirilir. Nüfusu 30.000’i geçmeyen ilçeler ve bazı küçük belde ve köyler kapsam dışındadır; işyerinin bulunduğu yere göre değerlendirme yapılmalıdır.",
-  "c": "Genel",
-  "src": "/yazilar/basit-usulden-gercek-usule-gecis-buyuksehir/",
-  "srct": "Büyükşehirde basit usulden gerçek usule geçiş (2026)"
- },
- {
-  "q": "Basit usul için ilçe nüfusu ne zaman tespit edilir?",
-  "a": "Vergi daireleri bu tespiti her yıl ocak ayında, bir önceki yıl sonu itibarıyla TÜİK’in yayımladığı son verilere göre yapar.",
-  "c": "Genel",
-  "src": "/yazilar/basit-usulden-gercek-usule-gecis-buyuksehir/",
-  "srct": "Büyükşehirde basit usulden gerçek usule geçiş (2026)"
- },
- {
-  "q": "Mahalleye dönüşen köylerde basit usul devam ediyor mu?",
-  "a": "Tüzel kişiliği kaldırılarak mahalleye dönüşen ve nüfusu 2.000’i geçmeyen belde ve köylerde imalat, alım-satım, inşaat, taşıt bakım-onarımı ve lokanta faaliyetleri bakımından düzenleme uygulanmaz; şehir içi yolcu taşımacılığı bu istisnanın dışındadır.",
-  "c": "Genel",
-  "src": "/yazilar/basit-usulden-gercek-usule-gecis-buyuksehir/",
-  "srct": "Büyükşehirde basit usulden gerçek usule geçiş (2026)"
- },
- {
   "q": "İhale kararlarında damga vergisi oranı nedir?",
   "a": "İhale kararlarında damga vergisi oranı binde 5,69’dur.",
   "c": "Genel",
