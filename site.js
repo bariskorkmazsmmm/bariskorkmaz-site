@@ -1,3 +1,5 @@
+/* HTTP -> HTTPS (sunucu tarafı yönlendirme yoksa yedek) */
+if(location.protocol==='http:'&&/(^|\.)bariskorkmaz\.com$/.test(location.hostname)){location.replace('https://'+location.host+location.pathname+location.search+location.hash)}
 /* Mobil menü */
 (function(){
   var b=document.querySelector('.menu-btn'),n=document.getElementById('ana-menu');if(!b||!n)return;
