@@ -66,6 +66,7 @@
     izin:function(f){var u=n(f,'y-ucret'),d=n(f,'y-gun');return ok(u,d)?'Brüt izin ücreti: <strong>'+tl(u/30*d)+'</strong>':''},
     issizlik:function(f){var u=n(f,'i-ucret');if(!ok(u))return '';var tavan=v(f,'i-yil')*0.8,b=Math.min(u*0.4,tavan);return 'Brüt aylık ödenek: '+tl(b)+'<br>Net aylık: <strong>'+tl(b*(1-DAMGA))+'</strong>'+(u*0.4>tavan?'<br>Üst sınır uygulandı.':'')},
     kira:function(f){var k=n(f,'r-kira'),o=n(f,'r-oran');return ok(k,o)?'En fazla artış: '+tl(k*o/100)+'<br>Yeni kira üst sınırı: <strong>'+tl(k*(1+o/100))+'</strong>':''},
+    amortisman:function(f){var t=n(f,'am-tutar'),y=Math.round(n(f,'am-omur'));if(!ok(t)||!(y>=1&&y<=50))return '';var az=v(f,'am-yontem')==='azalan',o=az?Math.min(2/y,0.5):1/y,k=t,s='<table><tr><th>Yıl</th><th>Amortisman</th><th>Kalan değer</th></tr>';for(var i=1;i<=y;i++){var a=i===y?k:(az?k*o:t/y);k-=a;s+='<tr><td>'+i+'</td><td>'+tl(a)+'</td><td>'+tl(Math.max(k,0))+'</td></tr>'}return 'Oran: %'+(o*100).toLocaleString('tr-TR',{maximumFractionDigits:2})+'<br>'+s+'</table>'},
     stopaj:function(f){var t=n(f,'s-tutar');if(!ok(t))return '';var b=v(f,'s-tip')==='net'?t/0.8:t;return 'Brüt kira: <strong>'+tl(b)+'</strong><br>Stopaj (%20): '+tl(b*0.2)+'<br>Net kira: <strong>'+tl(b*0.8)+'</strong>'}
   };
   document.querySelectorAll('[data-hs]').forEach(function(f){
