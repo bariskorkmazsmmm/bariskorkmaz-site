@@ -2031,7 +2031,7 @@
  },
  {
   "q": "Kira gelirinde konut kredisi faizi gider yazılır mı?",
-  "a": "Gerçek gider yönteminde, kiraya verilen taşınmazın edinimi için alınan borçların faizleri gider olarak düşülebilir; belgelerle ispatlanması gerekir.",
+  "a": "Konutlarda hayır: 2025 gelirlerinden itibaren kredi faizi gider yazılamaz. İşyeri gibi konut dışındaki mallarda gerçek gider yönteminde faiz indirilebilir.",
   "c": "Genel",
   "src": "/yazilar/kira-gelirinde-goturu-gider-mi-gercek-gider-mi/",
   "srct": "Kira gelirinde götürü gider mi, gerçek gider mi?"
