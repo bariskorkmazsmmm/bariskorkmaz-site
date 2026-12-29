@@ -50,6 +50,8 @@
   function v(f,id){return f.querySelector('#'+id).value}
   function n(f,id){return num(v(f,id))}
   function ok(){for(var i=0;i<arguments.length;i++)if(!(arguments[i]>0))return false;return true}
+  function gv(m){if(m<=0)return 0;var d=[[190000,0,0,.15],[400000,190000,28500,.20],[1000000,400000,70500,.27],[5300000,1000000,232500,.35],[1/0,5300000,1737500,.40]];for(var i=0;i<d.length;i++)if(m<=d[i][0])return d[i][2]+(m-d[i][1])*d[i][3]}
+  function karsilastir(k){var kv=k*.25,d=k-kv,st=d*.15,beyan=d/2>400000,ort=beyan?gv(d/2):st;return {sahis:gv(k),kv:kv,dagitim:d,stopaj:st,beyan:beyan,ortak:ort,limited:kv+ort}}
   var H={
     evsatis:function(f){var r=evsatis(v(f,'e-alis'),v(f,'e-satis'),n(f,'e-abedel'),n(f,'e-sbedel'),n(f,'e-gider'));if(!r)return '';
       if(r.kapsamDisi)return 'Bu araç 2025 ve 2026 yılı satışları ile 2020 ve sonrası alışlar içindir.';
@@ -58,6 +60,8 @@
     kidem:function(f){var r=kidem(v(f,'k-giris'),v(f,'k-cikis'),n(f,'k-ucret'));if(!r)return '';
       if(v(f,'k-cikis')<'2026-07-01')return 'Bu araç 01.07.2026 ve sonrası çıkışlar içindir.';
       return 'Çalışma süresi: '+r.yil+' yıl '+r.gun+' gün<br>'+(r.yil>=1?'Brüt kıdem: <strong>'+tl(r.kidem)+'</strong><br>Damga vergisi sonrası: <strong>'+tl(r.kidem-r.damga)+'</strong>':'1 yıl dolmadığı için kıdem tazminatı doğmaz.')+'<br>Brüt ihbar ('+r.hafta+' hafta): <strong>'+tl(r.ihbar)+'</strong>'+(r.tavanli?'<br>Kıdemde tavan uygulandı.'+(r.y2027?' 2027 tavanı açıklanmadığı için 2026 tavanı kullanıldı; kesin sonuç değildir.':''):'')},
+    gelirvergisi:function(f){var m=n(f,'gv-matrah');if(!ok(m))return '';var v_=gv(m);return 'Hesaplanan gelir vergisi: <strong>'+tl(v_)+'</strong><br>Ortalama vergi oranı: %'+(v_/m*100).toLocaleString('tr-TR',{maximumFractionDigits:1})+'<br>Vergi sonrası kalan: '+tl(m-v_)},
+    karsilastirma:function(f){var k=n(f,'sl-kar');if(!ok(k))return '';var r=karsilastir(k);return 'Şahıs işletmesi, gelir vergisi: <strong>'+tl(r.sahis)+'</strong><br>Limited, kârın tamamı dağıtılmazsa (kurumlar vergisi): <strong>'+tl(r.kv)+'</strong><br>Limited, kârın tamamı tek ortağa dağıtılırsa toplam vergi: <strong>'+tl(r.limited)+'</strong>'+(r.beyan?'<br>(Kâr payı beyannameye girer; kesilen %15 mahsup edilir.)':'<br>(%15 stopaj nihai vergidir.)')},
     kdv:function(f){var t=n(f,'v-tutar'),o=+v(f,'v-oran');if(!ok(t))return '';var m=v(f,'v-tip')==='dahil'?t/(1+o/100):t,k=m*o/100;return 'Matrah: '+tl(m)+'<br>KDV: <strong>'+tl(k)+'</strong><br>KDV dahil: <strong>'+tl(m+k)+'</strong>'},
     tevkifat:function(f){var t=n(f,'t-tutar');if(!ok(t))return '';var k=t*v(f,'t-oran')/100,x=k*v(f,'t-pay')/10;return 'Hesaplanan KDV: '+tl(k)+'<br>Alıcının keseceği KDV: <strong>'+tl(x)+'</strong><br>Satıcıya ödenecek KDV: '+tl(k-x)+'<br>Satıcıya toplam ödeme: <strong>'+tl(t+k-x)+'</strong>'},
     gecikme:function(f){var t=n(f,'g-tutar'),r=gecikme(t,v(f,'g-vade'),v(f,'g-odeme'));if(!r)return v(f,'g-vade')&&v(f,'g-vade')<'2024-05-21'?'Bu araç 21.05.2024 ve sonrası vadeler içindir.':'';return 'Geciken gün: '+r.gun+'<br>Gecikme zammı: <strong>'+tl(r.zam)+'</strong><br>Toplam: <strong>'+tl(t+r.zam)+'</strong>'},
