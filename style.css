@@ -709,3 +709,12 @@ main.page .duyuru-bas+.duyurular{margin-top:12px}
 .blog-index .blog-main .konu .cards li:nth-child(n+5){display:none}
 .konu-tum{margin:14px 0 0;font-weight:600}
 @media (max-width:999px){.blog-index .blog-main .konu-nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}.blog-index .blog-main .konu-nav a{flex:none;white-space:nowrap}}
+
+/* alt kisim: koyu mavi yerine acik zemin */
+footer,footer.h-footer{background:#fff;color:var(--muted);border-top:1px solid var(--line)}
+footer a,footer a:hover,footer .f-linkler a,footer .f-iletisim a,footer .f-linkler a:hover,footer .f-iletisim a:hover,.f-marka strong,footer strong{color:var(--ink)}
+.f-ust{border-bottom-color:var(--line)}
+footer :focus-visible,.mbar :focus-visible{outline-color:var(--blue)}
+.mbar{background:#fff;box-shadow:0 -1px 0 var(--line)}
+.mbar a.rdv{background:var(--blue-soft)}
+.mbar a[href*="google.com/maps"]{background:var(--blue-soft);color:var(--ink)}
