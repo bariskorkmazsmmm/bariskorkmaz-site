@@ -698,3 +698,14 @@ main.page .duyuru-bas+.duyurular{margin-top:12px}
 @media print{.h-ara{display:none!important}}
 
 .blog-side li.side-alt{font-weight:700;font-size:.82rem;color:var(--muted);margin-top:14px;list-style:none}
+
+/* sadelestirme */
+.home .h-duyuru li p{display:none}
+.home .h-hizmet .h-uc-alt{margin:20px 0 0}
+.h-ozgecmis summary,.h-tumkonu summary{cursor:pointer;font-weight:600;color:var(--blue);min-height:44px;padding:10px 0}
+.h-tumkonu{margin-top:20px}
+.h-tumkonu .h-konular{margin-top:12px!important}
+.home .h-blog .cards li:nth-child(n+4){display:none}
+.blog-index .blog-main .konu .cards li:nth-child(n+5){display:none}
+.konu-tum{margin:14px 0 0;font-weight:600}
+@media (max-width:999px){.blog-index .blog-main .konu-nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}.blog-index .blog-main .konu-nav a{flex:none;white-space:nowrap}}
