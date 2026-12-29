@@ -718,3 +718,12 @@ footer :focus-visible,.mbar :focus-visible{outline-color:var(--blue)}
 .mbar{background:#fff;box-shadow:0 -1px 0 var(--line)}
 .mbar a.rdv{background:var(--blue-soft)}
 .mbar a[href*="google.com/maps"]{background:var(--blue-soft);color:var(--ink)}
+
+/* iletisim bolumu: acik zemin */
+.home .h-iletisim{background:var(--blue-soft);color:var(--ink-2)}
+.h-iletisim h2,.h-iletisim .h-tel,.h-iletisim .h-tel:hover,.h-iletisim address strong,.h-iletisim address a{color:var(--ink)}
+.h-iletisim .intro{color:var(--muted)}
+.h-iletisim address,.h-iletisim address div{border-color:var(--rule)}
+.h-iletisim .btn.light{background:var(--blue);border-color:var(--blue);color:#fff}
+.h-iletisim .btn.line{color:var(--ink);border-color:var(--rule);background:#fff}
+.h-iletisim :focus-visible{outline-color:var(--blue)}
