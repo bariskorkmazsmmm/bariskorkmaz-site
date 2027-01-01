@@ -727,3 +727,6 @@ footer :focus-visible,.mbar :focus-visible{outline-color:var(--blue)}
 .h-iletisim .btn.light{background:var(--blue);border-color:var(--blue);color:#fff}
 .h-iletisim .btn.line{color:var(--ink);border-color:var(--rule);background:#fff}
 .h-iletisim :focus-visible{outline-color:var(--blue)}
+
+.yil-notu{margin:0 0 22px;padding:12px 16px;border:1px solid #dfe8f8;border-radius:12px;background:#fff;color:var(--ink);font-size:.92rem;line-height:1.55}
+.yil-notu strong{color:var(--blue)}
